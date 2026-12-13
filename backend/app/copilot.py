@@ -1,4 +1,7 @@
-"""Role-aware AI clinical copilot for the attender / EMT <-> ER clinician conversation.
+"""AI clinical copilot for the paramedic (EMT) <-> ER clinician conversation.
+
+Only the ER clinician gets suggestions: the two highest-priority questions to send to the
+ambulance in one click. The paramedic side gets none.
 
 Safety rules (enforced in code, not only in the prompt):
 - The copilot only SUGGESTS questions and prompts. It never sets acuity: NEWS2 and ESI come only from
@@ -88,7 +91,8 @@ def language_family(text: Optional[str], hint: Optional[str] = None) -> Lang:
 
 def attender_language(case: Optional[CasePayload], messages: list[CaseMessage],
                       preferred: Optional[str] = None) -> Lang:
-    """Language the attender should be prompted in: their latest non-English turn wins."""
+    """Language of the ambulance side (the paramedic): their latest non-English turn wins. ER messages
+    are translated into it. (Name kept from v2 for API compatibility.)"""
     if preferred in ("en", "ta", "hi"):
         return preferred  # type: ignore[return-value]
     # Code-switching speakers often answer a single turn in English: keep their language if any of
@@ -260,59 +264,6 @@ ER_TEMPLATES: dict[str, Template] = {t.key: t for t in (
     }, "clarification", ("diabetes", "history", "past illness", "regular medicine")),
 )}
 
-ATTENDER_TEMPLATES: dict[str, Template] = {t.key: t for t in (
-    Template("a_answer_er", {
-        "en": "Please answer the doctor's question above, in your own words.",
-        "ta": "மேலே டாக்டர் கேட்ட கேள்விக்கு உங்கள் வார்த்தைகளில் பதில் சொல்லுங்கள்.",
-        "hi": "ऊपर डॉक्टर के सवाल का जवाब अपने शब्दों में दीजिए।",
-    }, "clarification"),
-    Template("a_awake", {
-        "en": "Tell the doctor if the patient is awake and talking.",
-        "ta": "நோயாளி கண் விழித்து பேசுகிறாரா என்று டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "डॉक्टर को बताइए कि मरीज़ होश में हैं और बात कर रहे हैं या नहीं।",
-    }, "missing_atmist"),
-    Template("a_breathing", {
-        "en": "Tell the doctor if breathing is getting easier or harder.",
-        "ta": "மூச்சு விடுவது எளிதாகிறதா, கஷ்டமாகிறதா என்று டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "डॉक्टर को बताइए कि सांस लेना आसान हो रहा है या मुश्किल।",
-    }, "red_flag"),
-    Template("a_onset", {
-        "en": "Tell the doctor when the problem started.",
-        "ta": "பிரச்சனை எப்போது தொடங்கியது என்று டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "डॉक्टर को बताइए कि तकलीफ़ कब शुरू हुई।",
-    }, "missing_atmist"),
-    Template("a_pain", {
-        "en": "Tell the doctor where the pain is and if it is spreading.",
-        "ta": "வலி எங்கே இருக்கிறது, பரவுகிறதா என்று டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "डॉक्टर को बताइए कि दर्द कहाँ है और क्या फैल रहा है।",
-    }, "missing_atmist"),
-    Template("a_allergies", {
-        "en": "Tell the doctor about any medicine allergies.",
-        "ta": "நோயாளிக்கு ஏதாவது மருந்து அலர்ஜி இருந்தால் டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "अगर मरीज़ को किसी दवा से एलर्जी है तो डॉक्टर को बताइए।",
-    }, "missing_atmist"),
-    Template("a_history", {
-        "en": "Tell the doctor about past illnesses like diabetes, heart or BP problems, and regular medicines.",
-        "ta": "சர்க்கரை, இதய நோய், BP போன்ற பழைய நோய்கள், வழக்கமான மருந்துகள் இருந்தால் டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "डायबिटीज़, दिल या BP जैसी पुरानी बीमारियाँ और रोज़ की दवाइयाँ हों तो डॉक्टर को बताइए।",
-    }, "clarification"),
-    Template("a_eta", {
-        "en": "Tell the doctor how many minutes until you reach the hospital.",
-        "ta": "மருத்துவமனைக்கு வர இன்னும் எத்தனை நிமிடம் ஆகும் என்று சொல்லுங்கள்.",
-        "hi": "अस्पताल पहुंचने में कितने मिनट लगेंगे, डॉक्टर को बताइए।",
-    }, "missing_atmist"),
-    Template("a_change", {
-        "en": "If anything changes, like more pain or sleepiness, tell the doctor straight away.",
-        "ta": "வலி அதிகமானால் அல்லது தூக்கக் கலக்கம் வந்தால் உடனே டாக்டரிடம் சொல்லுங்கள்.",
-        "hi": "अगर कुछ भी बदले, जैसे दर्द बढ़े या नींद आए, तो तुरंत डॉक्टर को बताइए।",
-    }, "clarification"),
-    Template("a_reassure", {
-        "en": "Stay with the patient and keep talking to them calmly. The hospital team is getting ready.",
-        "ta": "நோயாளியுடன் இருங்கள், அமைதியாக பேசிக்கொண்டே இருங்கள். மருத்துவக் குழு தயாராகிறது.",
-        "hi": "मरीज़ के साथ रहिए और शांति से बात करते रहिए। अस्पताल की टीम तैयारी कर रही है।",
-    }, "reassurance"),
-)}
-
 ER_TEXT_INDEX: dict[str, Template] = {t.text["en"].strip().lower(): t for t in ER_TEMPLATES.values()}
 
 
@@ -332,6 +283,9 @@ class Draft:
     priority: str = "normal"
     translated: Optional[str] = None
     key: Optional[str] = None
+
+
+MAX_ER_SUGGESTIONS = 2  # the ER sees only the two highest-priority questions
 
 
 @dataclass
@@ -440,7 +394,7 @@ def rule_based_suggestions(
     add_er("q_history", "normal", "Background: past history and regular medicines")
 
     # Highest priority first, original order otherwise
-    er_sorted = sorted(er, key=lambda item: 0 if item[1] == "high" else 1)[:3]
+    er_sorted = sorted(er, key=lambda item: 0 if item[1] == "high" else 1)[:MAX_ER_SUGGESTIONS]
     result = CopilotResult(provider="rule-based")
     for key, priority, rationale in er_sorted:
         tpl = ER_TEMPLATES[key]
@@ -453,48 +407,6 @@ def rule_based_suggestions(
             key=key,
         ))
 
-    # Attender side: what helpful detail to share next, in their language
-    att: list[tuple[str, str, str]] = []
-
-    def add_att(key: str, priority: str, rationale: str) -> None:
-        tpl = ATTENDER_TEMPLATES[key]
-        if any(k == key for k, _, _ in att):
-            return
-        if tpl.text["en"].strip().lower() in excluded:
-            return
-        att.append((key, priority, rationale))
-
-    if pending.strip():
-        add_att("a_answer_er", "high", "The doctor asked a question that is not answered yet")
-    if sob or (v.spo2 is not None and v.spo2 < 92) or (v.rr is not None and v.rr >= 25):
-        add_att("a_breathing", "high", "Breathing is a red-flag area for this patient")
-    if v.avpu is None and v.gcs is None:
-        add_att("a_awake", "normal", "Level of consciousness not yet shared")
-    if a.time_of_onset_min is None:
-        add_att("a_onset", "normal", "Onset time not yet shared")
-    if chest and not _has(heard, "spread", "arm", "jaw", "back"):
-        add_att("a_pain", "normal", "Pain location / spread not yet shared")
-    if a.allergies is None:
-        add_att("a_allergies", "normal", "Allergies not yet shared")
-    add_att("a_history", "normal", "Past illnesses and regular medicines help the ER team")
-    if a.eta_min is None:
-        add_att("a_eta", "normal", "Arrival time not yet shared")
-    add_att("a_change", "normal", "Tell the ER about any change on the way")
-
-    att_sorted = sorted(att, key=lambda item: 0 if item[1] == "high" else 1)[:2]
-    for key, priority, rationale in att_sorted:
-        tpl = ATTENDER_TEMPLATES[key]
-        result.attender.append(Draft(
-            text=tpl.text["en"], translated=tpl.text.get(lang) if lang != "en" else None,
-            category=tpl.category, rationale=rationale, priority=priority, key=key,
-        ))
-    # Always end with one calm reassurance prompt for the attender (3 chips in total)
-    reassure = ATTENDER_TEMPLATES["a_reassure"]
-    if reassure.text["en"].strip().lower() not in excluded or len(result.attender) < 2:
-        result.attender.append(Draft(
-            text=reassure.text["en"], translated=reassure.text.get(lang) if lang != "en" else None,
-            category="reassurance", rationale="Keep the attender calm and engaged", key="a_reassure",
-        ))
     return result
 
 
@@ -503,26 +415,23 @@ def rule_based_suggestions(
 # ---------------------------------------------------------------------------------------------
 
 COPILOT_SYSTEM_PROMPT = """You are a clinical conversation copilot for an ambulance-to-emergency-room voice channel in India.
-An attender (family member / bystander) or EMT in the ambulance talks to an ER clinician. Speech may mix Tamil, Hindi and English.
+A paramedic (EMT) in the ambulance talks to an ER clinician. Speech may mix Tamil, Hindi and English.
 
-Your ONLY job: suggest what each side could ask or share next.
-- "er_clinician": 2-3 concise, high-yield QUESTIONS the ER clinician can send to the ambulance, written in plain English
-  (simple enough for a family member) and also in the attender language. Target missing ATMIST fields
-  (Age, Time of onset, Mechanism/complaint, Injuries/findings, Signs/vitals, Treatment, allergies, ETA),
-  abnormal vitals, or red flags.
-- "attender": 2-3 simple, calm prompts telling the attender what helpful detail to share next, or a safe reassurance.
+Your ONLY job: suggest the 2 most important QUESTIONS the ER clinician could send to the paramedic next,
+in English and also in the paramedic's language. Target, in this order: red flags and abnormal vitals that
+need rechecking, then missing ATMIST fields (Age, Time of onset, Mechanism/complaint, Injuries/findings,
+Signs/vitals, Treatment, allergies, ETA).
 
 STRICT RULES:
 - Never state or suggest a diagnosis ("this is a heart attack", "likely stroke").
 - Never mention medication doses, dosing, or instructions to give / administer / inject any medicine.
 - Never state a triage level, NEWS2 or ESI value: acuity is computed separately by validated rules.
 - Do not repeat questions listed under "Already asked or dismissed".
-- Keep each text under 160 characters.
+- Keep each question under 160 characters. Mark a red flag or abnormal vital as priority "high".
 
 Return ONLY JSON:
-{"er_clinician":[{"text":"...","text_local":"...","category":"missing_atmist|red_flag|clarification|reassurance","rationale":"...","priority":"high|normal"}],
- "attender":[{"text":"...","text_local":"...","category":"missing_atmist|red_flag|clarification|reassurance","rationale":"...","priority":"high|normal"}]}
-"text" is English. "text_local" is the same sentence in the attender language (same as text when the language is English)."""
+{"er_clinician":[{"text":"...","text_local":"...","category":"missing_atmist|red_flag|clarification","rationale":"...","priority":"high|normal"}]}
+"text" is English. "text_local" is the same question in the paramedic's language (same as text when the language is English)."""
 
 TRANSLATE_SYSTEM_PROMPT = """You translate short ambulance-to-ER conversation turns. Speech may mix Tamil, Hindi and English.
 Translate faithfully: never add, remove or interpret clinical facts, numbers or units. No diagnosis, no advice.
@@ -611,8 +520,9 @@ async def generate_suggestions(
     lang: Lang,
     excluded_texts: set[str] | None = None,
 ) -> CopilotResult:
-    """2-3 suggestions per role. LLM tier when configured, rule-based otherwise; LLM output is
-    safety-filtered and topped up from the rule-based tier so each side always gets >= 2."""
+    """The two highest-priority ER questions. With an LLM configured, its safety-filtered questions
+    and the rule-based ones are ranked together (high priority first, LLM first within a level), so a
+    rule-based red-flag recheck is never pushed out by a lower-priority LLM question."""
     rules = rule_based_suggestions(case, messages, lang, excluded_texts)
     if not llm_available():
         return rules
@@ -624,7 +534,7 @@ async def generate_suggestions(
         for m in messages[-10:] if m.message_type != "acuity_alert"
     ) or "(no messages yet)"
     user_prompt = (
-        f"Attender language: {_LANG_NAMES[lang]}\n"
+        f"Paramedic language: {_LANG_NAMES[lang]}\n"
         f"Case: {_summarise_case(case)}\n"
         f"Conversation (oldest first):\n{convo}\n"
         f"Already asked or dismissed: {json.dumps(excluded, ensure_ascii=False)}"
@@ -636,24 +546,23 @@ async def generate_suggestions(
         return rules
 
     excluded_lower = {t.strip().lower() for t in (excluded_texts or set())}
-    er = [d for d in _parse_llm_drafts(parsed.get("er_clinician"), lang, "er_clinician")
-          if d.text.strip().lower() not in excluded_lower]
-    att = [d for d in _parse_llm_drafts(parsed.get("attender"), lang, "attender")
-           if d.text.strip().lower() not in excluded_lower]
-
-    def top_up(chosen: list[Draft], fallback: list[Draft]) -> list[Draft]:
-        texts = {d.text.strip().lower() for d in chosen}
-        for d in fallback:
-            if len(chosen) >= 2:
-                break
-            if d.text.strip().lower() not in texts:
-                chosen.append(d)
-        return chosen[:3]
-
+    pending = _pending_er_questions(messages)
+    llm = [
+        d for d in _parse_llm_drafts(parsed.get("er_clinician"), lang, "er_clinician")
+        if d.text.strip().lower() not in excluded_lower and d.text.strip().lower() not in pending
+    ]
+    ranked: list[Draft] = []
+    seen: set[str] = set()
+    for d in sorted(llm + rules.er_clinician, key=lambda d: 0 if d.priority == "high" else 1):
+        key = d.text.strip().lower()
+        if key not in seen:
+            seen.add(key)
+            ranked.append(d)
+    chosen = ranked[:MAX_ER_SUGGESTIONS]
+    used_llm = any(d in llm for d in chosen)
     return CopilotResult(
-        er_clinician=top_up(er, rules.er_clinician),
-        attender=top_up(att, rules.attender),
-        provider=f"{provider}-copilot" if (er or att) else "rule-based",
+        er_clinician=chosen,
+        provider=f"{provider}-copilot" if used_llm else "rule-based",
         errors=rules.errors,
     )
 

@@ -39,20 +39,20 @@ def _new_case(client: TestClient, transcript: str) -> dict:
 # 1. Two-way voice / text messages
 # ---------------------------------------------------------------------------------------------
 
-def test_attender_and_er_exchange_voice_and_text_messages(tmp_path):
+def test_paramedic_and_er_exchange_voice_and_text_messages(tmp_path):
     with TestClient(app) as client:
         case = _new_case(client, "60 year old female, chest pain, BP 130/80, pulse 90, SpO2 97")
         cid = case["id"]
 
         voice = client.post(
             f"/api/cases/{cid}/messages/voice",
-            data={"sender_role": "attender", "transcript": "nenju vali romba irukku", "duration_sec": "3.4"},
+            data={"sender_role": "emt", "transcript": "nenju vali romba irukku", "duration_sec": "3.4"},
             files={"audio": ("clip.webm", b"\x1aE\xdf\xa3 fake opus", "audio/webm;codecs=opus")},
             headers=EMT_AUTH,
         )
         assert voice.status_code == 200, voice.text
         vmsg = voice.json()
-        assert vmsg["sender_role"] == "attender"
+        assert vmsg["sender_role"] == "emt"
         assert vmsg["message_type"] == "voice"
         assert vmsg["raw_transcript"] == "nenju vali romba irukku"
         assert vmsg["detected_language"] == "mixed"
@@ -86,20 +86,22 @@ def test_attender_and_er_exchange_voice_and_text_messages(tmp_path):
         )
         assert demo.status_code == 200
         assert demo.json()["audio_url"] is None
-        assert demo.json()["sender_role"] == "attender"  # EMT portal default speaker
+        assert demo.json()["sender_role"] == "emt"  # the EMT portal always speaks as the paramedic
 
         for auth in (ER_AUTH, EMT_AUTH):
             convo = client.get(f"/api/cases/{cid}/messages", headers=auth)
             assert convo.status_code == 200
             body = convo.json()
             human = [m for m in body["messages"] if m["sender_role"] != "system"]
-            assert [m["sender_role"] for m in human] == ["attender", "er_clinician", "attender"]
+            assert [m["sender_role"] for m in human] == ["emt", "er_clinician", "emt"]
             assert body["ai_label"] == AI_SUGGESTION_LABEL
             assert body["attender_language"] == "ta"
 
-        # The ER fetch marked the attender's messages read; ER's own message is read by the EMT fetch
+        # The ER fetch marked the paramedic's messages read; ER's own message is read by the EMT fetch
         msgs = client.get(f"/api/cases/{cid}/messages", headers=ER_AUTH).json()["messages"]
-        assert all(m["read_at"] for m in msgs if m["sender_role"] in ("attender", "er_clinician"))
+        assert all(m["read_at"] for m in msgs if m["sender_role"] in ("emt", "er_clinician"))
+        # The ambulance side never receives copilot suggestions
+        assert client.get(f"/api/cases/{cid}/messages", headers=EMT_AUTH).json()["suggestions"] == []
 
 
 def test_message_role_and_upload_validation():
@@ -111,6 +113,9 @@ def test_message_role_and_upload_validation():
                            json={"text": "hi", "sender_role": "er_clinician"}, headers=EMT_AUTH).status_code == 403
         assert client.post(f"/api/cases/{cid}/messages/text",
                            json={"text": "hi", "sender_role": "attender"}, headers=ER_AUTH).status_code == 403
+        # Paramedic only: the EMT portal can no longer speak as the attender
+        assert client.post(f"/api/cases/{cid}/messages/text",
+                           json={"text": "hi", "sender_role": "attender"}, headers=EMT_AUTH).status_code == 403
         assert client.post(f"/api/cases/{cid}/messages/text",
                            json={"text": "hi"}, headers=ADMIN_AUTH).status_code == 403
         assert client.post(f"/api/cases/{cid}/messages/text", json={"text": "hi"}).status_code == 401
@@ -142,11 +147,11 @@ def test_websocket_broadcasts_message_suggestions_acuity_and_presence():
         cid = _new_case(client, "58 year old male chest pain, BP 130/80, pulse 88, SpO2 97, RR 16, alert")["id"]
         with client.websocket_connect(f"/ws/cases/{cid}", subprotocols=["bearer", "er-test-token"]) as er_ws, \
              client.websocket_connect(f"/ws/cases/{cid}", subprotocols=["bearer", "emt-test-token"]) as emt_ws:
-            # Presence: EMT starts recording -> ER sees "Attender is recording"
+            # Presence: the paramedic starts recording -> ER sees "Paramedic is recording"
             emt_ws.send_json({"event": "presence.recording", "data": {"is_recording": True}})
             presence = er_ws.receive_json()
             assert presence == {"event": "presence.recording",
-                                "data": {"case_id": cid, "role": "attender", "is_recording": True}}
+                                "data": {"case_id": cid, "role": "emt", "is_recording": True}}
 
             resp = client.post(
                 f"/api/cases/{cid}/messages/voice",
@@ -164,15 +169,13 @@ def test_websocket_broadcasts_message_suggestions_acuity_and_presence():
                     break
             assert events[:3] == ["message.created", "case.acuity_updated", "message.created"]
 
-            # EMT side receives attender suggestions only
-            emt_events = []
-            while True:
-                msg = emt_ws.receive_json()
-                emt_events.append(msg["event"])
-                if msg["event"] == "suggestions.updated":
-                    assert msg["data"]["target_role"] == "attender"
-                    break
-            assert "case.acuity_updated" in emt_events
+            # EMT side: messages and acuity updates, but never suggestions
+            emt_events = [emt_ws.receive_json()["event"] for _ in range(3)]
+            assert emt_events == ["message.created", "case.acuity_updated", "message.created"]
+            # A text from the ER reaches the paramedic; no suggestions event precedes it
+            client.post(f"/api/cases/{cid}/messages/text", json={"text": "Repeat the BP please"}, headers=ER_AUTH)
+            nxt = emt_ws.receive_json()
+            assert nxt["event"] == "message.created" and nxt["data"]["sender_role"] == "er_clinician"
 
 
 # ---------------------------------------------------------------------------------------------
@@ -211,6 +214,7 @@ async def test_merge_atmist_update_keeps_earlier_fields():
 @pytest.mark.asyncio
 async def test_merge_survives_extraction_failure(monkeypatch):
     monkeypatch.setenv("MOCK_AI_FALLBACK", "false")  # no keys, no fallback: extractor raises
+    monkeypatch.setenv("KEYLESS_FALLBACK", "false")
     get_settings.cache_clear()
     existing = ATMIST(age=40, vitals=Vitals(hr=90))
     result = await merge_atmist_update(existing, "pulse 150")
@@ -280,32 +284,33 @@ def test_voice_turn_rescores_deterministically_and_raises_alert():
 # 3. Role-specific copilot, rule-based (no API keys)
 # ---------------------------------------------------------------------------------------------
 
-def test_copilot_rule_based_suggestions_per_role_and_language():
+def test_copilot_gives_er_two_top_questions_and_paramedic_none():
     with TestClient(app) as client:
         cid = _new_case(client, "55 year old male, chest pain, BP 130/80, pulse 96")["id"]
         client.post(f"/api/cases/{cid}/messages/voice",
                     data={"transcript": "நெஞ்சு வலி அதிகமா இருக்கு"}, headers=EMT_AUTH)
 
         er = client.get(f"/api/cases/{cid}/messages", headers=ER_AUTH).json()
-        att = client.get(f"/api/cases/{cid}/messages", headers=EMT_AUTH).json()
-        er_sugg, att_sugg = er["suggestions"], att["suggestions"]
+        emt = client.get(f"/api/cases/{cid}/messages", headers=EMT_AUTH).json()
+        er_sugg = er["suggestions"]
 
-        assert 2 <= len(er_sugg) <= 3 and 2 <= len(att_sugg) <= 3
+        assert len(er_sugg) == 2                   # exactly the two highest-priority questions
+        assert emt["suggestions"] == []            # the paramedic gets no suggestions
         assert all(s["target_role"] == "er_clinician" for s in er_sugg)
-        assert all(s["target_role"] == "attender" for s in att_sugg)
-        assert all(s["label"] == AI_SUGGESTION_LABEL for s in er_sugg + att_sugg)
-        assert all(s["provider"] == "rule-based" for s in er_sugg + att_sugg)
+        assert all(s["label"] == AI_SUGGESTION_LABEL for s in er_sugg)
+        assert all(s["provider"] == "rule-based" for s in er_sugg)
         # Chest pain with no onset time -> the onset / radiation question, high priority, first
         assert er_sugg[0]["suggestion_text"].startswith("When did the chest pain start")
         assert er_sugg[0]["priority"] == "high"
         assert er_sugg[0]["category"] == "missing_atmist"
-        # Attender language detected as Tamil: prompts come translated into Tamil script
-        assert att["attender_language"] == "ta"
+        # Paramedic spoke Tamil: each question carries a Tamil-script version for them
+        assert er["attender_language"] == "ta"
         assert all(s["translated_suggestion"] and copilot._TAMIL_SCRIPT.search(s["translated_suggestion"])
-                   for s in att_sugg)
-        assert any(s["category"] == "reassurance" for s in att_sugg)
-        # Safety: no diagnosis, no dosing
-        assert all(copilot.is_safe_suggestion(s["suggestion_text"]) for s in er_sugg + att_sugg)
+                   for s in er_sugg)
+        assert all(copilot.is_safe_suggestion(s["suggestion_text"]) for s in er_sugg)
+        # No ambulance-side suggestion rows are created at all
+        assert all(s["target_role"] == "er_clinician"
+                   for s in client.get(f"/api/admin/cases/{cid}/conversation", headers=ADMIN_AUTH).json()["suggestions"])
 
         # Sending an ER suggestion: marked used, delivered with the Tamil translation
         first = er_sugg[0]
@@ -314,15 +319,19 @@ def test_copilot_rule_based_suggestions_per_role_and_language():
         assert sent.json()["raw_transcript"] == first["suggestion_text"]
         assert sent.json()["translated_text"] == first["translated_suggestion"]
 
-        # Dismissing: gone, not offered again, dock refilled
-        second = client.get(f"/api/cases/{cid}/messages", headers=ER_AUTH).json()["suggestions"][0]
+        # One click sends it; the dock refills to two, without the question just sent
+        after_send = client.get(f"/api/cases/{cid}/messages", headers=ER_AUTH).json()["suggestions"]
+        assert len(after_send) == 2 and first["suggestion_text"] not in [s["suggestion_text"] for s in after_send]
+
+        # Dismiss stays available in the API (not shown in the UI): gone, not offered again
+        second = after_send[0]
         assert client.post(f"/api/cases/{cid}/suggestions/{second['id']}/dismiss", headers=EMT_AUTH).status_code == 403
         assert client.post(f"/api/cases/{cid}/suggestions/{second['id']}/dismiss", headers=ER_AUTH).status_code == 200
         refreshed = client.get(f"/api/cases/{cid}/messages", headers=ER_AUTH).json()["suggestions"]
         texts = [s["suggestion_text"] for s in refreshed]
         assert first["suggestion_text"] not in texts
         assert second["suggestion_text"] not in texts
-        assert len(refreshed) >= 2
+        assert len(refreshed) == 2
 
         # Admin audit: adoption counts
         audit = client.get("/api/admin/conversations", headers=ADMIN_AUTH).json()
@@ -347,13 +356,12 @@ def test_copilot_red_flags_and_pending_question():
     assert all(d.priority == "high" for d in result.er_clinician[:2])
     assert result.er_clinician[0].translated and copilot._DEVANAGARI.search(result.er_clinician[0].translated)
 
-    # After the ER asks about BP, the BP question is not suggested again until the attender answers,
-    # and the attender is prompted to answer
+    # After the ER asks about BP, the BP question is not suggested again until the paramedic answers
     asked = CaseMessage(id="m1", case_id=case.id, sender_role="er_clinician", message_type="text",
                         raw_transcript="Please repeat the blood pressure", created_at="2026-01-01T00:00:00+00:00")
     result2 = copilot.rule_based_suggestions(case, [asked], "hi")
     assert "q_bp_repeat" not in [d.key for d in result2.er_clinician]
-    assert result2.attender[0].key == "a_answer_er"
+    assert len(result2.er_clinician) == 2 and result.attender == [] and result2.attender == []
 
 
 def test_copilot_safety_filter_blocks_diagnosis_and_dosing():
@@ -375,7 +383,7 @@ def test_copilot_safety_filter_blocks_diagnosis_and_dosing():
 
 @pytest.mark.asyncio
 async def test_copilot_llm_output_is_filtered_and_topped_up(monkeypatch):
-    """LLM tier: unsafe items dropped, rest kept, each side topped up to >= 2 from the rules."""
+    """LLM tier: unsafe items dropped; LLM and rule questions ranked together, top 2 by priority."""
     monkeypatch.setenv("GROQ_API_KEY", "gsk_test")
     get_settings.cache_clear()
 
@@ -387,7 +395,6 @@ async def test_copilot_llm_output_is_filtered_and_topped_up(monkeypatch):
                 {"text": "Is the pain worse on breathing in?", "text_local": "மூச்சு இழுக்கும்போது வலி அதிகமாகிறதா?",
                  "category": "clarification", "priority": "normal"},
             ],
-            "attender": [{"text": "This is a heart attack", "category": "red_flag"}],
         }, "groq"
 
     monkeypatch.setattr(copilot, "_llm_json", fake_llm)
@@ -398,11 +405,13 @@ async def test_copilot_llm_output_is_filtered_and_topped_up(monkeypatch):
                        scoring=ScoringSummary(news2=news2, esi=compute_esi(atmist, news2)))
     result = await copilot.generate_suggestions(case, [], "ta")
     er_texts = [d.text for d in result.er_clinician]
+    assert len(er_texts) == 2 and result.attender == []
     assert "Give aspirin 300 mg" not in er_texts
-    assert er_texts[0] == "Is the pain worse on breathing in?"
-    assert result.er_clinician[0].translated.startswith("மூச்சு")
-    assert len(result.er_clinician) >= 2 and len(result.attender) >= 2
-    assert all(copilot.is_safe_suggestion(d.text) for d in result.er_clinician + result.attender)
+    # The rule-based high-priority chest-pain question outranks the LLM's normal-priority one
+    assert er_texts[0].startswith("When did the chest pain start")
+    assert er_texts[1] == "Is the pain worse on breathing in?"
+    assert result.er_clinician[1].translated.startswith("மூச்சு")
+    assert all(copilot.is_safe_suggestion(d) for d in er_texts)
     assert result.provider == "groq-copilot"
 
 

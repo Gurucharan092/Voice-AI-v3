@@ -182,6 +182,7 @@ cp .env.example backend/.env
 | `ENABLE_LOCAL_ASR_FALLBACK` | `true` to use faster-whisper on the laptop if both clouds fail (`pip install faster-whisper`) |
 | `SMS_WEBHOOK_TOKEN` | Secret for the SMS gateway URL. Empty turns the webhook off. Setup: `docs/SMS_GATEWAY.md` |
 | `MOCK_AI_FALLBACK` | `false` for real runs. `true` only for UI rehearsal without keys: the regex parser is not the product |
+| `KEYLESS_FALLBACK` | `true` (default): a key that stops working (401 / 429 / no internet) switches the EMT phone to the on-device fallback (phone speech recognition + rules parser, read-back confirmed) instead of failing. Key health: `GET /api/ai-status?probe=1` |
 
 ### Frontend (`frontend/.env.local`, optional)
 

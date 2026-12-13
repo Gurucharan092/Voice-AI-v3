@@ -422,7 +422,9 @@ def ingest_sms_packet(packet: str) -> tuple[CasePayload, bool]:
         return existing, False
 
     scoring = _score_case(atmist)
-    case_id = f"GH-{uuid.uuid4().hex[:6].upper()}"
+    # A phone with no data makes the case id itself and puts it in the packet, so the full transcript
+    # it uploads later (reconcile) lands on this same case.
+    case_id = existing_id or f"GH-{uuid.uuid4().hex[:6].upper()}"
 
     case = CasePayload(
         id=case_id,
@@ -458,6 +460,129 @@ def ingest_sms_packet(packet: str) -> tuple[CasePayload, bool]:
         provider="sms-decoder",
     )
     return case, True
+
+
+_FILL_TOP = ("age", "sex", "time_of_onset_min", "mechanism_or_complaint", "eta_min", "allergies")
+
+
+def _fill_missing(base: ATMIST, extra: ATMIST) -> tuple[ATMIST, dict[str, Any], list[str]]:
+    """Copy into `base` only what it does not have yet. Values already on the case came from the
+    packet the paramedic confirmed on the phone; a later re-read of the same speech never changes them."""
+    merged = base.model_copy(deep=True)
+    changed: dict[str, Any] = {}
+    for field in _FILL_TOP:
+        if getattr(merged, field) in (None, []) and getattr(extra, field) not in (None, []):
+            setattr(merged, field, getattr(extra, field))
+            changed[field] = getattr(extra, field)
+    for field in Vitals.model_fields:
+        if getattr(merged.vitals, field) is None and getattr(extra.vitals, field) is not None:
+            setattr(merged.vitals, field, getattr(extra.vitals, field))
+            changed[f"vitals.{field}"] = getattr(extra.vitals, field)
+    for item in extra.injuries_findings:
+        if item not in merged.injuries_findings:
+            merged.injuries_findings.append(item)
+    added = [tx for tx in extra.treatments if tx not in merged.treatments]
+    merged.treatments.extend(added)
+    if added:
+        changed["treatments"] = added
+    return merged, changed, added
+
+
+async def reconcile_edge_case(
+    case_id: str,
+    packet: Optional[str] = None,
+    transcript: Optional[str] = None,
+    vitals_confirmed: bool = False,
+    device_atmist: Optional[ATMIST] = None,
+) -> tuple[CasePayload, bool]:
+    """A phone that worked without data (on-device speech + rules) catches up, under the case id it made.
+
+    - packet only: the 2G-size packet sent over a weak data link (the step before SMS). Creates the
+      case if neither it nor the SMS has arrived yet; a packet already seen (the SMS got there
+      first, or a retry) is not applied twice.
+    - device_atmist: once full data is back, everything the phone read (the packet has no room for
+      sugar, temperature, GCS, allergies...). These are the values the phone read back.
+    - transcript: the whole spoken handover, re-read here (by cloud AI if the keys work again). It
+      only fills fields still empty; numbers the paramedic confirmed on the phone are never overwritten.
+    Returns (case, created).
+    """
+    from app import sms_gateway
+
+    created = False
+    existing = get_case(case_id)
+    if packet:
+        ref = extract_case_ref(packet)
+        if ref != case_id:
+            raise ValueError("Packet case reference does not match this case")
+        # Marks the packet as seen, so the same SMS arriving later through the gateway is skipped
+        seen_before = sms_gateway.is_duplicate(packet.strip())
+        if existing is None or not seen_before:
+            existing, created = ingest_sms_packet(packet.strip())
+    if existing is None:
+        raise KeyError(case_id)
+    if created and not vitals_confirmed:
+        # Not confirmed on the phone yet: the paramedic gets the read-back from the server copy too
+        existing.readback = build_readback(existing.atmist)
+
+    if vitals_confirmed and not existing.vitals_confirmed:
+        existing.vitals_confirmed = True
+        existing.vitals_confirmed_by = "tap"
+        existing.readback = None
+
+    if device_atmist is not None:
+        merged, changed, added = _fill_missing(existing.atmist, device_atmist)
+        if changed:
+            existing.atmist = merged
+            checked_map = {item.id: item.checked for item in existing.scoring.esi.bay_prep}
+            existing.scoring = _score_case(merged, existing_checked=checked_map)
+            if not vitals_confirmed and created:
+                existing.readback = build_readback(merged)
+
+    text = (transcript or "").strip()
+    if text:
+        ext = await extract_atmist(text)
+        merged, changed, added = _fill_missing(existing.atmist, ext.atmist)
+        checked_map = {item.id: item.checked for item in existing.scoring.esi.bay_prep}
+        scoring = _score_case(merged, existing_checked=checked_map)
+        now = utc_now_iso()
+        existing.atmist = merged
+        existing.scoring = scoring
+        existing.updated_at = now
+        existing.flags.extend(ext.flags)
+        if existing.asr_provider == "sms-2g":
+            existing.transcript = text
+            existing.asr_provider = "on-device speech (synced after 2G)"
+            existing.llm_provider = ext.provider
+        new_vitals = {k.split(".", 1)[1] for k in changed if k.startswith("vitals.")}
+        if new_vitals:
+            # Numbers the phone did not read back: they need their own confirmation
+            existing.readback = build_readback(merged, only=new_vitals, prefix="Heard after sync")
+            if existing.readback:
+                existing.vitals_confirmed = False
+                existing.vitals_confirmed_by = None
+        existing.timeline.append(
+            TimelineEntry(
+                timestamp=now,
+                source="update",
+                transcript=text,
+                changed_fields={"reconciled": True, **changed},
+                vitals_snapshot=merged.vitals.model_copy(deep=True),
+                treatments_added=added,
+                news2_total=scoring.news2.total_score,
+                esi_level=scoring.esi.level,
+            )
+        )
+        log_audit(
+            case_id=existing.id,
+            event_type="edge.reconcile",
+            created_at=now,
+            transcript=text,
+            raw_llm_output=ext.raw_llm_output,
+            validated_obj=ext.atmist.model_dump(),
+            provider=f"on-device speech | {ext.provider}",
+        )
+    save_case(existing)
+    return existing, created
 
 
 # ---------------------------------------------------------------------------------------------

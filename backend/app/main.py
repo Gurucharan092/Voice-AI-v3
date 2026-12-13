@@ -23,8 +23,8 @@ from fastapi.responses import FileResponse, JSONResponse
 import httpx
 from pydantic import BaseModel, Field
 
-from app import sms_gateway
-from app.asr import ASRError, local_asr_available, transcribe_audio
+from app import ai_status, sms_gateway
+from app.asr import ASRError, local_asr_available, local_asr_status, local_asr_wav_only, transcribe_audio
 from app.config import get_settings
 from app import conversation as convo
 from app.copilot import attender_language, llm_available
@@ -51,6 +51,7 @@ from app.pipeline import (
     confirm_vitals_tap,
     process_readback_reply,
     ingest_sms_packet,
+    reconcile_edge_case,
     process_enroute_update,
     process_followup_answer,
     process_new_handover,
@@ -58,6 +59,7 @@ from app.pipeline import (
 )
 from app.schema import (
     AI_SUGGESTION_LABEL,
+    ATMIST,
     BayReadyRequest,
     CaseMessage,
     CasePayload,
@@ -127,7 +129,9 @@ async def _warm_up_local_ai() -> None:
     """Load the local Whisper and Ollama models in the background, so the server answers /health
     straight away and the first handover does not pay the model-loading time."""
     s = get_settings()
-    if local_asr_available() and (not s.groq_api_key or s.groq_api_key.startswith("gsk_your_")):
+    # Load it whenever it is switched on: a key that stops working mid-shift must not leave the
+    # first fallback handover waiting for the model to load (or download)
+    if local_asr_available():
         try:
             from app.asr import _get_local_whisper_model
             await asyncio.to_thread(_get_local_whisper_model, s.local_whisper_model)
@@ -140,8 +144,11 @@ async def _warm_up_local_ai() -> None:
 async def lifespan(_app: FastAPI):
     init_db()
     warm_up = asyncio.create_task(_warm_up_local_ai())
+    # Find a dead / revoked / out-of-quota key before the first handover, not during it
+    key_check = asyncio.create_task(ai_status.probe_keys(force=True))
     yield
     warm_up.cancel()
+    key_check.cancel()
 
 
 settings = get_settings()
@@ -229,7 +236,7 @@ def _required_portal(path: str, method: str) -> Optional[str]:
         return "admin"
     if _CONVERSATION_PATH.match(path):
         return None
-    if path == "/api/me" or (method == "GET" and path.startswith("/api/cases/")):
+    if path in ("/api/me", "/api/ai-status") or (method == "GET" and path.startswith("/api/cases/")):
         return None
     if method == "GET" and path == "/api/cases":
         return "er"
@@ -278,9 +285,20 @@ def health() -> dict[str, Any]:
         "mock_ai_fallback": s.mock_ai_fallback,
         "auth_mode": "demo" if s.demo_auth_enabled else "supabase",
         "local_asr": local_asr_available(),
+        "local_asr_status": local_asr_status(),
+        # The phone converts recordings to WAV when this computer cannot decode webm / mp4
+        "local_asr_wav_only": local_asr_wav_only(),
         "local_llm": s.local_llm_configured,
         "local_llm_model": s.ollama_model if s.local_llm_configured else None,
+        "keyless_fallback": s.keyless_fallback or s.mock_ai_fallback,
+        "ai": ai_status.snapshot(),
     }
+
+
+@app.get("/api/ai-status")
+async def ai_status_check(probe: bool = False) -> dict[str, Any]:
+    """Live key health. ?probe=1 re-checks each key now with a free 'list models' call."""
+    return await ai_status.probe_keys(force=True) if probe else ai_status.snapshot()
 
 
 @app.get("/api/me")
@@ -546,6 +564,40 @@ async def mark_bay_ready(case_id: str, body: BayReadyRequest) -> CasePayload:
     return case
 
 
+class ReconcileRequest(BaseModel):
+    packet: Optional[str] = Field(default=None, max_length=200)
+    transcript: Optional[str] = Field(default=None, max_length=5000)
+    vitals_confirmed: bool = False
+    # Everything the phone read, including what the packet has no room for (sugar, temperature...)
+    atmist: Optional[ATMIST] = None
+
+
+_EDGE_CASE_ID = re.compile(r"^GH-[A-Z0-9]{4,8}$")
+
+
+@app.post("/api/cases/{case_id}/reconcile", response_model=HandoverResponse)
+async def reconcile_case(case_id: str, body: ReconcileRequest) -> HandoverResponse:
+    """On-device fallback catching up: the 2G-size packet over weak data, then the full spoken
+    handover once data is back. Same case id the phone made and put in its SMS."""
+    if not _EDGE_CASE_ID.match(case_id):
+        raise HTTPException(status_code=400, detail="Invalid case id")
+    if not (body.packet or (body.transcript or "").strip() or body.vitals_confirmed):
+        raise HTTPException(status_code=422, detail="Send a packet, a transcript, or both")
+    try:
+        case, created = await reconcile_edge_case(
+            case_id, body.packet, body.transcript, body.vitals_confirmed, device_atmist=body.atmist
+        )
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail="Case not found: send the packet first") from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ExtractionError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+
+    await hub.broadcast_er("case.created" if created else "vitals.appended", case.model_dump())
+    return HandoverResponse(case=case, followup=case.followup)
+
+
 @app.post("/api/sms/ingest", response_model=HandoverResponse)
 async def sms_ingest(body: SMSIngestRequest) -> HandoverResponse:
     try:
@@ -722,12 +774,8 @@ async def post_text_message(
     translated: Optional[str] = None
     if body.suggestion_id:
         suggestion = _use_suggestion(case_id, body.suggestion_id, portal)
-        if not text:
-            if role == "er_clinician":
-                text, translated = suggestion.suggestion_text, suggestion.translated_suggestion
-            else:  # the attender says it in their own language; English kept as the translation
-                text = suggestion.translated_suggestion or suggestion.suggestion_text
-                translated = suggestion.suggestion_text if suggestion.translated_suggestion else None
+        if not text:  # only the ER has suggestions: send the question with its translation
+            text, translated = suggestion.suggestion_text, suggestion.translated_suggestion
     if not text:
         raise HTTPException(status_code=422, detail="Message text is empty")
 
@@ -747,7 +795,7 @@ async def dismiss_suggestion(case_id: str, suggestion_id: str, request: Request,
     portal = _portal_role(request)
     target = convo.PORTAL_SUGGESTION_TARGET.get(portal)
     if not target:
-        raise HTTPException(status_code=403, detail="Only the EMT / attender or ER portal can dismiss suggestions")
+        raise HTTPException(status_code=403, detail="Only the ER portal has suggestions to dismiss")
     suggestion = get_suggestion(case_id, suggestion_id)
     if not suggestion:
         raise HTTPException(status_code=404, detail="Suggestion not found")
@@ -810,7 +858,7 @@ async def ws_case_conversation(websocket: WebSocket, case_id: str) -> None:
     """Live conversation channel for one case (both portals; admin read-only).
     Server events: message.created, message.updated, suggestions.updated, case.acuity_updated,
     case.updated, presence.recording. Client event: {"event": "presence.recording",
-    "data": {"is_recording": bool, "role"?: "attender" | "emt"}}."""
+    "data": {"is_recording": bool}}. The EMT portal speaks as the paramedic ("emt")."""
     token = next((p for p in websocket.scope.get("subprotocols", []) if p != "bearer"), "")
     try:
         role = await _authenticate_token(token)
@@ -889,3 +937,9 @@ async def ws_emt(websocket: WebSocket, case_id: str) -> None:
             await websocket.receive_text()
     except WebSocketDisconnect:
         hub.disconnect_emt(case_id, websocket)
+
+try:  # GoldenHour Shield security layer (app/security): additive, fail-open, ENABLE_SECURITY_LAYER
+    from app.security import install_security_layer
+    install_security_layer(app, authenticate=lambda token: _authenticate_token(token))
+except Exception:  # the security layer must never break core endpoints or WebSockets
+    pass

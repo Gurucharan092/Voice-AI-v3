@@ -20,6 +20,10 @@ def isolated_db(tmp_path, monkeypatch):
     get_settings.cache_clear()
     db_module._engine = None
     db_module.init_db()
+    # Provider health is process-wide: a test that fakes a dead key must not skip providers in the next
+    from app import ai_status
+
+    ai_status.reset()
 
     async def authenticate_test_token(token: str) -> str:
         roles = {"emt-test-token": "emt", "er-test-token": "er", "admin-test-token": "admin"}

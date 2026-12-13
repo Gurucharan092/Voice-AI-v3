@@ -12,6 +12,36 @@ def _slug(text: str, max_len: int = 20) -> str:
 
 
 CASE_REF_RE = re.compile(r"^#([A-Z0-9]{4,8})$")
+# Last token "CK" + 4 hex: CRC-16 of everything before "|CK". SMS can arrive cut short or with a
+# character changed; a packet whose checksum does not match is rejected instead of being read as
+# wrong vitals. Packets without the token (typed by hand, older phones) are still accepted.
+CHECKSUM_RE = re.compile(r"^CK([0-9A-F]{4})$")
+CHECKSUM_TOKEN_LEN = 7  # "|CK" + 4 hex
+
+
+def crc16(text: str) -> int:
+    """CRC-16/CCITT-FALSE (poly 0x1021, init 0xFFFF) over the ASCII text. Same in frontend/src/lib/sms.ts."""
+    crc = 0xFFFF
+    for byte in text.encode("ascii", errors="replace"):
+        crc ^= byte << 8
+        for _ in range(8):
+            crc = ((crc << 1) ^ 0x1021) if crc & 0x8000 else (crc << 1)
+            crc &= 0xFFFF
+    return crc
+
+
+def add_checksum(body: str) -> str:
+    return f"{body}|CK{crc16(body):04X}"
+
+
+def verify_checksum(packet: str) -> bool | None:
+    """True / False when the packet carries a checksum, None when it has none."""
+    raw = packet.strip()
+    body, sep, tail = raw.rpartition("|")
+    m = CHECKSUM_RE.match(tail.strip()) if sep else None
+    if not m:
+        return None
+    return crc16(body) == int(m.group(1), 16)
 
 
 def case_ref_token(case_id: str | None) -> str | None:
@@ -69,18 +99,20 @@ def encode_sms_packet(atmist: ATMIST, esi_level: int, case_id: str | None = None
     if ref:
         parts.append(ref)
 
+    # The body leaves room for the checksum token, so the whole SMS stays under 160 characters
+    limit = MAX_SMS_LENGTH - CHECKSUM_TOKEN_LEN
     packet = "|".join(parts)
-    if len(packet) >= MAX_SMS_LENGTH:
+    if len(packet) >= limit:
         # Trim treatment / complaint length if needed to guarantee <160 chars
         parts[2] = _slug(atmist.mechanism_or_complaint or "CASE", 12)
         packet = "|".join(parts)
-    if len(packet) >= MAX_SMS_LENGTH and ref:
+    if len(packet) >= limit and ref:
         # Keep the case reference: cut the middle, never the tail token
-        head = "|".join(parts[:-1])[: MAX_SMS_LENGTH - 2 - len(ref)].rstrip("|")
+        head = "|".join(parts[:-1])[: limit - 2 - len(ref)].rstrip("|")
         packet = f"{head}|{ref}"
-    if len(packet) >= MAX_SMS_LENGTH:
-        packet = packet[: MAX_SMS_LENGTH - 1]
-    return packet
+    if len(packet) >= limit:
+        packet = packet[: limit - 1].rstrip("|")
+    return add_checksum(packet)
 
 
 def decode_sms_packet(packet: str) -> tuple[ATMIST, int | None]:
@@ -89,6 +121,10 @@ def decode_sms_packet(packet: str) -> tuple[ATMIST, int | None]:
     tokens = [t.strip() for t in raw.split("|") if t.strip()]
     if not tokens or tokens[0] != "GH1":
         raise ValueError("Invalid SMS packet header: expected GH1|...")
+    if verify_checksum(raw) is False:
+        raise ValueError("SMS packet checksum mismatch: the message was cut or changed in transit")
+    if CHECKSUM_RE.match(tokens[-1]):
+        tokens = tokens[:-1]
 
     age = None
     sex = None

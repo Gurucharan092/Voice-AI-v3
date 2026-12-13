@@ -1,4 +1,4 @@
-"""Two-way attender / EMT <-> ER clinician conversation: audio storage, per-case WebSocket hub,
+"""Two-way paramedic (EMT) <-> ER clinician conversation: audio storage, per-case WebSocket hub,
 and the live turn pipeline (incremental ATMIST merge -> deterministic re-score -> acuity alert ->
 role-aware copilot suggestions)."""
 
@@ -40,14 +40,15 @@ from app.schema import AISuggestion, AI_SUGGESTION_LABEL, AcuitySnapshot, CaseMe
 
 log = logging.getLogger("goldenhour.conversation")
 
-# Portal role (from the sign-in token) -> conversation roles it may speak as
+# Portal role (from the sign-in token) -> conversation roles it may speak as. The ambulance side is
+# the paramedic only ("attender" remains a valid stored role for older messages, but cannot be sent).
 PORTAL_SENDER_ROLES: dict[str, tuple[str, ...]] = {
-    "emt": ("attender", "emt"),
+    "emt": ("emt",),
     "er": ("er_clinician",),
 }
-# Portal role -> which suggestions it sees
-PORTAL_SUGGESTION_TARGET: dict[str, str] = {"emt": "attender", "er": "er_clinician"}
-DEFAULT_SENDER_ROLE = {"emt": "attender", "er": "er_clinician"}
+# Portal role -> which suggestions it sees. Only the ER gets copilot suggestions.
+PORTAL_SUGGESTION_TARGET: dict[str, str] = {"er": "er_clinician"}
+DEFAULT_SENDER_ROLE = {"emt": "emt", "er": "er_clinician"}
 
 ALLOWED_AUDIO_TYPES: dict[str, str] = {
     "audio/webm": ".webm",
@@ -76,7 +77,7 @@ _SAFE_ID = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 def resolve_sender_role(portal_role: str, requested: Optional[str]) -> str:
     allowed = PORTAL_SENDER_ROLES.get(portal_role)
     if not allowed:
-        raise HTTPException(status_code=403, detail="Only the EMT / attender or ER portal can send messages")
+        raise HTTPException(status_code=403, detail="Only the EMT (paramedic) or ER portal can send messages")
     if not requested:
         return DEFAULT_SENDER_ROLE[portal_role]
     if requested not in allowed:
@@ -308,12 +309,13 @@ async def refresh_suggestions(case_id: str, preferred_language: Optional[str] = 
         "er_clinician": replace_active_suggestions(
             case_id, "er_clinician", drafts_to_rows(case_id, "er_clinician", result.er_clinician, result.provider)
         ),
-        "attender": replace_active_suggestions(
-            case_id, "attender", drafts_to_rows(case_id, "attender", result.attender, result.provider)
-        ),
     }
-    for target, suggestions in saved.items():
-        await conversation_hub.broadcast_suggestions(case_id, target, suggestions, result.provider, lang)
+    # Cases from before the paramedic-only change may still hold active ambulance-side suggestions:
+    # retire them (kept as "superseded" for the audit).
+    replace_active_suggestions(case_id, "attender", [])
+    await conversation_hub.broadcast_suggestions(
+        case_id, "er_clinician", saved["er_clinician"], result.provider, lang
+    )
     return saved
 
 
@@ -339,8 +341,8 @@ async def run_turn_pipeline(
     target_language: Optional[str] = None,
     on_case_updated: Optional[CaseUpdatedCallback] = None,
 ) -> None:
-    """After a new attender / EMT or ER message: translate (LLM if configured), merge ATMIST and
-    re-score (attender side only), raise an acuity alert on escalation, then refresh suggestions."""
+    """After a new paramedic or ER message: translate (LLM if configured), merge ATMIST and re-score
+    (ambulance side only), raise an acuity alert on escalation, then refresh the ER's suggestions."""
     try:
         async with _lock_for(case_id):
             await _translate_with_llm(case_id, message, target_language)

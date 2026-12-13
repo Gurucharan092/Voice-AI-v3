@@ -15,13 +15,14 @@ import {
   X,
 } from 'lucide-react';
 import {
-  dismissSuggestion,
   fetchConversation,
   fetchMessageAudioUrl,
   sendTextMessage,
   sendVoiceMessage,
 } from '../lib/api';
-import { detectRecorderFormat, playErChime, speakInLanguage, unlockAudio } from '../lib/audio';
+import { detectRecorderFormat, playErChime, speakInLanguage, stopSpeaking, unlockAudio } from '../lib/audio';
+import { bestAlternative, FATAL_SPEECH_ERRORS, speechErrorMessage } from '../lib/edge/deviceSpeech';
+import { maybeWav } from '../lib/wav';
 import { useConversationSocket } from '../hooks/useConversationSocket';
 import type { CasePayload } from '../types/handover';
 import type {
@@ -39,10 +40,11 @@ type SpeechLang = 'en-IN' | 'ta-IN' | 'hi-IN';
 interface SpeechRecLike {
   continuous: boolean;
   interimResults: boolean;
+  maxAlternatives: number;
   lang: string;
   onresult: ((ev: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
   onend: (() => void) | null;
-  onerror: (() => void) | null;
+  onerror: ((ev: { error?: string }) => void) | null;
   start: () => void;
   stop: () => void;
 }
@@ -53,14 +55,22 @@ const AUTO_PLAY_KEY = 'goldenhour.autoPlayErVoice';
 const DEFAULT_AI_LABEL = 'AI Support Suggestion — Clinician Verified Only';
 
 const ROLE_NAME: Record<SenderRole, string> = {
-  attender: 'Attender',
-  emt: 'EMT',
+  attender: 'Attender', // older messages only; the ambulance side is now the paramedic
+  emt: 'Paramedic',
   er_clinician: 'ER Doctor',
   ai_assistant: 'AI note',
   system: 'System',
 };
 
 const LANG_NAME: Record<string, string> = { en: 'English', ta: 'Tamil', hi: 'Hindi', mixed: 'Code-switched' };
+
+/** Language of a translation, read from its script (Tamil / Devanagari), else the fallback. */
+function scriptLang(text: string | null | undefined, fallback: AttenderLanguage): AttenderLanguage {
+  if (!text) return fallback;
+  if (/[\u0B80-\u0BFF]/.test(text)) return 'ta';
+  if (/[\u0900-\u097F]/.test(text)) return 'hi';
+  return fallback;
+}
 
 function langFamily(lang: SpeechLang): AttenderLanguage {
   return lang === 'ta-IN' ? 'ta' : lang === 'hi-IN' ? 'hi' : 'en';
@@ -177,7 +187,7 @@ function MessageBubble({
 }) {
   const fromAttenderSide = message.sender_role === 'attender' || message.sender_role === 'emt';
   const own = viewer === 'emt' ? fromAttenderSide : message.sender_role === 'er_clinician';
-  // An attender reading an ER message usually needs the translation: open it by default
+  // A paramedic reading an ER message in their language: open the translation by default
   const [showTranslation, setShowTranslation] = useState(viewer === 'emt' && message.sender_role === 'er_clinician');
 
   if (message.message_type === 'acuity_alert' || message.sender_role === 'system') {
@@ -210,13 +220,14 @@ function MessageBubble({
   const bubbleStyle = fromAttenderSide
     ? 'bg-amber-500/15 border-amber-500/40 text-amber-50'
     : 'bg-sky-500/15 border-sky-500/40 text-sky-50';
-  const translationLabel = fromAttenderSide ? 'English (clinical)' : `For attender (${LANG_NAME[attenderLang] || attenderLang})`;
+  const erTranslationLang = scriptLang(message.translated_text, attenderLang);
+  const translationLabel = fromAttenderSide ? 'English (clinical)' : `For paramedic (${LANG_NAME[erTranslationLang] || erTranslationLang})`;
   const speakTranslation = () => {
     if (fromAttenderSide) {
       void speakInLanguage(message.translated_text || message.raw_transcript || '', 'en');
     } else {
       const text = message.translated_text || message.raw_transcript || '';
-      void speakInLanguage(text, message.translated_text ? attenderLang : 'en', message.raw_transcript || undefined);
+      void speakInLanguage(text, message.translated_text ? erTranslationLang : 'en', message.raw_transcript || undefined);
     }
   };
 
@@ -281,6 +292,8 @@ export interface VoiceThreadProps {
   portal: 'emt' | 'er';
   /** Run browser SpeechRecognition alongside the recording (zero-key demo: the backend has no ASR). */
   browserSpeech?: boolean;
+  /** Send voice clips as WAV (the server's own Whisper cannot decode webm on its computer) */
+  wavUpload?: boolean;
   defaultSpeechLang?: SpeechLang;
   onCaseUpdated?: (updated: CasePayload) => void;
   className?: string;
@@ -290,6 +303,7 @@ export default function VoiceThread({
   caseId,
   portal,
   browserSpeech = true,
+  wavUpload = false,
   defaultSpeechLang = 'en-IN',
   onCaseUpdated,
   className = '',
@@ -303,14 +317,14 @@ export default function VoiceThread({
   const [presence, setPresence] = useState<SenderRole | null>(null);
   const [acuityUpdate, setAcuityUpdate] = useState<AcuityUpdate | null>(null);
   const [busySuggestion, setBusySuggestion] = useState<string | null>(null);
-  const [prompt, setPrompt] = useState<AISuggestion | null>(null);
   const [composer, setComposer] = useState('');
   const [sending, setSending] = useState(false);
   const [recording, setRecording] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [liveTranscript, setLiveTranscript] = useState('');
   const [speechLang, setSpeechLang] = useState<SpeechLang>(defaultSpeechLang);
-  const [speakerRole, setSpeakerRole] = useState<SenderRole>(portal === 'er' ? 'er_clinician' : 'attender');
+  // The EMT portal is the paramedic in the ambulance; the ER portal is the ER doctor
+  const speakerRole: SenderRole = portal === 'er' ? 'er_clinician' : 'emt';
   const [autoPlay, setAutoPlay] = useState<boolean>(() => portal === 'emt' && readAutoPlay());
 
   const listRef = useRef<HTMLUListElement | null>(null);
@@ -318,6 +332,8 @@ export default function VoiceThread({
   const streamRef = useRef<MediaStream | null>(null);
   const speechRecRef = useRef<SpeechRecLike | null>(null);
   const chunksRef = useRef<Blob[]>([]);
+  const speechEndedRef = useRef<boolean>(true);
+  const speechEndRef = useRef<(() => void) | null>(null);
   const transcriptRef = useRef('');
   const startedAtRef = useRef(0);
   const timerRef = useRef<number | null>(null);
@@ -326,14 +342,12 @@ export default function VoiceThread({
   const playQueueRef = useRef<Promise<void>>(Promise.resolve());
   const autoPlayRef = useRef(autoPlay);
   const attenderLangRef = useRef(attenderLang);
-  const promptRef = useRef<AISuggestion | null>(null);
   const presenceTimerRef = useRef<number | null>(null);
   const onCaseUpdatedRef = useRef(onCaseUpdated);
   const messagesRef = useRef<CaseMessage[]>([]);
   messagesRef.current = messages;
   autoPlayRef.current = autoPlay;
   attenderLangRef.current = attenderLang;
-  promptRef.current = prompt;
   onCaseUpdatedRef.current = onCaseUpdated;
 
   const ownSide = useCallback(
@@ -362,7 +376,6 @@ export default function VoiceThread({
     setSuggestions([]);
     setAcuityUpdate(null);
     setPresence(null);
-    setPrompt(null);
     void load();
   }, [load]);
 
@@ -391,9 +404,10 @@ export default function VoiceThread({
             el.onerror = () => resolve();
             el.play().catch(() => resolve());
           });
-          if (m.translated_text) await speakInLanguage(m.translated_text, attenderLangRef.current, m.raw_transcript || undefined);
+          if (m.translated_text)
+            await speakInLanguage(m.translated_text, scriptLang(m.translated_text, attenderLangRef.current), m.raw_transcript || undefined);
         } else if (m.translated_text) {
-          await speakInLanguage(m.translated_text, attenderLangRef.current, m.raw_transcript || undefined);
+          await speakInLanguage(m.translated_text, scriptLang(m.translated_text, attenderLangRef.current), m.raw_transcript || undefined);
         } else if (m.raw_transcript) {
           await speakInLanguage(m.raw_transcript, 'en');
         }
@@ -429,10 +443,10 @@ export default function VoiceThread({
           upsertMessage(evt.data);
           break;
         case 'suggestions.updated': {
-          // Follows the attender's latest language (they may switch from English to Tamil mid-call)
+          // Follows the paramedic's latest language (they may switch from English to Tamil mid-call)
           if (evt.data.attender_language) setAttenderLang(evt.data.attender_language);
-          const target = portal === 'er' ? 'er_clinician' : 'attender';
-          if (evt.data.target_role === target) {
+          // Only the ER has copilot suggestions
+          if (portal === 'er' && evt.data.target_role === 'er_clinician') {
             setSuggestions(evt.data.suggestions);
             if (evt.data.ai_label) setAiLabel(evt.data.ai_label);
           }
@@ -480,25 +494,24 @@ export default function VoiceThread({
       setSending(true);
       setError(null);
       try {
+        const clip = blob ? await maybeWav(blob, extension, wavUpload) : { blob: null, extension };
         const msg = await sendVoiceMessage(caseId, {
-          audio: blob,
-          extension,
+          audio: clip.blob,
+          extension: clip.extension,
           transcript,
           senderRole: speakerRole,
           targetLanguage,
           durationSec,
           speechLang,
-          suggestionId: promptRef.current?.id,
         });
         upsertMessage(msg);
-        setPrompt(null);
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Voice message failed to send');
       } finally {
         setSending(false);
       }
     },
-    [caseId, speakerRole, speechLang, targetLanguage, upsertMessage],
+    [caseId, speakerRole, speechLang, targetLanguage, upsertMessage, wavUpload],
   );
 
   const sendText = useCallback(
@@ -510,12 +523,11 @@ export default function VoiceThread({
         const msg = await sendTextMessage(caseId, {
           text: suggestion ? undefined : text,
           senderRole: speakerRole,
-          suggestionId: suggestion?.id ?? promptRef.current?.id,
+          suggestionId: suggestion?.id,
           targetLanguage,
         });
         upsertMessage(msg);
         if (!suggestion) setComposer('');
-        setPrompt(null);
         if (suggestion) setSuggestions((prev) => prev.filter((s) => s.id !== suggestion.id));
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Message failed to send');
@@ -530,29 +542,6 @@ export default function VoiceThread({
     setBusySuggestion(s.id);
     try {
       await sendText('', s);
-    } finally {
-      setBusySuggestion(null);
-    }
-  };
-
-  const handleUseAsPrompt = (s: AISuggestion) => {
-    setPrompt(s);
-    if (portal === 'emt') {
-      // Hands-free: read the prompt to the attender in their language
-      void unlockAudio();
-      void speakInLanguage(s.translated_suggestion || s.suggestion_text, s.translated_suggestion ? attenderLang : 'en', s.suggestion_text);
-    }
-  };
-
-  const handleDismiss = async (s: AISuggestion) => {
-    setBusySuggestion(s.id);
-    setSuggestions((prev) => prev.filter((x) => x.id !== s.id));
-    if (prompt?.id === s.id) setPrompt(null);
-    try {
-      await dismissSuggestion(caseId, s.id);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not dismiss suggestion');
-      void load();
     } finally {
       setBusySuggestion(null);
     }
@@ -611,10 +600,26 @@ export default function VoiceThread({
     [cleanupRecording, sendVoice],
   );
 
-  const stopRecording = useCallback(() => {
+  const stopRecording = useCallback(async () => {
     if (!recordingRef.current) return;
     recordingRef.current = false;
     sendWs({ event: 'presence.recording', data: { is_recording: false, role: speakerRole } });
+    // The recogniser runs about half a second behind: let it finish the last phrase (max 1.5 s)
+    const speech = speechRecRef.current;
+    if (speech && !speechEndedRef.current) {
+      await new Promise<void>((resolve) => {
+        const timer = window.setTimeout(resolve, 1500);
+        speechEndRef.current = () => {
+          window.clearTimeout(timer);
+          resolve();
+        };
+        try {
+          speech.stop();
+        } catch {
+          resolve();
+        }
+      });
+    }
     const rec = recorderRef.current;
     if (rec && rec.state === 'recording') {
       rec.stop(); // onstop -> finishRecording
@@ -626,6 +631,7 @@ export default function VoiceThread({
   const startRecording = useCallback(async () => {
     if (recordingRef.current || sending) return;
     setError(null);
+    stopSpeaking(); // talking cuts off any prompt or message being read out
     void unlockAudio();
     chunksRef.current = [];
     transcriptRef.current = '';
@@ -651,28 +657,40 @@ export default function VoiceThread({
         const rec = new SpeechCtor();
         rec.continuous = true;
         rec.interimResults = true;
+        rec.maxAlternatives = 3;
         rec.lang = speechLang;
         let committed = '';
+        let fatal = false;
         rec.onresult = (ev) => {
           let full = committed;
-          for (let i = 0; i < ev.results.length; i++) full += (full ? ' ' : '') + ev.results[i][0].transcript;
+          for (let i = 0; i < ev.results.length; i++) full += (full ? ' ' : '') + bestAlternative(ev.results[i]);
           const cleaned = full.replace(/\s+/g, ' ').trim();
           transcriptRef.current = cleaned;
           setLiveTranscript(cleaned);
         };
         rec.onend = () => {
-          if (recordingRef.current) {
+          if (recordingRef.current && !fatal) {
             committed = transcriptRef.current;
             try {
               rec.start();
+              return;
             } catch {
               // already stopping
             }
           }
+          speechEndedRef.current = true;
+          speechEndRef.current?.();
+          speechEndRef.current = null;
         };
-        rec.onerror = () => {
-          // Keep recording audio even if the recognizer fails
+        rec.onerror = (ev) => {
+          // The audio is still recorded and sent; only the transcript / translation is missing
+          const code = ev?.error ?? '';
+          if (FATAL_SPEECH_ERRORS.has(code)) {
+            fatal = true; // restarting cannot help: stop the restart loop
+            setError(speechErrorMessage(code, !navigator.onLine).replace('type the handover below', 'type your message'));
+          }
         };
+        speechEndedRef.current = false;
         rec.start();
         speechRecRef.current = rec;
       } catch {
@@ -712,7 +730,7 @@ export default function VoiceThread({
     timerRef.current = window.setInterval(() => {
       const sec = (Date.now() - startedAtRef.current) / 1000;
       setElapsed(sec);
-      if (sec >= MAX_CLIP_SEC) stopRecording();
+      if (sec >= MAX_CLIP_SEC) void stopRecording();
     }, 200);
   }, [browserSpeech, finishRecording, sendWs, sending, speakerRole, speechLang, stopRecording]);
 
@@ -722,7 +740,7 @@ export default function VoiceThread({
     e.preventDefault();
     if (recordingRef.current) {
       pressRef.current = null;
-      stopRecording();
+      void stopRecording();
       return;
     }
     pressRef.current = { at: Date.now(), startedHere: true };
@@ -731,12 +749,12 @@ export default function VoiceThread({
   const onPointerUp = () => {
     const press = pressRef.current;
     pressRef.current = null;
-    if (press?.startedHere && recordingRef.current && Date.now() - press.at >= HOLD_TO_TALK_MS) stopRecording();
+    if (press?.startedHere && recordingRef.current && Date.now() - press.at >= HOLD_TO_TALK_MS) void stopRecording();
   };
   const onKeyDown = (e: ReactKeyboardEvent<HTMLButtonElement>) => {
     if (e.key === ' ' || e.key === 'Enter') {
       e.preventDefault();
-      if (recordingRef.current) stopRecording();
+      if (recordingRef.current) void stopRecording();
       else void startRecording();
     }
   };
@@ -749,12 +767,8 @@ export default function VoiceThread({
   };
 
   const presenceText = presence ? `${presence === 'er_clinician' ? 'ER Doctor' : ROLE_NAME[presence]} is recording…` : null;
-  const promptText = prompt
-    ? portal === 'emt'
-      ? prompt.translated_suggestion || prompt.suggestion_text
-      : prompt.suggestion_text
-    : null;
-
+  // The ER sees only the two highest-priority questions, each sent with one click
+  const topSuggestions = suggestions.slice(0, 2);
   return (
     <section
       className={`rounded-2xl bg-slate-900/90 border border-slate-800 p-3 space-y-3 ${className}`}
@@ -786,7 +800,7 @@ export default function VoiceThread({
         )}
         {portal === 'er' && attenderLang !== 'en' && (
           <span className="ml-auto text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">
-            Attender speaks {LANG_NAME[attenderLang]}: your messages are translated
+            Paramedic speaks {LANG_NAME[attenderLang]}: your messages are translated
           </span>
         )}
       </header>
@@ -817,28 +831,16 @@ export default function VoiceThread({
         ))}
       </ul>
 
-      <CopilotBar
-        viewer={portal}
-        aiLabel={aiLabel}
-        suggestions={suggestions}
-        busyId={busySuggestion}
-        acuityUpdate={acuityUpdate}
-        onCloseAcuity={() => setAcuityUpdate(null)}
-        onSend={(s) => void handleSendSuggestion(s)}
-        onUseAsPrompt={handleUseAsPrompt}
-        onDismiss={(s) => void handleDismiss(s)}
-      />
-
-      {promptText && (
-        <div className="flex items-start gap-2 rounded-xl border border-violet-500/50 bg-violet-500/10 px-3 py-2">
-          <p className="text-xs text-violet-100 flex-1">
-            <span className="font-bold">Prompt:</span> {promptText}
-            <span className="block text-[10px] opacity-70">Record your reply, or type it below.</span>
-          </p>
-          <button type="button" onClick={() => setPrompt(null)} aria-label="Clear prompt" className="p-1 rounded hover:bg-white/10">
-            <X className="w-3.5 h-3.5" />
-          </button>
-        </div>
+      {portal === 'er' && (
+        <CopilotBar
+          aiLabel={aiLabel}
+          suggestions={topSuggestions}
+          busyId={busySuggestion}
+          disabled={sending || recording}
+          acuityUpdate={acuityUpdate}
+          onCloseAcuity={() => setAcuityUpdate(null)}
+          onSend={(s) => void handleSendSuggestion(s)}
+        />
       )}
 
       {error && (
@@ -915,22 +917,6 @@ export default function VoiceThread({
                 <option value="hi-IN">हिंदी Hindi</option>
               </select>
             </label>
-            {portal === 'emt' && (
-              <div className="flex rounded-lg overflow-hidden border border-slate-700" role="group" aria-label="Speaking as">
-                {(['attender', 'emt'] as const).map((r) => (
-                  <button
-                    key={r}
-                    type="button"
-                    onClick={() => setSpeakerRole(r)}
-                    disabled={recording}
-                    aria-pressed={speakerRole === r}
-                    className={`px-2 py-0.5 font-bold ${speakerRole === r ? 'bg-amber-500 text-slate-950' : 'bg-slate-950 text-slate-300'}`}
-                  >
-                    {ROLE_NAME[r]}
-                  </button>
-                ))}
-              </div>
-            )}
           </div>
         </div>
       </div>

@@ -59,7 +59,14 @@ class Settings(BaseSettings):
     # Secret in the SMS gateway URL (/api/sms/webhook?token=...). Empty = webhook switched off.
     sms_webhook_token: str = ""
     local_whisper_model: str = "small"
+    # 0 = auto. Beam search: 1 (greedy) for large models on a CPU, where 5 beams cost ~2x the time;
+    # 5 for small models. Threads: half the logical cores (the physical ones), at least 4.
+    local_whisper_beam_size: int = 0
+    local_whisper_cpu_threads: int = 0
     mock_ai_fallback: bool = False
+    # When every AI provider fails (key missing, revoked, out of quota, no internet), use the rules
+    # parser instead of failing the handover, and tell the phone to recognise speech itself.
+    keyless_fallback: bool = True
     # Demo sign-in ("Continue as EMT / ER" without an account), for judges and local runs without
     # Supabase. "auto" = on only while Supabase auth is not configured; "on" / "off" force it.
     demo_mode: str = "auto"

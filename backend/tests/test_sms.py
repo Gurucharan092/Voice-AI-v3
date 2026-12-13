@@ -2,7 +2,12 @@
 
 import pytest
 from app.schema import ATMIST, Vitals
-from app.sms import decode_sms_packet, encode_sms_packet
+from app.sms import crc16, decode_sms_packet, encode_sms_packet, verify_checksum
+
+
+def _body(packet: str) -> str:
+    """The packet without its trailing |CKxxxx checksum token."""
+    return packet.rsplit("|", 1)[0]
 
 
 def test_sms_round_trip_matches_blueprint_example():
@@ -16,7 +21,9 @@ def test_sms_round_trip_matches_blueprint_example():
         eta_min=7,
     )
     packet = encode_sms_packet(src, esi_level=1)
-    assert packet == "GH1|M48|CHEST_PAIN_30M|BP90/60|HR118|SPO94|ASPIRIN|ESI1|ETA7M"
+    body = "GH1|M48|CHEST_PAIN_30M|BP90/60|HR118|SPO94|ASPIRIN|ESI1|ETA7M"
+    assert packet == f"{body}|CK{crc16(body):04X}"
+    assert verify_checksum(packet) is True
     assert len(packet) < 160
 
     decoded, claimed_esi = decode_sms_packet(packet)
@@ -62,7 +69,7 @@ def test_case_reference_round_trip_and_blueprint_packet_unchanged():
     plain = encode_sms_packet(src, esi_level=1)
     with_ref = encode_sms_packet(src, esi_level=1, case_id="GH-A1B2C3")
     assert extract_case_ref(plain) is None
-    assert with_ref == plain + "|#A1B2C3"
+    assert _body(with_ref) == _body(plain) + "|#A1B2C3"
     assert extract_case_ref(with_ref) == "GH-A1B2C3"
     decoded, _ = decode_sms_packet(with_ref)
     assert decoded.vitals.sbp == 90
@@ -123,3 +130,35 @@ def test_sms_ingest_updates_existing_case_instead_of_duplicating():
         assert body["atmist"]["eta_min"] == 4
         assert body["timeline"][-1]["source"] == "sms"
         assert len(client.get("/api/cases", headers=er_auth).json()) == n_before
+
+
+def test_checksum_catches_a_changed_or_cut_sms_and_old_packets_still_work():
+    src = ATMIST(age=48, sex="M", mechanism_or_complaint="chest pain", vitals=Vitals(sbp=90, dbp=60, hr=118))
+    packet = encode_sms_packet(src, esi_level=1, case_id="GH-A1B2C3")
+    assert verify_checksum(packet) is True
+    # One digit changed in transit (BP 90 -> 98) must not become a wrong blood pressure on the ER board
+    with pytest.raises(ValueError, match="checksum"):
+        decode_sms_packet(packet.replace("BP90/60", "BP98/60"))
+    # A packet without a checksum (typed by hand, older phone) is still read
+    assert verify_checksum(_body(packet)) is None
+    decoded, _ = decode_sms_packet(_body(packet))
+    assert decoded.vitals.sbp == 90
+    # The checksum token never shows up as a treatment
+    decoded, _ = decode_sms_packet(packet)
+    assert decoded.treatments == []
+
+
+def test_sms_ingest_keeps_the_case_id_the_phone_made():
+    """An offline phone makes the case id; the SMS creates the case under it so a later upload merges."""
+    from fastapi.testclient import TestClient
+    from app.main import app
+
+    er_auth = {"Authorization": "Bearer er-test-token"}
+    src = ATMIST(age=61, sex="F", mechanism_or_complaint="chest pain", vitals=Vitals(sbp=100, dbp=70))
+    packet = encode_sms_packet(src, esi_level=2, case_id="GH-E0FF1C")
+    with TestClient(app) as client:
+        resp = client.post("/api/sms/ingest", json={"packet": packet}, headers=er_auth)
+        assert resp.status_code == 200
+        assert resp.json()["case"]["id"] == "GH-E0FF1C"
+        bad = client.post("/api/sms/ingest", json={"packet": packet.replace("BP100", "BP180")}, headers=er_auth)
+        assert bad.status_code == 400

@@ -8,6 +8,7 @@ import httpx
 from pydantic import ValidationError
 
 from app import usage
+from app import ai_status
 from app.config import get_settings
 from app.schema import ATMIST, ExtractionFlag, Vitals
 
@@ -909,7 +910,7 @@ async def extract_atmist(
     question_id: Optional[str] = None,
     is_update: bool = False,
 ) -> ExtractionOutcome:
-    """Extract & validate ATMIST JSON from transcript using Groq Llama -> Gemini Flash failover."""
+    """Extract & validate ATMIST JSON: Groq -> Gemini -> local Ollama -> deterministic rules parser."""
     settings = get_settings()
     normalized = _join_answer_numbers(normalize_transcript(transcript), question_id)
     user_prompt = _build_user_prompt(normalized, question_id=question_id, is_update=is_update)
@@ -921,9 +922,14 @@ async def extract_atmist(
     # Primary: Groq with 1 retry for malformed JSON only. A timeout or HTTP error goes straight to
     # Gemini, so a slow provider never costs two full timeouts.
     for attempt in range(2):
+        if ai_status.is_down("groq"):
+            errors.append("groq: skipped, known down")
+            break
         try:
             candidate = await _call_groq_llama(user_prompt)
+            ai_status.record_success("groq")
         except Exception as exc:
+            ai_status.record_failure("groq", exc=exc)
             errors.append(f"groq attempt {attempt + 1}: {_describe(exc)}")
             break
         try:
@@ -942,7 +948,14 @@ async def extract_atmist(
 
     # Failover: Gemini Flash
     try:
-        raw_output = await _call_gemini_flash(user_prompt)
+        try:
+            if ai_status.is_down("gemini"):
+                raise ExtractionError("gemini: skipped, known down")
+            raw_output = await _call_gemini_flash(user_prompt)
+            ai_status.record_success("gemini")
+        except Exception as exc:
+            ai_status.record_failure("gemini", exc=exc)
+            raise
         parsed = json.loads(_strip_json_fences(raw_output))
         atmist, flags = validate_and_sanitize_atmist(parsed, normalized)
         atmist = _fill_asked_field(_fill_missing_avpu(atmist, normalized), normalized, question_id)
@@ -974,13 +987,16 @@ async def extract_atmist(
         except Exception as exc:
             errors.append(f"ollama: {_describe(exc)}")
 
-    if settings.mock_ai_fallback:
+    # Last rung: the deterministic rules parser, the same one the phone runs on-device when it has no
+    # data. It only reads numbers that were said, and the paramedic confirms every number in the
+    # read-back, so a dead / revoked / out-of-quota key never loses a handover.
+    if settings.mock_ai_fallback or settings.keyless_fallback:
         atmist = _rule_based_fallback_parse(normalized, question_id=question_id)
         atmist, flags = validate_and_sanitize_atmist(atmist.model_dump(), normalized)
         return ExtractionOutcome(
             atmist=atmist,
             raw_llm_output=atmist.model_dump_json(),
-            provider="mock-rule-fallback",
+            provider="mock-rule-fallback" if settings.mock_ai_fallback else "rules-fallback (AI keys failed)",
             flags=flags,
             normalized_transcript=normalized,
         )

@@ -86,6 +86,42 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   });
 }
 
+// ---------------------------------------------------------------------------------------------
+// Stopping speech: a tap on any answer / record button cuts off the prompt that is playing
+// ---------------------------------------------------------------------------------------------
+
+let speechGen = 0; // bumped by stopSpeaking(); every speak call checks it after each await
+let currentPromptAudio: HTMLAudioElement | null = null;
+let resolveCurrentPrompt: (() => void) | null = null;
+
+/** The current speech generation. Capture it before a multi-step sequence and compare after each step. */
+export function currentSpeechGen(): number {
+  return speechGen;
+}
+
+/**
+ * Stop whatever the app is saying right now (a pre-recorded prompt clip or the device voice) and
+ * cancel anything queued after it in the same sequence (e.g. "Is that correct?" after the read-back).
+ */
+export function stopSpeaking(): void {
+  speechGen += 1;
+  if (currentPromptAudio) {
+    try {
+      currentPromptAudio.pause();
+      currentPromptAudio.currentTime = 0;
+    } catch {
+      // ignore
+    }
+    currentPromptAudio = null;
+  }
+  if (resolveCurrentPrompt) {
+    const done = resolveCurrentPrompt;
+    resolveCurrentPrompt = null;
+    done();
+  }
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+}
+
 /**
  * Plays a follow-up question. Order: pre-generated mp3 (/prompts/<lang>/<id>.mp3, made by
  * backend/scripts/generate_prompt_audio.py) -> device Tamil/Hindi voice -> English voice reading the
@@ -97,17 +133,26 @@ export async function speakPrompt(
   fallbackText: string,
   englishText?: string,
 ): Promise<void> {
+  const gen = speechGen;
   const staticUrl = `/prompts/${language}/${questionId}.mp3`;
   try {
     const res = await fetch(staticUrl, { method: 'HEAD' });
+    if (gen !== speechGen) return; // stopped while checking for the clip
     const type = res.headers.get('content-type') || '';
     // Vite's dev server answers unknown paths with index.html (200), so check it is really audio
     if (res.ok && type.startsWith('audio')) {
       await new Promise<void>((resolve) => {
         const audio = new Audio(staticUrl);
-        audio.onended = () => resolve();
-        audio.onerror = () => resolve();
-        audio.play().catch(() => resolve());
+        const finish = () => {
+          if (currentPromptAudio === audio) currentPromptAudio = null;
+          if (resolveCurrentPrompt === finish) resolveCurrentPrompt = null;
+          resolve();
+        };
+        currentPromptAudio = audio;
+        resolveCurrentPrompt = finish;
+        audio.onended = finish;
+        audio.onerror = finish;
+        audio.play().catch(finish);
       });
       return;
     }
@@ -121,6 +166,7 @@ export async function speakPrompt(
 
   const wanted = language === 'ta' ? 'ta' : language === 'hi' ? 'hi' : 'en';
   const voices = await loadVoices();
+  if (gen !== speechGen) return;
   const nativeVoice = voices.find((v) => v.lang.toLowerCase().startsWith(wanted));
   const useEnglish = wanted !== 'en' && !nativeVoice && Boolean(englishText);
   const text = useEnglish ? (englishText as string) : fallbackText;
@@ -150,7 +196,9 @@ export async function speakPrompt(
 /** Speak a dynamic sentence (the vitals read-back) with an Indian-English voice. */
 export async function speakText(text: string): Promise<void> {
   if (!text || !('speechSynthesis' in window)) return;
+  const gen = speechGen;
   const voices = await loadVoices();
+  if (gen !== speechGen) return;
   const voice =
     voices.find((v) => v.lang.toLowerCase() === 'en-in') || voices.find((v) => v.lang.toLowerCase().startsWith('en'));
   await new Promise<void>((resolve) => {
@@ -195,7 +243,9 @@ export function detectRecorderFormat(): { mimeType: string; extension: string } 
  */
 export async function speakInLanguage(text: string, language: 'ta' | 'hi' | 'en', englishFallback?: string): Promise<void> {
   if (!text || !('speechSynthesis' in window)) return;
+  const gen = speechGen;
   const voices = await loadVoices();
+  if (gen !== speechGen) return;
   const nativeVoice = voices.find((v) => v.lang.toLowerCase().startsWith(language));
   const useEnglish = language !== 'en' && !nativeVoice && Boolean(englishFallback);
   const say = useEnglish ? (englishFallback as string) : text;

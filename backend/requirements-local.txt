@@ -1,5 +1,6 @@
 # Extra packages for the local-AI image (docker-compose.local-ai.yml builds with LOCAL_AI=true).
 # Not needed for the default no-key mode or the cloud (Groq / Gemini) mode.
 faster-whisper==1.2.1
-# av 15+ removed the metadata_errors option faster-whisper 1.2.1 passes to av.open()
-av==14.2.0
+# The backend decodes audio itself (app/asr.py _decode_audio_16k), so any PyAV works. PyAV 15.1+
+# is needed on Python 3.13 / 3.14 (Windows wheels); faster-whisper's own loader breaks on 15+.
+av>=14.2

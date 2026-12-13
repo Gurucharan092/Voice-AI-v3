@@ -16,6 +16,26 @@ export function caseRefToken(caseId?: string | null): string | null {
   return ref.length >= 4 ? `#${ref.slice(0, 8)}` : null;
 }
 
+/** CRC-16/CCITT-FALSE, the same as crc16() in backend/app/sms.py. */
+export function crc16(text: string): number {
+  let crc = 0xffff;
+  for (let i = 0; i < text.length; i++) {
+    const code = text.charCodeAt(i);
+    crc ^= (code < 128 ? code : 63) << 8; // non-ASCII never occurs in a packet; '?' like Python's errors="replace"
+    for (let b = 0; b < 8; b++) {
+      crc = crc & 0x8000 ? ((crc << 1) ^ 0x1021) & 0xffff : (crc << 1) & 0xffff;
+    }
+  }
+  return crc;
+}
+
+/** Last token "CK" + 4 hex: lets the ER server reject an SMS that arrived cut short or changed. */
+export function addChecksum(body: string): string {
+  return `${body}|CK${crc16(body).toString(16).toUpperCase().padStart(4, '0')}`;
+}
+
+const CHECKSUM_TOKEN_LEN = 7; // "|CK" + 4 hex
+
 export function encodeSmsPacket(atmist: ATMIST, esiLevel: number, caseId?: string | null): string {
   const parts: string[] = ['GH1'];
   const sex = atmist.sex || 'U';
@@ -43,16 +63,19 @@ export function encodeSmsPacket(atmist: ATMIST, esiLevel: number, caseId?: strin
   const ref = caseRefToken(caseId);
   if (ref) parts.push(ref);
 
+  // The body leaves room for the checksum token, so the whole SMS stays under 160 characters
+  const limit = 160 - CHECKSUM_TOKEN_LEN;
   let packet = parts.join('|');
-  if (packet.length >= 160) {
+  if (packet.length >= limit) {
     parts[2] = slug(atmist.mechanism_or_complaint || 'CASE', 12);
     packet = parts.join('|');
   }
-  if (packet.length >= 160 && ref) {
-    const head = parts.slice(0, -1).join('|').slice(0, 160 - 2 - ref.length).replace(/\|+$/, '');
+  if (packet.length >= limit && ref) {
+    const head = parts.slice(0, -1).join('|').slice(0, limit - 2 - ref.length).replace(/\|+$/, '');
     packet = `${head}|${ref}`;
   }
-  return packet.slice(0, 159);
+  if (packet.length >= limit) packet = packet.slice(0, limit - 1).replace(/\|+$/, '');
+  return addChecksum(packet);
 }
 
 const ER_SMS_NUMBER = ((import.meta as { env?: Record<string, string | undefined> }).env?.VITE_ER_SMS_NUMBER || '').trim();

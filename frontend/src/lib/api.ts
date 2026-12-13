@@ -1,4 +1,4 @@
-import type { CasePayload, HandoverResponse } from '../types/handover';
+import type { ATMIST, CasePayload, HandoverResponse } from '../types/handover';
 import type { AttenderLanguage, CaseMessage, ConversationResponse, SenderRole } from '../types/conversation';
 import { getAccessToken } from './supabase';
 
@@ -85,6 +85,23 @@ export interface HealthStatus {
   local_asr?: boolean;
   local_llm?: boolean;
   local_llm_model?: string | null;
+  /** This computer's own Whisper: off | not_installed | loading | ready | failed */
+  local_asr_status?: { state: string; detail: string | null };
+  /** The server's computer cannot decode webm / mp4 (PyAV blocked): send WAV to its Whisper */
+  local_asr_wav_only?: boolean;
+  /** Rules parser + phone speech recognition take over when every AI provider fails */
+  keyless_fallback?: boolean;
+  /** Live key health: a key can be set and still be revoked, out of quota or unreachable */
+  ai?: AiStatus;
+}
+
+export type AiKeyState = 'ok' | 'unknown' | 'missing' | 'invalid_key' | 'quota' | 'unreachable' | 'provider_error' | 'error';
+
+export interface AiStatus {
+  groq: { state: AiKeyState; reason: string | null };
+  gemini: { state: AiKeyState; reason: string | null };
+  cloud_ok: boolean;
+  mode: 'cloud' | 'fallback';
 }
 
 export async function fetchHealth(): Promise<HealthStatus> {
@@ -380,4 +397,19 @@ export function fetchMessageAudioUrl(audioPath: string): Promise<string> {
     audioUrlCache.set(audioPath, pending);
   }
   return pending;
+}
+
+/** On-device fallback catching up: the 2G-size packet over weak data, then the full transcript once
+ * data is back, under the case id the phone made (backend: POST /api/cases/{id}/reconcile). */
+export async function reconcileCase(
+  caseId: string,
+  body: { packet?: string; transcript?: string; atmist?: ATMIST; vitals_confirmed?: boolean },
+  timeoutMs = 8000,
+): Promise<HandoverResponse> {
+  const resp = await fetchWithTimeout(
+    apiUrl(`/api/cases/${caseId}/reconcile`),
+    { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) },
+    timeoutMs,
+  );
+  return parseJsonOrThrow<HandoverResponse>(resp);
 }

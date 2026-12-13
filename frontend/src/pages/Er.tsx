@@ -23,6 +23,7 @@ import { useCaseSocket } from '../hooks/useCaseSocket';
 import VoiceThread from '../components/VoiceThread';
 import type { CasePayload } from '../types/handover';
 import SignOutButton from '../auth/SignOutButton';
+import SecurityLayerOverlay from '../components/security/SecurityLayerOverlay';
 
 const ESI_COLORS: Record<number, string> = {
   1: 'bg-rose-600 text-white border-rose-400',
@@ -90,6 +91,9 @@ export default function ErPage() {
   }, []);
 
   // No cloud key and no local model: handovers are read by the deterministic keyword parser
+  // Same rules as the EMT screen: who transcribes the doctor's voice clips when cloud keys fail
+  const erKeysWork = Boolean(health?.groq_configured || health?.gemini_configured) && health?.ai?.mode !== 'fallback';
+  const erLocalWhisperReady = Boolean(health?.local_asr) && (health?.local_asr_status?.state ?? 'ready') === 'ready';
   const aiKeyNotSet = Boolean(health && !health.groq_configured && !health.gemini_configured && !health.local_llm);
 
   useEffect(() => {
@@ -194,6 +198,7 @@ export default function ErPage() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-6">
+      <SecurityLayerOverlay portal="er" caseId={activeCase?.id ?? null} />
       {/* Header */}
       <header className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-800">
         <div className="flex items-center gap-3">
@@ -701,7 +706,8 @@ export default function ErPage() {
                 key={activeCase.id}
                 caseId={activeCase.id}
                 portal="er"
-                browserSpeech={!(health?.groq_configured || health?.gemini_configured || health?.local_asr)}
+                browserSpeech={!(erKeysWork || erLocalWhisperReady)}
+                wavUpload={Boolean(health?.local_asr_wav_only) && !erKeysWork}
                 onCaseUpdated={(updated) =>
                   setCases((prev) => prev.map((c) => (c.id === updated.id ? updated : c)))
                 }
