@@ -1,0 +1,94 @@
+[
+ {
+  "path": "research/independent_voice_agent/models/muril-base-cased/pytorch_model.bin",
+  "size": 953477430,
+  "sha256": "e65e3b7aaa3ce16d23fc4218783efd0417880655f8f398e6cb1a111a0de0c95f",
+  "parts": [
+   "muril-base-cased__pytorch_model.bin.part01",
+   "muril-base-cased__pytorch_model.bin.part02",
+   "muril-base-cased__pytorch_model.bin.part03",
+   "muril-base-cased__pytorch_model.bin.part04",
+   "muril-base-cased__pytorch_model.bin.part05",
+   "muril-base-cased__pytorch_model.bin.part06",
+   "muril-base-cased__pytorch_model.bin.part07",
+   "muril-base-cased__pytorch_model.bin.part08",
+   "muril-base-cased__pytorch_model.bin.part09",
+   "muril-base-cased__pytorch_model.bin.part10",
+   "muril-base-cased__pytorch_model.bin.part11"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/round2/muril_picker/model.safetensors",
+  "size": 950442236,
+  "sha256": "0cb768b5c2911b2395851c9b15466347d46c1030de8fce3c7026f131440e35d1",
+  "parts": [
+   "muril_picker__model.safetensors.part01",
+   "muril_picker__model.safetensors.part02",
+   "muril_picker__model.safetensors.part03",
+   "muril_picker__model.safetensors.part04",
+   "muril_picker__model.safetensors.part05",
+   "muril_picker__model.safetensors.part06",
+   "muril_picker__model.safetensors.part07",
+   "muril_picker__model.safetensors.part08",
+   "muril_picker__model.safetensors.part09",
+   "muril_picker__model.safetensors.part10",
+   "muril_picker__model.safetensors.part11"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/indicconformer-hi/model.int8.onnx",
+  "size": 196977855,
+  "sha256": "b99a01834cd1a72cd9be682a0b9543df6b152ef7dfceba88d3dbf59fbb77075d",
+  "parts": [
+   "indicconformer-hi__model.int8.onnx.part01",
+   "indicconformer-hi__model.int8.onnx.part02",
+   "indicconformer-hi__model.int8.onnx.part03"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/indicconformer-hi-only/model.int8.onnx",
+  "size": 137677313,
+  "sha256": "c2044177b6d44494fe40be755466845a4c7bd1b5a5d1f6a15b33b2b4ba6011cd",
+  "parts": [
+   "indicconformer-hi-only__model.int8.onnx.part01",
+   "indicconformer-hi-only__model.int8.onnx.part02"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/indicconformer-ta/encoder.int8.onnx",
+  "size": 186137274,
+  "sha256": "7ffc810e1d99d3c957317b62b3b4c7f6955df25faf902e502ed14c54565dbf87",
+  "parts": [
+   "indicconformer-ta__encoder.int8.onnx.part01",
+   "indicconformer-ta__encoder.int8.onnx.part02",
+   "indicconformer-ta__encoder.int8.onnx.part03"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/indicconformer-te/model.int8.onnx",
+  "size": 137677313,
+  "sha256": "d615acecbfcffca3fa04ed8bc62284ba30cf48f90f537d4d0040b1b0e75f0b1c",
+  "parts": [
+   "indicconformer-te__model.int8.onnx.part01",
+   "indicconformer-te__model.int8.onnx.part02"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/parakeet-en/model.int8.onnx",
+  "size": 131652171,
+  "sha256": "9177a9146cf32ee0cc8152276ef95116f312018d316be37ccf57f7efea81fc1a",
+  "parts": [
+   "parakeet-en__model.int8.onnx.part01",
+   "parakeet-en__model.int8.onnx.part02"
+  ]
+ },
+ {
+  "path": "research/independent_voice_agent/models/parakeet-en-tdt/encoder.int8.onnx",
+  "size": 131113202,
+  "sha256": "0f35509ddeb9b39002fb077d979a9fe74f06eb0bc4dd5c34f512f82e5111d657",
+  "parts": [
+   "parakeet-en-tdt__encoder.int8.onnx.part01",
+   "parakeet-en-tdt__encoder.int8.onnx.part02"
+  ]
+ }
+]
