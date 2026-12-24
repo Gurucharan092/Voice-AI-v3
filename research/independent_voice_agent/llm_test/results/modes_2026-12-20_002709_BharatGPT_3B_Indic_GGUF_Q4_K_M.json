@@ -1,0 +1,623 @@
+{
+ "model": "hf.co/QuantFactory/BharatGPT-3B-Indic-GGUF:Q4_K_M",
+ "totals": {
+  "lists": {
+   "wanted": 82,
+   "missed": 59,
+   "invented": 4,
+   "not given listed": 0,
+   "seconds": 36.84190800200304
+  },
+  "by_language": {
+   "lists ta": {
+    "cases": 5,
+    "wanted": 36,
+    "missed": 36,
+    "invented": 0,
+    "not given listed": 0
+   },
+   "lists hi": {
+    "cases": 2,
+    "wanted": 14,
+    "missed": 14,
+    "invented": 0,
+    "not given listed": 0
+   },
+   "lists en": {
+    "cases": 5,
+    "wanted": 32,
+    "missed": 9,
+    "invented": 4,
+    "not given listed": 0
+   }
+  }
+ },
+ "answers": [
+  {
+   "mode": "lists",
+   "case": "free_1_asthma",
+   "language": "ta",
+   "seconds": 8.5,
+   "answer": {
+    "type": "question",
+    "analyticsId": "123",
+    "question": "என்றும் என்றும் கூறப்பட்டுள்ளபடி நீங்கள் என்னை எதிர்பார்த்தீர்களாக?"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Breathing difficulty",
+     "symptoms: Breathing difficulty",
+     "medical_history: Asthma",
+     "allergies: None known",
+     "consciousness: Drowsy, wakes to voice",
+     "interventions: Nebuliser",
+     "interventions: Oxygen"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "free_2_abdomen",
+   "language": "ta",
+   "seconds": 4.7,
+   "answer": {
+    "error": {
+     "reason": "Invalid format",
+     "info": "பதிலாகும் வகைக்கு தகுதியான விவரங்கள் கொடுக்கப்பட வேண்டும்"
+    }
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Abdominal pain",
+     "symptoms: Abdominal pain",
+     "symptoms: Vomiting",
+     "medical_history: Thyroid",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: IV line",
+     "interventions: Painkiller (tablet or injection)"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_car",
+   "language": "ta",
+   "seconds": 2.9,
+   "answer": {
+    "error": {
+     "reason": "Keine Daten verfüschreiben"
+    },
+    "reason": {
+     "description": "Keine Daten verfüschreiben"
+    }
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Road accident",
+     "symptoms: Bleeding",
+     "symptoms: Broken bone",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: Bandage"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_stroke",
+   "error": "ValueError: not JSON: '{\"type\": \"question\", \"analyticsId\": \"123\", \"question\": \"என்ன செய்யப்படுகிறது?\", \"entities\": {\"entity\": \"பரிவர்த்தனை\", \"type\": \"question\"}, \"context\": \"பரிவர்த்தனை பதில்\", \"input\": \"என்ன செய்யப்படுகிறது?\", \"state\": \"பதில் கொடுக்கப்படும் பதில்\", \"input\": \"என்ன செய்யப்படுகிறது?\", \"state\": \"பதில் கொடுக்'"
+  },
+  {
+   "mode": "lists",
+   "case": "script_bee",
+   "error": "ValueError: not JSON: '{\\n \"chuckNorris\": \"பரிசோதனை செய்யப்பட்டது\", \"பரிசோதனை செய்யப்பட்டது\": \"பரிசோதனை செய்யப்பட்டது\", \"பரிசோதனை செய்யப்பட்டது\": \"பரிசோதனை செய்யப்பட்டது\", \"பரிசோதனை செய்யப்பட்டது\": \"பரிசோதனை செய்யப்பட்டது\", \"பரிசோதனை செய்யப்பட்டது\": \"பரிசோதனை செய்யப்பட்டது\", \"பரிசோதனை செய்யப்பட்டது\": \"பரிசோதனை செய்யப்பட்டத'"
+  },
+  {
+   "mode": "lists",
+   "case": "ta_005_low_sugar",
+   "language": "ta",
+   "seconds": 3.8,
+   "answer": {
+    "body": {
+     "type": "html",
+     "class": "message",
+     "style": "color: #f00;"
+    },
+    "type": "html",
+    "class": "message",
+    "style": "color: #f00;"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Low or high sugar",
+     "symptoms: Dizzy or fainting",
+     "symptoms: Sweating",
+     "medical_history: Diabetes",
+     "allergies: Penicillin",
+     "consciousness: Confused",
+     "interventions: Glucose or dextrose",
+     "interventions: IV line"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "ta_006_bike",
+   "language": "ta",
+   "seconds": 2.7,
+   "answer": {
+    "body": {
+     "type": "html",
+     "class": "message",
+     "style": "color: #f00;"
+    },
+    "type": "html",
+    "class": "message",
+    "style": "color: #f00;"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Road accident",
+     "symptoms: Broken bone",
+     "symptoms: Pain",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: Painkiller (tablet or injection)",
+     "interventions: Splint"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "ta_010_fall",
+   "error": "ValueError: not JSON: '{\\n \"chuckNorris\": {\\n \"name\": \"சாரி\",\\n \"symptoms\": [\\n \"போர்வேல் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"பால் தீர்மானிப்பு\",\\n \"'"
+  },
+  {
+   "mode": "lists",
+   "case": "hi_002_asthma",
+   "language": "hi",
+   "seconds": 2.4,
+   "answer": {
+    "chief_complaint": "साँस लेने में कठिनाई",
+    "symptoms": "साँस लेने में कठिनाई",
+    "medical_history": "50 साल",
+    "allergies": "कोई नहीं",
+    "consciousness": "दुपारी होश में"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [
+     "(not a list item, dropped) साँस लेने में कठिनाई"
+    ],
+    "symptoms": [
+     "(not a list item, dropped) साँस लेने में कठिनाई"
+    ],
+    "medical_history": [
+     "(not a list item, dropped) 50 साल"
+    ],
+    "allergies": [
+     "(not a list item, dropped) कोई नहीं"
+    ],
+    "consciousness": [
+     "(not a list item, dropped) दुपारी होश में"
+    ],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Breathing difficulty",
+     "symptoms: Breathing difficulty",
+     "medical_history: Asthma",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: Nebuliser",
+     "interventions: Oxygen"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_011_fall",
+   "language": "hi",
+   "seconds": 2.5,
+   "answer": {
+    "chief_complaint": "स्ट्रोक",
+    "symptoms": "स्ट्रोक",
+    "medical_history": "डायबिटीज़",
+    "allergies": "कोई ड्रग एलर्जीज़ नहीं",
+    "consciousness": "दौरे के दौरान"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [
+     "(not a list item, dropped) स्ट्रोक"
+    ],
+    "symptoms": [
+     "(not a list item, dropped) स्ट्रोक"
+    ],
+    "medical_history": [
+     "(not a list item, dropped) डायबिटीज़"
+    ],
+    "allergies": [
+     "(not a list item, dropped) कोई ड्रग एलर्जीज़ नहीं"
+    ],
+    "consciousness": [
+     "(not a list item, dropped) दौरे के दौरान"
+    ],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Fall",
+     "symptoms: Broken bone",
+     "symptoms: Vomiting",
+     "medical_history: Diabetes",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: Bandage"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_001_chest",
+   "language": "en",
+   "seconds": 1.9,
+   "answer": {
+    "chief_complaint": "Chest pain",
+    "symptoms": "Sweating",
+    "medical_history": "diabetic",
+    "allergies": "none known",
+    "consciousness": "alert and talking",
+    "interventions": "Aspirin"
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [
+     "Sweating"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Aspirin"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Chest pain",
+     "interventions: IV line"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_asthma",
+   "language": "en",
+   "seconds": 2.0,
+   "answer": {
+    "chief_complaint": "Asthma",
+    "symptoms": "Breathing difficulty",
+    "medical_history": "Asthma",
+    "allergies": "Penicillin",
+    "consciousness": "Alert and talking",
+    "interventions": "Nebuliser, Oxygen"
+   },
+   "ticks": {
+    "chief_complaint": [],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [
+     "(not a list item, dropped) Asthma"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Breathing difficulty",
+     "interventions: Nebuliser"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_ladder",
+   "language": "en",
+   "seconds": 1.7,
+   "answer": {
+    "chief_complaint": "Fell from a ladder",
+    "symptoms": "Broken arm, Cut on head",
+    "medical_history": "High BP",
+    "allergies": "None",
+    "consciousness": "Confused"
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Broken bone"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "interventions: Bandage",
+     "interventions: Splint"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_stroke",
+   "language": "en",
+   "seconds": 1.9,
+   "answer": {
+    "chief_complaint": "Stroke",
+    "symptoms": "Dizzy or fainting",
+    "medical_history": "History of hypertension",
+    "allergies": "None known",
+    "consciousness": "Drowsy",
+    "interventions": "IV line"
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Slurred speech",
+     "symptoms: Weakness on one side"
+    ],
+    "invented": [
+     "symptoms: Dizzy or fainting"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_chest_not_given",
+   "language": "en",
+   "seconds": 1.8,
+   "answer": {
+    "chief_complaint": "Chest pain",
+    "symptoms": "BP 150 over 90, pulse 96",
+    "medical_history": "None known",
+    "allergies": "None known",
+    "consciousness": "Drowsy",
+    "interventions": "Oxygen"
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [
+     "(not a list item, dropped) BP 150 over 90, pulse 96"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Chest pain"
+    ],
+    "invented": [
+     "medical_history: None known",
+     "allergies: None known",
+     "consciousness: Drowsy, wakes to voice"
+    ],
+    "not given listed": []
+   }
+  }
+ ]
+}

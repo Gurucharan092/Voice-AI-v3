@@ -1,0 +1,182 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 1300317.2950000018,
+  "stoppedAt": 1348756.884999998,
+  "audio_sec": 48,
+  "firstAfterStopMs": 3334,
+  "firstWorkMs": 29603,
+  "first": "ஹெல்லோ அம்புலான்ஸ் ல இருந்து பேசுறோம் எண்பத்தி ஒன்பது வயசு பெண் படின்ட் அ கூட்டிட்டு வரும் நாற்பது நிமிஷம் முன்னாடி தூக்கு தூக்க மாத்திரை நிறைய சாப்பிட்டுட்டாங்க மயக்கமா இருக்கு எந்த மருந்துக்கும் அலர்ஜி இல்லை நல்லா பேசிட்டு இருக்காங்க புல்ஸ் நூற்றி முப்பத்தி ரெண்டு ஸாரி எழுபத்தி ரெண்டு பிபி நூற்றி முப்பத்தி மூணு பி அம்பத்தி ஒன்பது ஸ்போ டூ எண்பத்தி ஒன்பது பெர்சென்ட் இன்னும் மூணு நிமிஷத்துல வந்துருவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        89,
+        39
+      ],
+      "note": "The second listen changed this. Please confirm again.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        40
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        3
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "133/59"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        72
+      ],
+      "note": "Corrected while speaking, from 132.",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        89
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Poisoning or overdose"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "fainting or dizziness"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Dizzy or fainting"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "talking"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    }
+  },
+  "notes": [],
+  "second": "ஹெல்லோ அம்புலான்ஸ் ல இருந்து பேசுறோம் என்ப முப்பத்தி ஒம்பது வயசு பெண் பேஷண்ட்டை கூட்டிகிட்டு வரும் நாற்பது நிமிஷம் முன்னாடி தூக்கு தூக்க மாத்திரை நிறைய சாப்பிட்டுட்டாங்க மயக்கமாக இருக்கு எந்த மருந்துக்கும் அலர்ஜி இல்லை நல்லா பேசிட்டு இருக்காங்க பல்ஸ் நூற்றி முப்பத்தி ரெண்டு சாரி எழுபத்தி ரெண்டு பிபி நூற்றி முப்பத்தி மூணு பை ஐம்பத்தி ஒம்பது எஸ்பிஓ டு எண்பத்தி ஒம்பது பர்சன்ட் இன்னும் மூணு நிமிஷத்தில் வந்துடுவோம்",
+  "secondMs": 30835,
+  "decided": {
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      40
+    ],
+    "eta_minutes": [
+      3
+    ],
+    "chief_complaint": [
+      "Poisoning or overdose"
+    ],
+    "symptoms": [
+      "Dizzy or fainting"
+    ],
+    "medical_history": [],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "133/59"
+    ],
+    "vitals.pulse": [
+      72
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      89
+    ],
+    "vitals.blood_glucose": [],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [],
+    "patient.age": [
+      89
+    ]
+  }
+}

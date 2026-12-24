@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+.pytest_cache/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Conversation voice clips stored by the backend in local dev (MEDIA_DIR default ./data/audio)
+backend/data/
+
+# Node / Frontend
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+admin-web/node_modules/
+admin-web/dist/
+admin-web/.env.local
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+
+# Backups of files replaced by automated fixes
+_backup_*/
+
+# Phase 9 generated audio (large; regenerate with backend/scripts)
+test-audio/noisy/
+test-audio/.asr_cache.json
+
+# Local AI: downloaded Piper voices, and the project owner's own voice recordings and test results
+backend/models/
+backend/tests/audio_tests/recordings/
+backend/tests/audio_tests/results/

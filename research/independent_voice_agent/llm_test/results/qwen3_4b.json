@@ -1,0 +1,141 @@
+{
+ "totals": {
+  "model right": 9,
+  "final right": 23,
+  "final wrong, not flagged": 2,
+  "numbers": 38
+ },
+ "answers": [
+  {
+   "case": "free_1_asthma",
+   "seconds": 43.1,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": null,
+    "symptom_onset": null,
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "blood_pressure": null,
+    "pulse": null,
+    "respiratory_rate": null,
+    "spo2": null,
+    "blood_glucose": null,
+    "temperature": null,
+    "consciousness": null,
+    "interventions": [],
+    "eta_minutes": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "free_2_abdomen",
+   "seconds": 44.7,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": "severe abdominal pain",
+    "symptom_onset": "about 40 minutes ago",
+    "symptoms": [
+     "severe abdominal pain"
+    ],
+    "medical_history": [
+     "thyroid problem"
+    ],
+    "allergies": [],
+    "blood_pressure": "120/80",
+    "pulse": 94,
+    "respiratory_rate": 101,
+    "spo2": 98,
+    "blood_glucose": 170,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "2 vials of insulin injection"
+    ],
+    "eta_minutes": 12,
+    "unclear_statements": [
+     "vayi"
+    ]
+   }
+  },
+  {
+   "case": "script_car",
+   "seconds": 51.8,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": "left leg bleeding with a lot of blood flow",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "left leg bleeding with a lot of blood flow"
+    ],
+    "medical_history": [
+     "not diabetic"
+    ],
+    "allergies": [],
+    "blood_pressure": "88/54",
+    "pulse": 118,
+    "respiratory_rate": 30,
+    "spo2": 93,
+    "blood_glucose": 101,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "7 minutes until hospital"
+    ],
+    "eta_minutes": 7,
+    "unclear_statements": [
+     "பேஷண்ட் 15 நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடெண்ட் ஆயிடுச்சு இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முடிச்சுட்டு தான் இருக்காங்க"
+    ]
+   }
+  },
+  {
+   "case": "script_stroke",
+   "seconds": 28.6,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": null,
+    "symptom_onset": null,
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "blood_pressure": null,
+    "pulse": null,
+    "respiratory_rate": null,
+    "spo2": null,
+    "blood_glucose": null,
+    "temperature": null,
+    "consciousness": null,
+    "interventions": [],
+    "eta_minutes": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "script_bee",
+   "seconds": 28.8,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": null,
+    "symptom_onset": null,
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "blood_pressure": null,
+    "pulse": null,
+    "respiratory_rate": null,
+    "spo2": null,
+    "blood_glucose": null,
+    "temperature": null,
+    "consciousness": null,
+    "interventions": [],
+    "eta_minutes": null,
+    "unclear_statements": []
+   }
+  }
+ ]
+}

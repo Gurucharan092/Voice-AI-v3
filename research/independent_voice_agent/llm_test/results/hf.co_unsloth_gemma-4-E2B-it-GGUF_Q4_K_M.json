@@ -1,0 +1,171 @@
+{
+ "totals": {
+  "model right": 29,
+  "final right": 23,
+  "final wrong, not flagged": 4,
+  "numbers": 38
+ },
+ "answers": [
+  {
+   "case": "free_1_asthma",
+   "seconds": 14.2,
+   "answer": {
+    "age": 60,
+    "allergies": [
+     "none"
+    ],
+    "blood_glucose": 130,
+    "blood_pressure": "140/90",
+    "chief_complaint": "shortness of breath",
+    "consciousness": "some lethargy",
+    "eta_minutes": 8,
+    "interventions": [
+     "oxygen mask",
+     "nebulizer"
+    ],
+    "medical_history": [
+     "asthma"
+    ],
+    "pulse": 120,
+    "respiratory_rate": 88,
+    "sex": "male",
+    "spo2": 88,
+    "symptom_onset": "15 minutes ago",
+    "symptoms": [
+     "shortness of breath"
+    ],
+    "temperature": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "free_2_abdomen",
+   "seconds": 6.6,
+   "answer": {
+    "age": 32,
+    "allergies": [
+     "none"
+    ],
+    "blood_glucose": 170,
+    "blood_pressure": "120/80",
+    "chief_complaint": "stomach pain",
+    "consciousness": "alert",
+    "eta_minutes": 12,
+    "interventions": [
+     "vomiting",
+     "injection of paint"
+    ],
+    "medical_history": [
+     "thyroid problem"
+    ],
+    "pulse": 94,
+    "respiratory_rate": 101,
+    "sex": "female",
+    "spo2": 98,
+    "symptom_onset": "40 minutes ago",
+    "symptoms": [
+     "stomach pain"
+    ],
+    "temperature": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "script_car",
+   "seconds": 6.3,
+   "answer": {
+    "age": 24,
+    "allergies": [
+     "none"
+    ],
+    "blood_glucose": 101,
+    "blood_pressure": "88/54",
+    "chief_complaint": "left leg injury, heavy bleeding",
+    "consciousness": null,
+    "eta_minutes": 7,
+    "interventions": [
+     "bandaged"
+    ],
+    "medical_history": [
+     "car accident"
+    ],
+    "pulse": 118,
+    "respiratory_rate": 30,
+    "sex": "female",
+    "spo2": 93,
+    "symptom_onset": "15 minutes ago",
+    "symptoms": [
+     "left leg injured",
+     "heavy bleeding"
+    ],
+    "temperature": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "script_stroke",
+   "seconds": 6.6,
+   "answer": {
+    "age": 67,
+    "allergies": [
+     "sulfa"
+    ],
+    "blood_glucose": 134,
+    "blood_pressure": "186/104",
+    "chief_complaint": "right arm right leg sudden pain slurred speech mouth crooked one side",
+    "consciousness": "conscious confused",
+    "eta_minutes": 12,
+    "interventions": [
+     "aspirin"
+    ],
+    "medical_history": [
+     "none"
+    ],
+    "pulse": 78,
+    "respiratory_rate": 18,
+    "sex": "male",
+    "spo2": 96,
+    "symptom_onset": "50 minutes ago",
+    "symptoms": [
+     "sudden pain in right arm right leg",
+     "slurred speech",
+     "mouth crooked one side"
+    ],
+    "temperature": null,
+    "unclear_statements": []
+   }
+  },
+  {
+   "case": "script_bee",
+   "seconds": 5.6,
+   "answer": {
+    "age": 36,
+    "allergies": [
+     "allergy"
+    ],
+    "blood_glucose": 112,
+    "blood_pressure": "4/58",
+    "chief_complaint": "throat pain",
+    "consciousness": "awake",
+    "eta_minutes": 30,
+    "interventions": [
+     "oxygen"
+    ],
+    "medical_history": [
+     "asthma"
+    ],
+    "pulse": 132,
+    "respiratory_rate": 28,
+    "sex": "female",
+    "spo2": 94,
+    "symptom_onset": "twenty minutes ago",
+    "symptoms": [
+     "bee sting",
+     "difficulty breathing"
+    ],
+    "temperature": null,
+    "unclear_statements": []
+   }
+  }
+ ]
+}

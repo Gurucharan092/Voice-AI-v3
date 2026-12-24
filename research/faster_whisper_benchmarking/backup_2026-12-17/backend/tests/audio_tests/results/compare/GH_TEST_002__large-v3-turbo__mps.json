@@ -1,0 +1,506 @@
+{
+  "file_name": "GH_TEST_002.m4a",
+  "text": "पेशेंट एक माइला है, उमर पच्छास साल, सास लेने में बहुत तक्लीफ है, यह चारिस मिनिट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पेशन्ट होश में है बीपी एक सो चालीस बई आसी हैं पल्स एक सो पांच सास की गटी 25 शुगर एक सो पचास नेबुलाइजर दे दिया है ऑक्सिजन लगाया है ऑक्सिजन पर स्पी ओटू बनावे परसंट हम 13 मिनिट में पहुंच जाएंगे",
+  "language": "hi",
+  "language_probability": 1.0,
+  "language_requested": "hi",
+  "segments": [
+    {
+      "start": 0.89,
+      "end": 9.03,
+      "text": "पेशेंट एक माइला है, उमर पच्छास साल, सास लेने में बहुत तक्लीफ है, यह चारिस",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.53,
+      "words": [
+        {
+          "text": "पेशेंट",
+          "start": 0.89,
+          "end": 1.51,
+          "probability": 0.907
+        },
+        {
+          "text": "एक",
+          "start": 1.51,
+          "end": 1.73,
+          "probability": 0.897
+        },
+        {
+          "text": "माइला",
+          "start": 1.73,
+          "end": 2.17,
+          "probability": 0.813
+        },
+        {
+          "text": "है,",
+          "start": 2.17,
+          "end": 2.53,
+          "probability": 0.982
+        },
+        {
+          "text": "उमर",
+          "start": 3.13,
+          "end": 3.81,
+          "probability": 0.973
+        },
+        {
+          "text": "पच्छास",
+          "start": 3.81,
+          "end": 4.75,
+          "probability": 0.807
+        },
+        {
+          "text": "साल,",
+          "start": 4.75,
+          "end": 5.13,
+          "probability": 0.991
+        },
+        {
+          "text": "सास",
+          "start": 5.49,
+          "end": 6.15,
+          "probability": 0.963
+        },
+        {
+          "text": "लेने",
+          "start": 6.15,
+          "end": 6.49,
+          "probability": 0.879
+        },
+        {
+          "text": "में",
+          "start": 6.49,
+          "end": 6.67,
+          "probability": 0.995
+        },
+        {
+          "text": "बहुत",
+          "start": 6.67,
+          "end": 6.95,
+          "probability": 0.992
+        },
+        {
+          "text": "तक्लीफ",
+          "start": 6.95,
+          "end": 7.47,
+          "probability": 0.865
+        },
+        {
+          "text": "है,",
+          "start": 7.47,
+          "end": 7.67,
+          "probability": 0.994
+        },
+        {
+          "text": "यह",
+          "start": 8.21,
+          "end": 8.47,
+          "probability": 0.866
+        },
+        {
+          "text": "चारिस",
+          "start": 8.47,
+          "end": 9.03,
+          "probability": 0.735
+        }
+      ]
+    },
+    {
+      "start": 10.17,
+      "end": 20.55,
+      "text": "मिनिट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पेशन्ट होश में है बीपी एक सो",
+      "avg_logprob": -0.103,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.67,
+      "words": [
+        {
+          "text": "मिनिट",
+          "start": 10.17,
+          "end": 10.69,
+          "probability": 0.858
+        },
+        {
+          "text": "पहले",
+          "start": 10.69,
+          "end": 11.19,
+          "probability": 0.965
+        },
+        {
+          "text": "शुरू",
+          "start": 11.19,
+          "end": 11.65,
+          "probability": 0.983
+        },
+        {
+          "text": "हुआ",
+          "start": 11.65,
+          "end": 11.99,
+          "probability": 0.921
+        },
+        {
+          "text": "इनको",
+          "start": 11.99,
+          "end": 12.73,
+          "probability": 0.935
+        },
+        {
+          "text": "आस्मा",
+          "start": 12.73,
+          "end": 13.29,
+          "probability": 0.92
+        },
+        {
+          "text": "है",
+          "start": 13.29,
+          "end": 13.61,
+          "probability": 0.968
+        },
+        {
+          "text": "किसी",
+          "start": 13.61,
+          "end": 14.55,
+          "probability": 0.968
+        },
+        {
+          "text": "दवाई",
+          "start": 14.55,
+          "end": 15.09,
+          "probability": 0.943
+        },
+        {
+          "text": "से",
+          "start": 15.09,
+          "end": 15.41,
+          "probability": 0.984
+        },
+        {
+          "text": "अलर्जी",
+          "start": 15.41,
+          "end": 15.87,
+          "probability": 0.952
+        },
+        {
+          "text": "नहीं",
+          "start": 15.87,
+          "end": 16.13,
+          "probability": 0.995
+        },
+        {
+          "text": "है",
+          "start": 16.13,
+          "end": 16.41,
+          "probability": 0.989
+        },
+        {
+          "text": "पेशन्ट",
+          "start": 16.41,
+          "end": 17.25,
+          "probability": 0.917
+        },
+        {
+          "text": "होश",
+          "start": 17.25,
+          "end": 17.85,
+          "probability": 0.809
+        },
+        {
+          "text": "में",
+          "start": 17.85,
+          "end": 18.13,
+          "probability": 0.983
+        },
+        {
+          "text": "है",
+          "start": 18.13,
+          "end": 18.41,
+          "probability": 0.99
+        },
+        {
+          "text": "बीपी",
+          "start": 18.41,
+          "end": 19.69,
+          "probability": 0.724
+        },
+        {
+          "text": "एक",
+          "start": 19.69,
+          "end": 20.07,
+          "probability": 0.841
+        },
+        {
+          "text": "सो",
+          "start": 20.07,
+          "end": 20.55,
+          "probability": 0.782
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 29.58,
+      "text": "चालीस बई आसी हैं पल्स एक सो पांच सास की गटी 25",
+      "avg_logprob": -0.226,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.26,
+      "words": [
+        {
+          "text": "चालीस",
+          "start": 21.08,
+          "end": 21.82,
+          "probability": 0.728
+        },
+        {
+          "text": "बई",
+          "start": 21.82,
+          "end": 22.22,
+          "probability": 0.749
+        },
+        {
+          "text": "आसी",
+          "start": 22.22,
+          "end": 22.74,
+          "probability": 0.852
+        },
+        {
+          "text": "हैं",
+          "start": 22.74,
+          "end": 23.24,
+          "probability": 0.784
+        },
+        {
+          "text": "पल्स",
+          "start": 23.24,
+          "end": 24.6,
+          "probability": 0.861
+        },
+        {
+          "text": "एक",
+          "start": 24.6,
+          "end": 24.92,
+          "probability": 0.891
+        },
+        {
+          "text": "सो",
+          "start": 24.92,
+          "end": 25.12,
+          "probability": 0.795
+        },
+        {
+          "text": "पांच",
+          "start": 25.12,
+          "end": 25.66,
+          "probability": 0.942
+        },
+        {
+          "text": "सास",
+          "start": 25.66,
+          "end": 26.64,
+          "probability": 0.932
+        },
+        {
+          "text": "की",
+          "start": 26.64,
+          "end": 27.78,
+          "probability": 0.782
+        },
+        {
+          "text": "गटी",
+          "start": 27.78,
+          "end": 28.32,
+          "probability": 0.97
+        },
+        {
+          "text": "25",
+          "start": 28.32,
+          "end": 29.58,
+          "probability": 0.311
+        }
+      ]
+    },
+    {
+      "start": 35.1,
+      "end": 45.86,
+      "text": "शुगर एक सो पचास नेबुलाइजर दे दिया है ऑक्सिजन लगाया है ऑक्सिजन पर स्पी ओटू बनावे परसंट",
+      "avg_logprob": -0.137,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.7,
+      "words": [
+        {
+          "text": "शुगर",
+          "start": 35.1,
+          "end": 35.58,
+          "probability": 0.863
+        },
+        {
+          "text": "एक",
+          "start": 35.58,
+          "end": 35.98,
+          "probability": 0.764
+        },
+        {
+          "text": "सो",
+          "start": 35.98,
+          "end": 36.24,
+          "probability": 0.796
+        },
+        {
+          "text": "पचास",
+          "start": 36.24,
+          "end": 36.94,
+          "probability": 0.897
+        },
+        {
+          "text": "नेबुलाइजर",
+          "start": 36.94,
+          "end": 37.86,
+          "probability": 0.88
+        },
+        {
+          "text": "दे",
+          "start": 37.86,
+          "end": 38.12,
+          "probability": 0.98
+        },
+        {
+          "text": "दिया",
+          "start": 38.12,
+          "end": 38.54,
+          "probability": 0.977
+        },
+        {
+          "text": "है",
+          "start": 38.54,
+          "end": 38.76,
+          "probability": 0.997
+        },
+        {
+          "text": "ऑक्सिजन",
+          "start": 38.76,
+          "end": 39.82,
+          "probability": 0.785
+        },
+        {
+          "text": "लगाया",
+          "start": 39.82,
+          "end": 40.44,
+          "probability": 0.993
+        },
+        {
+          "text": "है",
+          "start": 40.44,
+          "end": 40.7,
+          "probability": 0.998
+        },
+        {
+          "text": "ऑक्सिजन",
+          "start": 40.7,
+          "end": 41.76,
+          "probability": 0.986
+        },
+        {
+          "text": "पर",
+          "start": 41.76,
+          "end": 42.12,
+          "probability": 0.996
+        },
+        {
+          "text": "स्पी",
+          "start": 42.12,
+          "end": 43.12,
+          "probability": 0.759
+        },
+        {
+          "text": "ओटू",
+          "start": 43.12,
+          "end": 43.62,
+          "probability": 0.818
+        },
+        {
+          "text": "बनावे",
+          "start": 43.62,
+          "end": 45.12,
+          "probability": 0.966
+        },
+        {
+          "text": "परसंट",
+          "start": 45.12,
+          "end": 45.86,
+          "probability": 0.871
+        }
+      ]
+    },
+    {
+      "start": 47.9,
+      "end": 52.16,
+      "text": "हम 13 मिनिट में पहुंच जाएंगे",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.09,
+      "words": [
+        {
+          "text": "हम",
+          "start": 47.9,
+          "end": 48.34,
+          "probability": 0.884
+        },
+        {
+          "text": "13",
+          "start": 48.34,
+          "end": 49.98,
+          "probability": 0.701
+        },
+        {
+          "text": "मिनिट",
+          "start": 49.98,
+          "end": 50.7,
+          "probability": 0.952
+        },
+        {
+          "text": "में",
+          "start": 50.7,
+          "end": 51.28,
+          "probability": 0.98
+        },
+        {
+          "text": "पहुंच",
+          "start": 51.28,
+          "end": 51.68,
+          "probability": 0.93
+        },
+        {
+          "text": "जाएंगे",
+          "start": 51.68,
+          "end": 52.16,
+          "probability": 0.993
+        }
+      ]
+    }
+  ],
+  "uncertain_words": [
+    {
+      "text": "25",
+      "start": 28.32,
+      "end": 29.58,
+      "probability": 0.311
+    }
+  ],
+  "warnings": [],
+  "audio_duration_sec": 54.44,
+  "preprocess_ms": 138,
+  "asr_ms": 27883,
+  "real_time_factor": 0.51,
+  "model": "large-v3-turbo",
+  "compute_type": "float16",
+  "device": "mps",
+  "beam_size": 5,
+  "numbers": {
+    "correct": 7,
+    "total": 9,
+    "accuracy": 0.7778,
+    "missing": [
+      "40",
+      "92"
+    ],
+    "extra": []
+  }
+}

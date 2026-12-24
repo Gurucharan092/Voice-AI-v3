@@ -1,0 +1,127 @@
+{
+ "W-en-01": {
+  "first": "Hello emergency, this is the ambulance crew. We are bringing a forty five year old female patient. Fty minutes ago he developed severe chest pain and is sweating a lot. There is a history of diabetes. No history of thyroid problem. Allergic to penicillin. The patient is confused. SO to ninety percent. BP one hundred and twenty to by seventy three Pulse sixty nine Sugar two hundred and fifty nine. We have given aspirin and in four line an oxygen. We will reach in twenty minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a forty five year old female patient. Fty minutes ago he developed severe chest pain and is sweating a lot. There is a history of diabetes. No history of thyroid problem. Allergic to Penicillin The patient is confused. SPO to ninety two percent BP one hundred and twenty two by seventy three. Pulse sixty nine. Sugar two hundred and fifty nine. We have given aspirin and in four line an oxygen. We will reach in twenty minutes",
+  "audio_sec": 39.3
+ },
+ "W-en-02": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing an eighty one year old male patient. Fty five minutes ago the patient has severe difficulty in breathing and a cough. There is a history of diabetes. No history of thyroid problem. No known drug allergies. The patient is unresponsive. seventy nine. Sugar eighty eight BP one thirty five by seventy two SPO to ninety two percent. We have given oxygen.. ach in nine minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing an eighty one year old male patient. Fty five minutes ago the patient has severe difficulty in breathing and a cough. There is a history of diabetes. No history of thyroid problem. No known drug aller The patient is unresponsive. Els seventy nine. Sugar eighty eight. BP one thirty five by seventy two SO to ninety two percent. We have given oxygen. We will reach in nine minutes",
+  "audio_sec": 38.1
+ },
+ "W-en-03": {
+  "first": "Hello, emergency. This is the ambulance crew. We are bringing a twenty six year old male patient. Fifteen minutes ago the patient fell from the teerace and has a broken bone in the leg. No previous medical history Allergic to sulfa drugs The patient is alert and talking. Sugar three hundred twenty one P. eight BP one forty seven by eighty six SPO to ninety nine percent. We have given a splint and a painkiller injection. We will reach in eight. minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a twenty six year old male patient. Fifteen minutes ago the patient fell from the teerace and has a broken bone in the leg. No previous medical history. Allergic to sulfa drugs The patient is alert and talking. Sugar three hundred and twenty one Pulse fifty eight BP one forty seven by eighty six SPO to ninety nine perent. We have given a splint and a painkiller injection. We will reach in eight minutes",
+  "audio_sec": 37.2
+ },
+ "W-en-04": {
+  "first": "Hello Hospital Calling from the Ambulance. We are bringing a forty nine year old male patient. Fortty five minutes ago there was a bike accident and the head is bleeding. No History of Heart disisease Allergic to Penicillin. The patient is unresponsive. Pulse one hundred thirty nine SO eighty eight. cent Sugar one hundred and thirty two BP one hundred and twenty seven by eighty four. We have given a neck collar and a bandage and an for line. We will reach in twelve minutes",
+  "second": "Hello Hospital Calling from the Ambulance. We are bringing a forty nine year old male patient. Fortty five minutes ago there was a bike accident and the head is bleeding. No history of heart disease. Allergic to Penicillin The patient is unresponsive. Cpls one hundred and thirty nine SO to eighty eight percent Sugar one hundred and thirty two BP one hundred twenty seven by eighty four. We have given a neck collar and a bandage and an for line. We will reach in twelve minutes",
+  "audio_sec": 39.0
+ },
+ "W-en-05": {
+  "first": "Hello emergency, this is the ambulance crerouw. We are bringing a seventy one year old female patient. Fifteen minutes ago there is weakness on one side and slurred speech. No History of kidney disease Allergic to penicillin. The patient responds only to a pinch. SO to one hundred percent B six. by fifty seven Puls one hundred and six. Sugar three hundred and twenty eight. We have given oxygen. We will reach in eleven minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a seventy one year old female patient. Fifteen minutes ago there is weakness on one side and slurred speech. No history of kidney disease. Allergic to penicillin The patient responds only to a pinch. SPO to one hundred percent BP ninety six by fifty seven Puls one hundred and six Sugar three hundred and twenty eight. We have given oxygen. We will reach in eleven minutes",
+  "audio_sec": 35.4
+ },
+ "W-en-06": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a thirty six year old male patient. Fifteen minutes ago the patient had a seizor. There is a history of high blood pressure No known drug allergies. The patient is alert and talking. Sugar two hundred and seventy seven Parls eighty three. BP one seventy two by seventy one SO to eighty seven percent. We have given and for line. We will reach in eighteen minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a thirty six year old male patient. Fifteen minutes ago the patient had a seizure. There is a history of high blood pressure. No known drug allergies. The patient is alert and talking. two hundred and seventy seven Parlse eighty three. BP one seventy two by seventy one. SPO to eighty seven percent. We have given and four line. We will reach in eighteen minutes",
+  "audio_sec": 35.1
+ },
+ "W-en-07": {
+  "first": "Hello Hospital, Cing from the Abulance. We are bringing a seventy three year old male patient. Twenty minutes ago there is abdominal pain and warpting. There is a history of of heart disease. There is a history of thyroid problem. No known drug allergies. The patient responds only to a pinch. Pulse one hundred thirty four. Sugar two hundred and twenty three SPO two eighty eight percent BP one hundred twenty three by eighty four. We have given a painkiller injection and four fluids. We will reach in six minutes",
+  "second": "Hello Hospital, Cing from the Abulance. We are bringing a seventy three year old male patient. Twenty minutes ago there is abdominal pain and vompting. There is a history of heart disease. There is a history of thyroid problem. No known drug allergies. The patient responded ond only to a pinch Pulse one hundred and thirty four Sugar two hundred and twenty three. SPO two eighty eight percent. BP one twenty three by eighty four. We have given a painkiller injection and four fluids. We will reach in six minutes",
+  "audio_sec": 39.2
+ },
+ "W-en-08": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a forty six year old male patient. Fortty minutes ago the patient took too many sleeping pills. There is There is a history of Kidney disease. There is a history of thyroid problem. Allergic to penicillin. The patient is drowsy and opens eyes only when called. Sugar one hundred thirty two SPO to ninety eight percent Pulse one hundred and forty two BP one thirty two by one hundred and one. We have given Oxygen and four fluids. We will reach in nine minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a forty six year old male patient. Fortty minutes ago the patient took to many sleeping pills. There is a history of kidney disease. There is a history of thyroid problem. Allergic to penicillin. atient is drowsy and opens eyes only when called. Sugar one hundred thirty two SO to ninety eight percent Pulse one hundred forty two. BP one thirty two by one hundred one. We have given oxygen and four fluids. We will reach inine minutes. Nes",
+  "audio_sec": 41.1
+ },
+ "W-en-09": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a twenty five year old male patient. Twenty five minutes ago hot oil fell on the hand causing burns. There is a history of epilepsy. No history of diabetes. No known drug allergies. The patient is confused. BP one hundred seventy by eighty three. Sugar one hundred and fifteen Pulse one hundred and thirty seven SPO two eighty nine percent. We have given four fluids and a bandage p. injection not given yet. We will reach in nineteen minutes",
+  "second": "Hello emergency. This is the ambulance crerouw. We are bringing a twenty five year old male patient. Twenty five minutes ago hot oil fell on the hand causing burns. There is a history of epilepsy. No history of diabetes. No known drug allergies. The patient is used BP one hundred and seventy by eighty three Sugar one hundred and fifteen Pulse one hundred and thirty seven. SPO two eighty nine percent. We have given four fluids and a bandage. A painkiller injection not given yet. We will reach in nineteen minutes. es",
+  "audio_sec": 41.1
+ },
+ "W-en-10": {
+  "first": "Hello Hospital, calling from the ammbulance. We are bringing a seventy three year old male patient. Fortty minutes ago the patient suddenly fainted and collapsed. is a history of diabetes. No history of epilepsy, No known drug allergies. The patient is unresponsive, Pulse one hundred and three. BP one fifty seven by sixty five SPO to ninety nine percent Sugar one hundred sixty two. We have given and four line. We will reach in thir. thirteen minutes",
+  "second": "Hello Hospital calling from the ambulance. We are bringing a seventy three year old male patient. Fty minutes ago the patient suddenly fainted and collapsed. There is a history of diabetes. No history of epilepsy. No known drug allergies. The patient is is unresponsive Pulse one hundred and three BP one fifty seven by sixty five SO to ninety nine percent. Sugar one hundred sixty two. We have given and four line. We will reach in thirteen minutes",
+  "audio_sec": 37.6
+ },
+ "W-en-11": {
+  "first": "Hello emergency, this is the ambulance crew. We are bringing a sixty four year old female patient. Ten minutes ago he developed severe chest pain and is sweating a lot. There is a history of thyroid problem. No history of kidney disease. No known drug allergies. The patient responds only to a pinch. B one thirty five by one hundred and two SPO two eighty nine percent Pulse sixty two Sugar two hundred and sixteen. We have given oxygen and in four line. We will reach in eleven minutes",
+  "second": "Hello emergency, this is the ambulance crew. We are bringing a sixty four year old female patient. Ten minutes ago he developed severe chest pain and is sweating a lot. There is a history of thyroid problem. No history of kidney disease No known drug allergies. The patient responds only to a pinch. BP one thirty five by one hundred and two SO two eighty nine perent Pulse sixty two Sugar two hundred and sixteen. We have given oxygen and in f line. We will reach in eleven minutes",
+  "audio_sec": 39.2
+ },
+ "W-en-12": {
+  "first": "Hello Hospital, calling from the ambulance. We are bringing a forty seven year old male patient. Fortty minutes ago the patient has severe difficulty in breathing and a cough. No previous medical history. No known drug allergies. The patient is unresponsive. BP one seventy five by seventy five ninet. SO to ninety percent Sugar two hundred and twenty two. We have given a nebulizer and oxygen. We will reach in ten minutes",
+  "second": "Hello Hospital, Calling from the Ambulance. We are bringing a forty seven year old male patient. Fortty minutes ago the patient has severe difficulty in breathing and a cough. No previous medical history. No known drug allergies. The patient is unresponsive. BP one seventy five by seventy five. Us ninety. SO to ninety percent. Sugar two hundred and twenty two. We have given a nebulizer and oxygen. We will reach in ten minutes",
+  "audio_sec": 35.9
+ },
+ "W-en-13": {
+  "first": "Hello, emergency. This is the ambulance crew. We are bringing an eighty four year old female patient. Fifteen minutes ago the patient fell from the teerace and has a broken bone in the leg. There is a history of stroke. There is a history of diabetes. Allergic to penicillin. The patient is confused. BP one hundred seventy by. one hundred and nine Sugar to seventy one Pulse seventy six. SPO to ninety nine percent. We have given a splint. A painkiller injection not given yet. We will reach in six minutes",
+  "second": "Hello emergency, This is the ambulance crew. We are bringing an eighty four year old female patient. Fifteen minutes ago the patient fell from the teerace and has a broken bone in the leg. There is a history of stroke. There is a history of diabetes Allergic to penicillin. The patient is confused. BP one seventy by one hundred and nine Sugar to seventy one Pulse seventy six SO to ninety nine percent. We have given a splint. A painkiller injection not given yet. We will reach in six minutes.",
+  "audio_sec": 40.3
+ },
+ "W-en-14": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a seventy three year old female patient. Twenty five minutes ago there was a bike accident and the head is bleing No previous medical history. No known drug allergies. The patient is confused. Sugar one hundred seventy eight SO. BP one fifty one by one hundred and ten pulls one hundred and twenty seven. We have given a neck collar. We will reach in thirty. minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a seventy three year old female patient. Twenty five minutes ago there was a bike accident and the head is bleeding. No previous medical history. No known drug allergies. The patient is confused. Sugar one hundred and seventy eight SPO to ninety three percent BP one fifty one by one hundred and ten Pulse one hundred and twenty seven. We have given a neck collar. We will reach in thirteen minutes",
+  "audio_sec": 37.3
+ },
+ "W-en-15": {
+  "first": "Hello Hospital, callalling from the Abulance. We are bringing a sixty year old female patient. Fortty minutes ago there is weakness on one side and slurred speech. There is a history of high blood pressure Allergic to sulfa drugs. The patient responds only to a pinch SO to eighty six percent Pulsecent. Sugar two hundred and ninety one BP one hundred and twenty nine by seventy eight. We have given oxygen and in f line. We will reach in sixteen minutes.",
+  "second": "Hello Hospital, callalling from the Abulance. We are bringing a sixty year old female patient. Fortty minutes ago there is weakness on one side and slurred speech. There is a history of high blood pressure. Allergic to sulfa drugs. The patient responds only to a pinch. SPO two eighty six percent Pulse seventy four Sugar two hundred and ninety one. DP one hundred and twenty nine by seventy eight. We have given oxygen and in f line. We will reach in sixteen minutes.",
+  "audio_sec": 36.7
+ },
+ "W-en-16": {
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a thirty four year old female patient. Twenty five minutes ago the patient had a seizure. No history of heart disease Allergic to penicillin The patient is alert and talking. Sugar one hundred and sixty seven Pulse one hundred thirty seven. SPO to ninety nine percent BP one hundred and seventy nine by seventy three. We have given and for line. Oxygen not given yet. will reach in twelve minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a thirty four year old female patient. Twenty five minutes ago the patient had a seizure. No history of heart disease. Allergic to penicillin. The patient is alert and talking. Sar. six se Pulse one hundred and thirty seven. SPO to ninety nine percent. BP one hundred and seventy nine by seventy three. We have given and for line. Oxygen not given yet. We will reach in twelve minutes",
+  "audio_sec": 38.3
+ },
+ "W-en-17": {
+  "first": "Hello Hospital Calling from the Abulance. We are bringing a forty year old female patient. Thty minutes ago there is abdominal pain and vompting. There is a history of de iabet No history of epilepsy. Allergic to penicillin. The patient is alert and talking. BB one thirty four by sixty one. Pulse eighty seven SO to ninety percent Sugar one hundred sixty five. We have given a painkiller injection and four fluids. We will reach in eight. minutes",
+  "second": "Hello Hospital Cing from the Abulance. We are bringing a forty year old female patient. Thty minutes ago there is abdominal pain and vompting. There is a history of diabetes. No history of epilepsy. Allergic to penicillin. The patient is alert and talking. BP one thirty four by sixty one Pulse eighty seven SO to ninety percent Sugar one hundred sixty five. We have given a painkiller injection and four fluids. We will reach in eight minutes",
+  "audio_sec": 37.2
+ },
+ "W-en-18": {
+  "first": "Hello Hospital Cing from the ambulance. We are bringing a forty seven year old male patient. Thirteen minutes ago the patient took to many sleeping pills. There is History of Epilepsy No History of Kidney disiseease Allergic to Sulfa drugs The patient is unresponsive. Sugar two hundred twenty seven. Pse one hundred and forty four BP one hundred and fifty seven by fifty six SPO to ninety nine percent. We have given four fluids and oxygen. We will reach in five minutes",
+  "second": "Hello Hospital callalling from the ambulance. We are bringing a forty seven year old male patient. Thirteen minutes ago the patient took to many sleeping pills. There is a history of epilepsy. No history of kidney disease. Allergic to sulfa drugs. The patient is Unresponsive Sugar two hundred and twenty seven Es one hundred and forty four BP one hundred and fifty seven by fifty six. SO to ninety nine percent. We have given four fluids and oxygen. We will reach in five minutes",
+  "audio_sec": 39.1
+ },
+ "W-en-19": {
+  "first": "Hello Hospital, Calling from the Abulance. We are bringing a thirty six year old female patient. Fty five minutes ago hot oil fell on the hand causing burns. There is a history of epilepsy. There is a history of stroke. No known drug allergies. The patient is alert and talking. Sugar one hundred fifty eight. BP one hundred and eighty four by one hundred and ten Pulse one hundred and seventeen SPO to ninety nine percent. We have given a bandage. Reach in sixteen minutes",
+  "second": "Hello Hospital Calling from the Abulance. We are bringing a thirty six year old female patient. Fty five minutes ago hot oil fell on the hand causing burns. There is a history of epilepsy. There is a history of stroke. No known drug allergies. The patient is. Alert and talking Sugar one hundred and fifty eight BP one hundred and eighty four by one hundred and ten Pulse one hundred and seventeen SO to ninety nine percent. We have given a bandage. We will reach in sixteen minutes",
+  "audio_sec": 38.2
+ },
+ "W-en-20": {
+  "first": "Hello Hospital, calling from the ambulance. We are bringing a thirty seven year old female patient. Thirteen minutes ago the patient suddenly fainted and collapsed. Here is a history of epilepsy. No known drug allergies. The patient is unresponsive. BP one hundred fifty five by eighty two S. Sugar one hundred and thirty seven Pulse eighty five. We have given glucose and an four line. We will reach in twelve minutes.",
+  "second": "Hello Hospital, calling from the ambulance. We are bringing a thirty seven year old female patient. Thirteen minutes ago, the patient suddenly fainted and collapsed. There is a history of epilepsy. No known drug allergies. The patient is unresponsive. one hundred and fifty five by eighty two SPO to ninety eight percent. Sugar one hundred and thirty seven. Pulse eighty five. We have given glucose and an four line. We will reach in twelve minutes",
+  "audio_sec": 36.3
+ },
+ "W-en-21": {
+  "first": "Hello, emergency. This is the ambulance crew. We are bringing a fifty nine year old female patient. Fifteen minutes ago he developed severe chest pain and is sweating a lot. There is a history of kidney disease. Allergic to penicillin. The patient is drowsy and opens eyes only when called. Pulse ninety seven. to eighty six percent BP one hundred and forty four by one hundred and eight. Sugar one hundred and sixty eight. We have given aspirin and oxygen an in f line. We will reach in twelve minutes",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a fifty nine year old female patient. Fifteen minutes ago he developed severe chest pain and is sweating a lot. There is a history of kidney disease. Allergic to penicillin The patient is drowsy and opens eyes only when called Pulse ninety seven SPO two eighty six percent BP one hundred and forty four by one hundred eight. Sugar one hundred and sixty eight. We have given aspirin and oxygen and in f line. We will reach in twelve minutes",
+  "audio_sec": 39.1
+ },
+ "W-en-22": {
+  "first": "Hello Hospital, calling from the ambulance. We are bringing a forty eight year old female patient. Fifteen minutes ago the patient has severe difficulty in breathing and a cough. There is a history of asthma. There is a history of epilepsy. No known drug allergies. The patient is confused.g nine BP one hundred and fifteen by fifty seven. SPO to ninety one percent. Pulse one hundred and three. We have given a nebulizer and oxygen. We will reach in eight minutes",
+  "second": "Hello Hospital, calling from the ambulance. We are bringing a forty eight year old female patient. Fifteen minutes ago the patient has severe difficulty in breathing and a cough. There is a history of asthma. There is a history of epilepsy. No known drug allergies. The patient is confused. Sugar two hundred and eighty nine. BP one hundred and fifteen by fifty seven. SO to ninety one percent Pulse one hundred three. We have given a nebulizer and oxygen. We will reach in eight minutes.",
+  "audio_sec": 40.2
+ },
+ "W-en-23": {
+  "first": "Hello Hospital, Calling from the Abulance. We are bringing a twenty one year old male patient. Fortty minutes ago the patient fell from the teerace and has a broken bone in the leg. No history of heart disease No known drug allergies The patient is drowsy and opens eyes only when called. BB ninety eight by sixty seven. Pulse one hundred and forty five SPO to ninety eight percent Sugar two hundred eighty eight. We have given a splint. We will reach in seventeen minutes.",
+  "second": "Hello Hospital, Calling from the Abulance. We are bringing a twenty one year old male patient. Fortty minutes ago the patient fell from the teerace and has a broken bone in the leg. No history of heart disease. No known drug allergies. The patient is drowsy and opens eyes only when cold BB ninety eight by sixty seven Pulse one hundred and forty five SPO to ninety eight percent Sugar two eighty eight. We have given a splint. We will reach in seventeen minutes",
+  "audio_sec": 36.2
+ },
+ "W-en-24": {
+  "first": "Hello Hospital, calling from the ammbulance. We are bringing a forty year old female patient. Fty minutes ago there was a bike accident and the head is bleeding. There is a history of Diabetes. No History of Epilepsy. No known drug allergies. The patient is drowsy and opens eyes only when called. Sugar one hundred and forty seven Pulse one hundred and thirty seven SPO to eighty six percent BP one hundred and seventy seven by sixty eight. We have given an f line and a bandage and a neck collar. We will reach in eight minutes",
+  "second": "Hello Hospital calling from the Ambulance. We are bringing a forty year old female patient. Fty minutes ago there was a bike accident and the head is bleeding. There is a history of diabetes. No history of epilepsy. No known drug allergies. The patient is drowsy and opens eyes only when called. Sugar one hundred and forty seven. Pulse one hundred and thirty seven. SO to eighty six percent. BP one hundred seventy seven by sixty eight. We have given an four line and a bandage and a neck. We will reach in eight minutes",
+  "audio_sec": 43.8
+ },
+ "W-en-25": {
+  "first": "Hello emergency, this is the ambulance crew. We are bringing a seventy one year old male patient. Twenty five minutes ago there is weakness on one side and slurred speech. There is a history of kidney disease. Allergic to penicillin. The patient is confused. BP one hundred two by fifty eight S to ninety. Pulse seventy three Sugar two hundred and ninety five. We have given and f line. Oxygen not given yet. We will reach ins. Six minutes",
+  "second": "Hello emergency. This is the ambulance crerouw. We are bringing a seventy one year old male patient. Tenty five minutes ago there is weakness on one side and slurred speech. There is a history of kidney disease. Allergic to penicillin. The patient is confused. BP one hundred two by fifty eight SPO to ninety three percent Pulse seventy three Sugar two hundred and ninety five. We have given and f line. Oxygen not given yet. We will reach in six minutes",
+  "audio_sec": 37.4
+ }
+}

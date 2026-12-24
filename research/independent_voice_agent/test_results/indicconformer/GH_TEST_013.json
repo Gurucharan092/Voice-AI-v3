@@ -1,0 +1,338 @@
+{
+  "recording": "GH_TEST_013",
+  "language": "ta",
+  "audio_sec": 69.36,
+  "spoken_numbers": "36 25 94 58 132 28 97 91 112 9",
+  "indicconformer_12s": {
+    "ms": 2599,
+    "pieces": [
+      [
+        2.6799999999999997,
+        13.351999999999999
+      ],
+      [
+        15.64,
+        27.944
+      ],
+      [
+        28.152,
+        38.504000000000005
+      ],
+      [
+        39.0,
+        48.84
+      ],
+      [
+        49.528,
+        61.0
+      ],
+      [
+        63.128,
+        66.536
+      ]
+    ],
+    "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சி நிமிஷத்துக்கு முன்னாடி தேனீ கொத்திடுச்சு முகம் நீங்கிருக்கு மூச்சு விட கஷ்டமாக இருக்கு முழிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு அலர்ஜி இருக்கு ப்பண்ணூத்தி நாலு பி ஐம்பத்தி எட்டு பல்ஸ் நூற்றி முப்பத்தி ரெண்டு ரெஸ்பெரிட்டரி ரேட் இருபத்தி எட்டு எஸ்பிஓ டூ தொண்ணூற்றி நாலு சாரி தொண்ணூற்றி எட்டு பர்சன்ட் சுகர் நூற்றி பன்னெண்டு ஆக்ஸிஜன் போட்டாச்சு சிர் இவ லைன் போடல இன்னும் முப்பது நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 6,
+      "total": 10,
+      "accuracy": 0.6,
+      "missing": [
+        "9",
+        "25",
+        "91",
+        "97"
+      ],
+      "extra": [
+        "4",
+        "30",
+        "98"
+      ]
+    }
+  },
+  "indicconformer_8s": {
+    "ms": 1908,
+    "pieces": [
+      [
+        2.6799999999999997,
+        9.447999999999999
+      ],
+      [
+        9.464,
+        13.351999999999999
+      ],
+      [
+        15.64,
+        18.279999999999998
+      ],
+      [
+        19.16,
+        24.872
+      ],
+      [
+        25.496000000000002,
+        33.576
+      ],
+      [
+        33.72,
+        38.504000000000005
+      ],
+      [
+        39.0,
+        46.056000000000004
+      ],
+      [
+        47.064,
+        51.432
+      ],
+      [
+        60.087999999999994,
+        66.536
+      ]
+    ],
+    "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சி நிமிஷத்துக்கு முன்னாடி தேனீ கொத்திடுச்சு முகம் நீங்கிருக்கு மூச்சு விட கஷ்டமா இருக்கு முழிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு பெனிசிலன் அலர்ஜி இருக்கு பிபி தொண்ணூற்றி நாலு பை அம் ஐம்பத்தி எட்டு பல்ஸ் நூற்றி முப்பத்தி ரெண்டு ரெஸ்பிரிட்டரி ரேட் இருபத்தி எட்டு எஸ்பிஓ டூ தொண்ணூற்றி நாலு சாரி தொண்ணூற்றி எட்டு பர்சன்ட் சுகர் நூற்றி பன்னெண்டு ஆக்சிஜன் போட்டாச்சு சாரி ஐவி லைன் போடலை இன்னும் ஒம்பது நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 7,
+      "total": 10,
+      "accuracy": 0.7,
+      "missing": [
+        "25",
+        "91",
+        "97"
+      ],
+      "extra": [
+        "94",
+        "98"
+      ]
+    }
+  },
+  "indicconformer_20s": {
+    "ms": 2280,
+    "pieces": [
+      [
+        2.6799999999999997,
+        18.279999999999998
+      ],
+      [
+        19.16,
+        38.504000000000005
+      ],
+      [
+        39.0,
+        51.432
+      ],
+      [
+        60.087999999999994,
+        66.536
+      ]
+    ],
+    "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சி நிமிஷத்துக்கு முன்னாடி தேனீ கொத்திடுச்சு முகம் நீங்கிருக்கு மூச்சு விட கஷ்டமாக இருக்கு முழிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு பெனிசிலன் அலர்ஜி இருக்கு பிபி தொண்ணூற்றி நாலு பை ஐம்பத்தி எட்டு பல்ஸ் நூற்றி முப்பத்தி ரெண்டு ரெஸ்பிரிட்ரி ரேட் இருபத்தி எட்டு எஸ்பிஓ டூ தொண்ணூற்றி நாலு ஸாரி தொண்ணூற்றி எட்டு பர்சன்ட் சுகர் நூற்றி பன்னெண்டு ஆக்ஸிஜன் போட்டாச்சு சாரி ஐவி லைன் போடலை இன்னும் ஒம்பது நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 7,
+      "total": 10,
+      "accuracy": 0.7,
+      "missing": [
+        "25",
+        "91",
+        "97"
+      ],
+      "extra": [
+        "94",
+        "98"
+      ]
+    }
+  },
+  "rules_only_12s": {
+    "data": {
+      "patient": {
+        "age": 36,
+        "sex": "female"
+      },
+      "chief_complaint": null,
+      "symptom_onset": {
+        "as_stated": null,
+        "minutes_ago": null,
+        "approximate": null
+      },
+      "symptoms": [],
+      "medical_history": [],
+      "allergies": [],
+      "vitals": {
+        "blood_pressure": null,
+        "pulse": 132,
+        "respiratory_rate": 28,
+        "spo2": 98,
+        "blood_glucose": 112,
+        "temperature": null,
+        "consciousness": null,
+        "gcs": null
+      },
+      "interventions": [],
+      "eta_minutes": 30,
+      "uncertainties": [
+        "patient.age: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.pulse: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.respiratory_rate: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.blood_glucose: Found in the transcript but the model missed it. Please confirm.",
+        "eta_minutes: Found in the transcript but the model missed it. Please confirm.",
+        "symptom_onset: Heard as \"இருபத்தஞ்சி\", which may mean 25. Please confirm. Options: 25 minutes ago.",
+        "chief_complaint: Heard \"மூச்சு விட கஷ்ட\". Please confirm. Options: difficulty breathing.",
+        "vitals.consciousness: Heard \"முழிச்சிட்டு\". Please confirm. Options: awake.",
+        "allergies: An allergy was mentioned but not captured. Please confirm.",
+        "interventions: Heard \"ஆக்ஸிஜன் போட்டாச்சு\". Please confirm. Options: oxygen.",
+        "Heard \"இவ லைன் போடல\": something was NOT given. Please check the treatments.",
+        "The number 58 was spoken but is not used in any field. Please check."
+      ],
+      "missing_fields": [
+        "vitals.blood_pressure"
+      ]
+    },
+    "fields": {
+      "patient.age": {
+        "value": 36,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "patient.sex": {
+        "value": "female",
+        "status": "extracted",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.blood_pressure": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.pulse": {
+        "value": 132,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.respiratory_rate": {
+        "value": 28,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.spo2": {
+        "value": 98,
+        "status": "extracted",
+        "corrected_from": [
+          94
+        ],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "The speaker corrected this value."
+      },
+      "vitals.blood_glucose": {
+        "value": 112,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.temperature": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.gcs": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "eta_minutes": {
+        "value": 30,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "symptom_onset": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "25 minutes ago"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard as \"இருபத்தஞ்சி\", which may mean 25. Please confirm."
+      },
+      "chief_complaint": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "difficulty breathing"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"மூச்சு விட கஷ்ட\". Please confirm."
+      },
+      "vitals.consciousness": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "awake"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"முழிச்சிட்டு\". Please confirm."
+      },
+      "symptoms": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "medical_history": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "allergies": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "An allergy was mentioned but not captured. Please confirm."
+      },
+      "interventions": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "oxygen"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"ஆக்ஸிஜன் போட்டாச்சு\". Please confirm."
+      }
+    }
+  }
+}

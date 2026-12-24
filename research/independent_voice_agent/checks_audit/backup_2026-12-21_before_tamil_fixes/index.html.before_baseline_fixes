@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<title>GoldenHour offline test</title>
+<style>
+:root{color-scheme:light dark;--line:#8885;--go:#0b6b4f;--ask:#b45309;--tint:#b4530914}
+@media(prefers-color-scheme:dark){:root{--go:#0f7a5b;--ask:#f5b454;--tint:#f5b45418}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui,sans-serif;margin:0 auto;max-width:36rem;padding:20px 16px 72px}
+h1{font-size:1.3rem;margin:0}h2{font-size:1.05rem;margin:26px 0 8px}p{margin:6px 0}
+button{font:inherit;min-height:48px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.go{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}.wide{width:100%;margin:6px 0}.stop{background:#b42318;border-color:#b42318;color:#fff;font-weight:600}
+button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.note{opacity:.78;font-size:.93rem}.two{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}progress,audio{width:100%}progress{height:12px}
+#heard{font-size:1.12rem;line-height:1.75;min-height:3.5rem;overflow-wrap:anywhere}#clock{font-size:1.6rem;font-variant-numeric:tabular-nums}
+#level,#qLevel{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:8px 0}#level i,#qLevel i{display:block;height:100%;width:100%;background:var(--go);transform-origin:left;transform:scaleX(0)}
+.field{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}.field.ask{border-color:var(--ask);background:var(--tint)}.field b{display:block}
+.field .why{color:var(--ask);font-size:.92rem}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips button{min-height:44px;padding:8px 14px}.chips button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}
+.chips .ok{flex-basis:100%;order:-1}.chips input{font:inherit;flex:1 1 8rem;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:transparent;color:inherit}
+.done{border-color:var(--go)}.warn{border-left:4px solid var(--ask);padding-left:10px;margin:8px 0}.bad{color:#b42318}@media(prefers-color-scheme:dark){.bad{color:#ff9c91}}[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse}td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{opacity:.75;width:42%}
+</style></head><body>
+<h1>Offline handover test</h1>
+<p class="note">Runs inside this phone. Test only: use a made-up patient. Nothing is sent to a hospital.</p>
+
+<p><a href="gpu.html" style="display:block;text-align:center;padding:12px;border:2px solid #0b6b4f;border-radius:10px;font-weight:600;color:inherit;text-decoration:none">Graphics check (tap this first)</a></p>
+<section id="choose"><h2>1. Choose a language</h2><p>About 220 MB comes from your Mac, once each time you open this page.</p>
+<div class="two"><button class="go" data-lang="ta">Tamil</button><button data-lang="te">Telugu</button><button data-lang="hi">Hindi</button></div><p class="note">Telugu is new: please check every number. Hindi still mishears some numbers.</p></section>
+<section id="loading" hidden><h2>Loading</h2><progress id="bar" max="1" value="0"></progress><p class="note" id="step">Keep this page open.</p><p class="note" id="parts">Speech model: downloading · Checks: loading</p></section>
+<section id="talk" hidden><h2 id="talkTitle">2. Turn on airplane mode, then speak</h2>
+<p class="note" id="talkNote">Turn Wi-Fi off too. The phone does not need it now.</p>
+<button class="go wide" id="start">Start speaking</button>
+<div id="live" hidden><p><span id="clock">0:00</span></p><div id="level"><i></i></div><button class="stop wide" id="stop">Stop</button></div></section>
+<p id="error" class="bad" role="alert" hidden></p>
+<section id="said" hidden><h2>What the phone heard</h2><p id="heard"></p><p class="note" id="state" role="status"></p><progress id="check" max="1" value="0" hidden></progress><audio id="play" controls hidden></audio></section>
+<section id="ask" hidden><h2>Questions</h2><p id="qText" style="font-size:1.3rem;font-weight:600;line-height:1.5"></p><p class="note" id="qState" role="status"></p><div id="qLevel"><i></i></div><p id="qHeard"></p><div class="two"><button class="go" id="qDone">Done talking</button><button id="qSkip">Skip</button><button id="qStop">Stop questions</button></div></section>
+<section id="form" hidden><h2>3. Check the details</h2><p class="note" id="left" role="status"></p><p class="note">What you said is already filled in (green). Only the yellow ones need a tap. Tap anything to change it, then confirm once at the bottom.</p><button class="wide" id="askAgain" hidden>Ask me the yellow ones by voice</button><div id="notes"></div><div id="fields"></div>
+<button class="go wide" id="finish" disabled>I have checked everything: confirm handover (test)</button></section>
+<section id="end" hidden><h2>Confirmed on this phone</h2><p class="note">Nothing was sent.</p><table id="report"></table></section>
+<section id="after" hidden><button class="wide" id="send">4. Wi-Fi on again: send results and recording to the Mac</button><p id="sent" role="status"></p><button class="wide" id="again">Start a new patient</button></section>
+
+<script type="module">
+import { makePicker } from './picker.mjs';
+const $ = (id) => document.getElementById(id);
+// The legend for the dot
+const FIELDS = [['patient.age', 'Age', 'years'], ['patient.sex', 'Sex', ''], ['symptom_onset', 'Started', 'minutes ago'], ['eta_minutes', 'Arriving in', 'minutes'], ['chief_complaint', 'Main problem', ''],
+  ['symptoms', 'Symptoms and injuries', '', true], ['medical_history', 'History', '', true], ['allergies', 'Allergies', '', true], ['vitals.blood_pressure', 'Blood pressure', 'mmHg'], ['vitals.pulse', 'Pulse', 'per minute'],
+  ['vitals.respiratory_rate', 'Breathing rate', 'per minute'], ['vitals.spo2', 'SpO2', '%'], ['vitals.blood_glucose', 'Blood sugar', 'mg/dL'], ['vitals.temperature', 'Temperature', 'degrees'], ['vitals.gcs', 'GCS', ''],
+  ['vitals.consciousness', 'Consciousness', ''], ['interventions', 'Treatment given', '', true]];
+// Common choices. The paramedic taps; the phone only pre-selects what it heard. [label, words the checks may use for it]
+const CHOICES = {
+  chief_complaint: [['Breathing difficulty', /breath|dyspn/i], ['Chest pain', /chest/i], ['Abdominal pain', /abdom|stomach|belly/i], ['Vomiting', /vomit/i], ['Fever', /fever/i], ['Stroke signs', /stroke|weak.*side|slur|droop/i], ['Fall', /fall|fell/i], ['Road accident', /accident|crash/i],
+    ['Bleeding', /bleed/i], ['Unconscious or fainted', /unconsc|faint|collaps/i], ['Seizure', /seiz|fits/i], ['Low or high sugar', /sugar|glucose|hypo|hyper/i], ['Allergic reaction', /allergic|anaphyl|sting/i], ['Burns', /burn/i], ['Pregnancy', /pregnan|labou?r/i], ['Poisoning or overdose', /poison|overdose/i]],
+  symptoms: [['Breathing difficulty', /breath|dyspn/i], ['Chest pain', /chest/i], ['Dizzy or fainting', /dizz|faint/i], ['Sweating', /sweat/i], ['Vomiting', /vomit/i], ['Bleeding', /bleed/i], ['Broken bone', /broken|fractur/i],
+    ['Swelling', /swell|swoll/i], ['Weakness on one side', /weak|paraly/i], ['Slurred speech', /slur|speech/i], ['Seizure', /seiz|fits/i], ['Abdominal pain', /abdom|stomach|belly/i], ['Pain', /pain/i], ['Fever', /fever/i], ['Headache', /headache/i], ['Cough', /cough/i]],
+  medical_history: [['None known', /^none$/i], ['Asthma', /asthma/i], ['Diabetes', /diabet|insulin/i], ['High BP', /blood pressure|hypertens|\bbp\b/i], ['Heart disease', /heart|cardiac/i], ['Previous stroke', /stroke/i], ['Epilepsy', /epilep|seiz/i], ['Kidney disease', /kidney|renal/i], ['Thyroid', /thyroid/i], ['Pregnant', /pregnan/i]],
+  allergies: [['None known', /^none$/i], ['Penicillin', /penicil|पे[ंें]*न?ि?सि?ल[िी]न|பெனிசிலின்|பென்சிலின்|పెన్సిలిన్|పెనిసిలిన్/i], ['Sulfa', /sulf|சல்/i], ['Aspirin', /aspirin/i], ['Painkillers', /painkill|nsaid|ibuprofen|diclofenac/i]],
+  'vitals.consciousness': [['Alert and talking', /alert|awake|talking|conscious(?!ly)|कॉन्शि?य?स|अलर्ट|அலர்ட்|கான்ஷியஸ்|అలర్ట్|కాన్షియస్|நல்லா\s*பேசு|சுயநினைவோட|முழிச்சி\S*\s*(?:தான்\s*)?இருக்|होश\s*में|ठीक\s*से\s*बात|స్పృహలో|బాగా\s*మాట్లాడ|మెలకువగా/i],
+    ['Confused', /confus|disorient|கன்ஃப்யூ|கான்ஃபு|கான்பு|குழப்ப|कन्फ्यू|कंफ्यू|उलझ|भ्रम|కన్ఫ్యూ|కాన్ఫ్యూ|గందరగోళ/i], ['Drowsy, wakes to voice', /voice|verbal|drows|respond|கூப்பிட்டா|தூக்கக்கலக்க|आवाज़?\s*देने|पुकार|పిలిస్తే|మత్తుగా/i],
+    ['Wakes only to a pinch', /pinch|painful stimul|கிள்ளின|चुटकी|चिक[ोौु]ट\S*|दर्द\s*देने|గిల్లితే/i], ['No response at all', /unrespon|unconsc|not conscious|பதிலே\s*இல்ல|ரெஸ்பான்ஸ்\s*இல்ல|बेहोश|कोई\s*जवाब\s*नहीं|స్పందన\s*లేదు|స్పృహ\s*లేదు/i]],
+  interventions: [['Oxygen', /oxygen|\bo2\b/i], ['Nebuliser', /nebul/i], ['IV line', /\biv\b|cannula/i], ['IV fluids', /fluid|saline|drip/i], ['Aspirin', /aspirin/i], ['Glucose or dextrose', /dextrose|glucose/i], ['Painkiller (tablet or injection)', /painkill|analges|pain.*inject/i],
+    ['Bandage', /bandag|dressing/i], ['Splint', /splint/i], ['Neck collar', /collar/i], ['CPR', /\bcpr\b|compress/i], ['Adrenaline', /adrenal|epineph/i]],
+};
+const SINGLE = new Set(['chief_complaint', 'vitals.consciousness']);
+const GUARDED = new Set(['symptoms', 'medical_history', 'interventions', 'vitals.consciousness']); // only what was named is filled by itself
+const LIMITS = { 'patient.age': [0, 120], symptom_onset: [0, 10080], eta_minutes: [0, 240], 'vitals.pulse': [20, 250], 'vitals.respiratory_rate': [4, 60], 'vitals.spo2': [50, 100], 'vitals.blood_glucose': [20, 1000], 'vitals.temperature': [28, 113], 'vitals.gcs': [3, 15] };
+let parts2 = { model: 'downloading', checks: 'loading' }, timer = null;
+const part = (k, v) => { parts2[k] = v; $('parts').textContent = `Speech model: ${parts2.model} · Checks: ${parts2.checks}`; };
+let micUrl = null; // fetched while loading, so Start works with no network
+let picker = null; // the small list picker (round2/picker.py)
+// Details filled from the voice without a tap. They count only after the one "I have checked everything" confirmation.
+const auto = new Set();
+// --- Spoken questions: the phone asks each yellow detail aloud and fills it from the spoken answer ---
+// The question wording in Tamil, Hindi and Telugu is a first draft for a native speaker to check.
+const Q = {
+  ta: { 'patient.age': 'நோயாளிக்கு வயசு என்ன?', 'patient.sex': 'ஆணா பெண்ணா?', symptom_onset: 'எப்போ ஆரம்பிச்சது?', eta_minutes: 'இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?',
+    chief_complaint: 'முக்கிய பிரச்சனை என்ன?', symptoms: 'என்ன அறிகுறிகள், என்ன காயம்?', medical_history: 'முன்னாடி ஏதாவது நோய் இருக்கா? சுகர், பிபி, ஆஸ்துமா மாதிரி?', allergies: 'ஏதாவது அலர்ஜி இருக்கா?',
+    'vitals.blood_pressure': 'பிபி எவ்வளவு?', 'vitals.pulse': 'பல்ஸ் எவ்வளவு?', 'vitals.respiratory_rate': 'மூச்சு வேகம் எவ்வளவு?', 'vitals.spo2': 'எஸ்பிஓ டூ எவ்வளவு?', 'vitals.blood_glucose': 'சுகர் எவ்வளவு?',
+    'vitals.temperature': 'டெம்பரேச்சர் எவ்வளவு?', 'vitals.gcs': 'ஜிசிஎஸ் எவ்வளவு?', 'vitals.consciousness': 'நோயாளி பேசுறாரா, கூப்பிட்டா மட்டும் முழிக்கிறாரா, இல்ல பதிலே இல்லையா?', interventions: 'என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?' },
+  hi: { 'patient.age': 'मरीज़ की उम्र क्या है?', 'patient.sex': 'मरीज़ पुरुष है या महिला?', symptom_onset: 'यह कब शुरू हुआ?', eta_minutes: 'कितने मिनट में अस्पताल पहुँचेंगे?',
+    chief_complaint: 'मुख्य समस्या क्या है?', symptoms: 'क्या लक्षण या चोटें हैं?', medical_history: 'कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?', allergies: 'कोई एलर्जी है?',
+    'vitals.blood_pressure': 'बीपी कितना है?', 'vitals.pulse': 'पल्स कितनी है?', 'vitals.respiratory_rate': 'साँस की गति कितनी है?', 'vitals.spo2': 'एसपीओ टू कितना है?', 'vitals.blood_glucose': 'शुगर कितनी है?',
+    'vitals.temperature': 'टेम्परेचर कितना है?', 'vitals.gcs': 'जीसीएस कितना है?', 'vitals.consciousness': 'मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?', interventions: 'आपने क्या इलाज दिया है?' },
+  te: { 'patient.age': 'పేషెంట్ వయసు ఎంత?', 'patient.sex': 'పేషెంట్ మగవారా ఆడవారా?', symptom_onset: 'ఇది ఎప్పుడు మొదలైంది?', eta_minutes: 'ఎన్ని నిమిషాల్లో హాస్పిటల్ చేరుతారు?',
+    chief_complaint: 'ముఖ్యమైన సమస్య ఏమిటి?', symptoms: 'ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?', medical_history: 'ఏదైనా పాత జబ్బు ఉందా? షుగర్, బీపీ, ఆస్తమా లాంటివి?', allergies: 'ఏదైనా అలర్జీ ఉందా?',
+    'vitals.blood_pressure': 'బీపీ ఎంత?', 'vitals.pulse': 'పల్స్ ఎంత?', 'vitals.respiratory_rate': 'శ్వాస రేటు ఎంత?', 'vitals.spo2': 'ఎస్పీఓ టు ఎంత?', 'vitals.blood_glucose': 'షుగర్ ఎంత?',
+    'vitals.temperature': 'టెంపరేచర్ ఎంత?', 'vitals.gcs': 'జీసీఎస్ ఎంత?', 'vitals.consciousness': 'పేషెంట్ మాట్లాడుతున్నారా, పిలిస్తేనే లేస్తున్నారా, లేక స్పందన లేదా?', interventions: 'ఏ ట్రీట్మెంట్ ఇచ్చారు?' },
+};
+const SEX = [['female', /female|woman|lady|பெண்|பொண்ணு|லேடி|महिला|औरत|लड़की|ఆడ|మహిళ|స్త్రీ|లేడీ/i], ['male', /male|\bman\b|ஆண்|ஆம்பள|जेंट्स|पुरुष|आदमी|लड़का|మగ|పురుష/i]];
+const asked = new Set(), answered = new Map(); // details asked aloud; details filled from an answer -> what was heard
+let repeats = {}, round = 0, asking = false, stopAsk = false, skipNow = false, finishAnswer = null, answers = 0;
+const waiting = {}; // answer id -> resolve
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+function beep() { try { const c = new AudioContext(), o = c.createOscillator(), g = c.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g).connect(c.destination); o.start(); setTimeout(() => { o.stop(); c.close(); }, 180); } catch {} }
+function voice() { const want = { ta: 'ta', hi: 'hi', te: 'te', en: 'en' }[language]; return window.speechSynthesis?.getVoices().find((v) => v.lang.replace('_', '-').toLowerCase().startsWith(want)); }
+window.speechSynthesis?.getVoices(); // the list fills in a moment later
+function say(text) { // the phone's own voice, if it has one for this language; else the question is only shown
+  return new Promise((done) => {
+    const v = voice(); run.voice = v ? `${v.name} (${v.lang})${v.localService ? ', offline' : ', online'}` : 'none';
+    if (!v) { beep(); return setTimeout(done, 400); }
+    const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; let over = false;
+    const end = () => { if (!over) { over = true; setTimeout(() => { beep(); setTimeout(done, 250); }, 200); } };
+    u.onend = u.onerror = end; window.speechSynthesis.cancel(); window.speechSynthesis.speak(u); setTimeout(end, 9000);
+  });
+}
+async function record() { // stops by itself 1.2 s after the answer ends, or on "Done talking"
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: false, autoGainControl: true } });
+  const ctx = new AudioContext({ sampleRate: 16000 }); await ctx.audioWorklet.addModule(micUrl); await ctx.resume();
+  const node = new AudioWorkletNode(ctx, 'mic'); ctx.createMediaStreamSource(stream).connect(node);
+  const got = []; let n = 0, floor = 0, spoke = false, quiet = 0, ended = false;
+  await new Promise((done) => {
+    const end = () => { if (!ended) { ended = true; node.port.postMessage('end'); } };
+    finishAnswer = end;
+    node.port.onmessage = ({ data }) => {
+      if (!data) return done();
+      got.push(data); n += data.length; let peak = 0; for (const x of data) peak = Math.max(peak, Math.abs(x));
+      $('qLevel').firstElementChild.style.transform = `scaleX(${Math.min(1, peak * 1.6)})`;
+      if (n <= 6400) floor = Math.min(0.02, Math.max(floor, peak));
+      if (peak > Math.max(0.025, floor * 2.5)) { spoke = true; quiet = 0; } else if (spoke) quiet += data.length;
+      if ((spoke && quiet >= 19200) || n >= 16000 * 12 || (!spoke && n >= 16000 * 7)) end();
+    };
+  });
+  finishAnswer = null; for (const t of stream.getTracks()) t.stop(); await ctx.close(); $('qLevel').firstElementChild.style.transform = 'scaleX(0)';
+  const all = new Float32Array(n); let at = 0; for (const p of got) { all.set(p, at); at += p.length; }
+  return n >= 8000 ? all : new Float32Array(0); // a quiet answer is still heard: the speech model decides if anything was said
+}
+const hearAnswer = (sound) => new Promise((done) => { const id = `a${++answers}`; waiting[id] = done; ears.postMessage({ answer: id, sound }, [sound.buffer]); });
+const checkAnswer = (name, text) => new Promise((done) => { const id = `c${++answers}`; waiting[id] = done; rules.postMessage({ id, answer: name, text, language }); });
+const LABEL_OF = (key) => Object.keys(NOT_GIVEN_NAME).find((k) => NOT_GIVEN_NAME[k] === key) || (key === 'paracetamol' ? 'Painkiller (tablet or injection)' : key[0].toUpperCase() + key.slice(1));
+function applyAnswer(name, text, res) { // a clear answer fills the detail; anything unclear stays yellow with what was heard
+  const f = read[name], fill = (v) => { decided[name] = v; auto.delete(name); answered.set(name, text); };
+  const unclear = (note, options) => { if (options?.length) f.options = options; f.note = `Your answer "${text}": ${note}`; f.ask = true; };
+  if (res.skip) return fill([]);
+  if (res.none) return fill(['None known']); // "எதுவும் இல்லை", "कुछ नहीं", "ఏమీ లేదు"
+  if (name in LIMITS || name === 'vitals.blood_pressure' || name === 'symptom_onset') {
+    if (res.options?.length === 1 && !res.ask && !res.note) return fill([res.options[0]]); // a correction ("120, no, 130") stays yellow with its note
+    return unclear(res.note || 'please choose or type it.', res.options);
+  }
+  if (name === 'patient.sex') { const s = SEX.find(([, re]) => re.test(text)); return s ? fill([s[0]]) : unclear('not understood. Please tap.'); }
+  let items;
+  if (name === 'interventions') {
+    items = [...new Set((res.given || []).filter((k) => !(res.not_given || []).includes(k)).map(LABEL_OF))];
+    if (res.not_given?.length) f.note = `Said as not given: ${res.not_given.join(', ')}.`;
+  } else if ((name === 'medical_history' || name === 'symptoms') && (res.yes?.length || res.no?.length)) {
+    const label = (h) => (CHOICES[name].find(([, re]) => re.test(h)) || [h])[0];
+    items = res.yes.map(label); if (res.no?.length) f.info = `Said as not present: ${res.no.map(label).join(', ')}.`;
+    if (!items.length) { f.suggested = ['None known']; return unclear(`said as not present: ${res.no.map(label).join(', ')}. Check "None known", or tap what is present.`); }
+  } else {
+    const list = CHOICES[name] || [], key = name === 'vitals.consciousness' ? 'consciousness' : name;
+    const byWord = list.filter(([, re]) => re.test(text)).map(([l]) => l); // a word that names the item beats the picker's guess
+    items = byWord.length ? byWord : [...new Set(picker ? picker(text).ticks[key] || [] : [])];
+    // Only the picker's guess, nothing named: shown ticked, but it stays a question
+    if (!byWord.length && GUARDED.has(name) && items.length) { if (items.length <= 2) f.suggested = [...new Set([...(f.heardLabels || []), ...items])]; return unclear(items.length <= 2 ? `maybe ${items.join(', ')}. Please check and tap.` : 'not understood. Please tap or type it.'); }
+  }
+  if (!items.length) return unclear('not understood. Please tap or type it.');
+  if (SINGLE.has(name) && items.length > 1) { f.suggested = items; return unclear(`heard as ${items.join(' or ')}. Please tap one.`); }
+  if (items.includes('None known') && items.length > 1) { f.suggested = items; return unclear('heard as both none and something. Please tap.'); }
+  if (GUARDED.has(name) && !items.includes('None known')) items = [...new Set([...(f.heardLabels || []), ...items])]; // keep what the handover named
+  fill(items);
+}
+async function askAll() {
+  if (asking) return;
+  if (stopAsk || !Q[language]) { ears.postMessage({ pause: false }); return; }
+  asking = true; $('ask').hidden = false; ears.postMessage({ pause: true }); run.answers ||= []; const mine = round, over = () => stopAsk || mine !== round;
+  try {
+    for (;;) {
+      const next = open().find(([n]) => !asked.has(n) && Q[language][n]);
+      if (!next || over()) break;
+      const [name] = next, question = Q[language][name], began = performance.now(); asked.add(name);
+      $('ask').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $('qText').textContent = question; $('qHeard').textContent = ''; $('qState').textContent = 'Asking…';
+      await say(question); if (over()) break;
+      $('qState').textContent = 'Listening… answer now.'; skipNow = false;
+      const sound = await record(); if (over()) break;
+      if (skipNow) { run.answers.push({ name, question, skipped: true }); continue; }
+      $('qState').textContent = 'Reading your answer…';
+      const heard = sound.length ? await hearAnswer(sound) : { answerText: '' }, raw = (heard.answerText || '').trim(), text = raw.replace(/[^\p{L}\p{M}\p{N}]/gu, '').length >= 2 ? raw : ''; // "ह": only a sound, no answer
+      if (!text && (repeats[name] = (repeats[name] || 0) + 1) <= 1) { asked.delete(name); run.answers.push({ name, question, heard: raw, empty: true }); continue; } // ask once more
+      $('qHeard').textContent = text ? `Heard: ${text}` : 'Nothing was heard.';
+      const res = text ? (await checkAnswer(name, text)).result : { heard: '' };
+      if (res.repeat && (repeats[name] = (repeats[name] || 0) + 1) <= 2) { asked.delete(name); run.answers.push({ name, question, heard: text, repeat: true }); continue; } // "please repeat the question"
+      if (over()) break;
+      if (text) applyAnswer(name, text, res); else Object.assign(read[name], { ask: true, note: 'No answer was heard. Tap or type it.' });
+      run.answers.push({ name, question, heard: text, result: res, filled: decided[name], ms: Math.round(performance.now() - began) });
+      draw(); await sleep(700);
+    }
+  } catch (e) { show(`The questions stopped: ${e.message || e}. Tap the yellow details instead.`); }
+  asking = false; $('ask').hidden = true; ears.postMessage({ pause: false }); finishAnswer = null; count();
+  $('form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+let language, ears, rules, info = {}, loads = 0, read = {}, decided = {}, texts = [], run = {}, mic = null, parts = [], lock = null, wav = null, calls = 0, talking = false, checking = false;
+
+const show = (text) => { $('error').hidden = !text; $('error').textContent = text || ''; };
+function failed(text) { clearTimeout(timer); show(`This phone could not start it. ${text}`); $('loading').hidden = true; $('choose').hidden = false; ears?.terminate(); rules?.terminate(); loads = 0; }
+async function loaded() { if (++loads >= 2) clearTimeout(timer); if (loads < 2) { $('step').textContent = 'Nearly ready. Keep this page open.'; return; } for (let i = 0; !micUrl && i < 100; i++) await new Promise((r) => setTimeout(r, 100)); if (!micUrl) return failed('A part did not load (mic.js).');
+  $('bar').value = 1; $('loading').hidden = true; $('talk').hidden = false; }
+
+for (const b of document.querySelectorAll('[data-lang]')) b.onclick = () => {
+  show(''); language = b.dataset.lang; window.speechSynthesis?.getVoices(); loads = 0; $('choose').hidden = true; $('loading').hidden = false;
+  if (!isSecureContext || !navigator.mediaDevices) { failed('The microphone needs the https link shown in Terminal.'); return; }
+  fetch('mic.js').then((r) => (r.ok ? r.text() : Promise.reject())).then((t) => { micUrl = URL.createObjectURL(new Blob([t], { type: 'text/javascript' })); }).catch(() => failed('A part did not load (mic.js).'));
+  if (!picker) fetch('picker.json').then((r) => (r.ok ? r.json() : Promise.reject())).then((p) => { picker = makePicker(p); }).catch(() => { picker = null; }); // without it, only what the checks heard is pre-selected
+  ears = new Worker('live-worker.mjs', { type: 'module' }); rules = new Worker('rules-worker.mjs', { type: 'module' });
+  ears.onerror = rules.onerror = (e) => failed(e.message || 'A part did not load.');
+  ears.onmessage = ({ data: m }) => {
+    if (m.answer !== undefined) { waiting[m.answer]?.(m); delete waiting[m.answer]; return; }
+    if (m.loading) return failed(m.error);
+    if (m.error) { $('state').textContent = ''; $('check').hidden = true; checking = false; return show(`Listening stopped: ${m.error}`); }
+    if (m.progress !== undefined) { $('bar').value = m.progress; if (m.progress >= 0.9) part('model', 'downloading small files'); }
+    if (m.stage) part('model', 'starting');
+    if (m.ready) { part('model', 'ready'); info = { threads: m.threads, twoSecondsMs: m.twoSecondsMs }; loaded(); }
+    if (m.text !== undefined) { $('heard').textContent = m.text; if (!talking) $('state').textContent = 'Listening to the rest…'; }
+    if (m.first !== undefined) first(m);
+    if (m.checked !== undefined) $('check').value = m.checked;
+    if (m.second !== undefined) second(m);
+  };
+  rules.onmessage = ({ data: m }) => {
+    if (String(m.id).startsWith('c')) { waiting[m.id]?.(m.error ? { result: {} } : m); delete waiting[m.id]; return; }
+    if (m.ready) { part('checks', 'ready'); return loaded(); }
+    if (m.error) return m.id ? show(`The details could not be read: ${m.error}`) : failed(m.error);
+    if (m.id === calls) details(m);
+  };
+  part('model', 'downloading'); part('checks', 'loading');
+  timer = setTimeout(() => failed(`It took more than 3 minutes. Still waiting for: ${Object.entries(parts2).filter(([, v]) => v !== 'ready').map(([k]) => (k === 'model' ? 'the speech model' : 'the checks')).join(' and ')}. Please send a screenshot.`), 180000);
+  ears.postMessage({ load: language, threads: +new URLSearchParams(location.search).get('threads') || 1 });
+};
+
+const understand = () => rules.postMessage({ id: ++calls, texts, language });
+function first(m) {
+  run.firstAfterStopMs = Math.round(performance.now() - run.stoppedAt); run.firstWorkMs = Math.round(m.busyMs); run.first = m.first;
+  if (!m.first.trim()) { $('state').textContent = ''; $('check').hidden = true; checking = false; show('No speech was heard. Please try again, closer to the phone.'); $('after').hidden = false; return; }
+  texts = [m.first]; $('state').textContent = `Ready ${(run.firstAfterStopMs / 1000).toFixed(1)} seconds after you stopped. Listening a second time to check the numbers…`;
+  $('check').hidden = false; $('check').value = 0; understand();
+}
+function second(m) {
+  run.second = m.second; run.secondMs = Math.round(m.secondMs); $('check').hidden = true; checking = false;
+  if (!run.first?.trim()) return;
+  $('state').textContent = `Ready ${(run.firstAfterStopMs / 1000).toFixed(1)} seconds after you stopped. Checked a second time.`;
+  texts = [run.first, m.second]; understand();
+}
+
+// tap-list treatment -> the name the "not given" check uses in its notes
+const NOT_GIVEN_NAME = { Oxygen: 'oxygen', Nebuliser: 'nebulizer', 'IV line': 'iv line', 'IV fluids': 'fluids', Aspirin: 'aspirin', 'Glucose or dextrose': 'dextrose',
+  'Painkiller (tablet or injection)': 'painkiller', Bandage: 'bandage', Splint: 'splint', 'Neck collar': 'neck collar', CPR: 'cpr', Adrenaline: 'adrenaline' };
+const same = (a, b) => JSON.stringify([...(a || [])].map(String).sort()) === JSON.stringify([...(b || [])].map(String).sort());
+function details({ fields, notes }) {
+  for (const name of auto) delete decided[name]; // a second listen fills them again from scratch
+  auto.clear();
+  for (const [name] of FIELDS) { // a second listen that hears something new opens the question again
+    if (!answered.has(name) && decided[name] !== undefined && read[name] && !same(read[name].options, fields[name].options) && !fields[name].options.every((o) => (decided[name] || []).map(String).includes(String(o)))) { delete decided[name]; fields[name].note = 'The second listen changed this. Please confirm again.'; fields[name].ask = true; }
+  }
+  read = fields; run.fields = fields; run.notes = notes;
+  for (const [name, list] of Object.entries(CHOICES)) {
+    const heard = fields[name].options.map(String), picked = [];
+    for (const h of heard) { const c = list.find(([, re]) => re.test(h)); picked.push(c ? c[0] : h); }
+    // Consciousness named in the handover's own words ("கூப்பிட்டா கண் திறக்கிறார்"): that counts as heard, a guess does not
+    if (name === 'vitals.consciousness') for (const [l, re] of list) if (re.test(texts.join(' ')) && !picked.includes(l)) picked.push(l);
+    // The picker's suggestions join what the checks heard. A treatment the checks heard as NOT given is never suggested.
+    const field = name === 'vitals.consciousness' ? 'consciousness' : name, denied = (item) => notes.some((n) => /NOT given/.test(n) && n.toLowerCase().includes(NOT_GIVEN_NAME[item] || '\u0000'));
+    const label = (h) => (list.find(([, re]) => re.test(h)) || [h])[0], heardLabels = [...new Set(picked)], saidNot = (fields[name].denied || []).map(label), extras = [], conflict = [];
+    for (const item of (picker && texts.length ? picker(texts.join(' ')).ticks[field] : []) || []) {
+      if (picked.includes(item) || (name === 'interventions' && denied(item)) || (SINGLE.has(name) && picked.length)) continue;
+      if (saidNot.includes(item)) { conflict.push(item); continue; } // "no heart problem": the picker's Heart disease is not filled
+      picked.push(item); extras.push(item);
+    }
+    fields[name].heardLabels = heardLabels; fields[name].info = saidNot.length ? `Said as not present: ${saidNot.join(', ')}.` : '';
+    fields[name].suggested = [...new Set(picked)].slice(0, SINGLE.has(name) ? 1 : 99);
+    // The checks found nothing but the picker did: it is filled, not asked (it was asked anyway on 22 December)
+    if (fields[name].suggested.length && /^Not heard/.test(fields[name].note || '')) Object.assign(fields[name], { ask: false, note: '' });
+    // History and treatment matter too much for a guess: an item the picker guessed but nobody named is a question
+    if (GUARDED.has(name) && extras.length) Object.assign(fields[name], { ask: true, note: fields[name].note || `Guessed, not clearly heard: ${extras.join(', ')}. Check, then tap "Looks right".` });
+    if (conflict.length) Object.assign(fields[name], { ask: true, note: `Said as NOT present: ${conflict.join(', ')}. Tap it only if it is present.` });
+    if (SINGLE.has(name) && picked.length > 1) fields[name].note ||= `Also heard: ${[...new Set(picked)].slice(1).join(', ')}.`;
+  }
+  // Fill what was heard clearly. Anything in doubt (a question, two choices, a note) stays yellow for a tap.
+  for (const [name, , , many] of FIELDS) {
+    const f = fields[name], v = CHOICES[name] ? f.suggested : f.options;
+    if (decided[name] !== undefined || f.ask || f.note || !v?.length || (!many && !CHOICES[name] && v.length > 1)) continue;
+    decided[name] = [...v]; auto.add(name);
+  }
+  draw(notes);
+  askAll(); // ask the yellow ones aloud
+}
+function draw(notes) {
+  $('form').hidden = false; $('after').hidden = false;
+  if (notes) $('notes').replaceChildren(...notes.map((n) => Object.assign(document.createElement('p'), { className: 'warn', textContent: n })));
+  $('fields').replaceChildren(...FIELDS.map(field)); count();
+}
+function field([name, label, unit, many]) {
+  if (CHOICES[name]) return choices([name, label]);
+  const f = read[name], box = document.createElement('div'), chips = document.createElement('div'), values = decided[name];
+  box.className = `field${values !== undefined ? ' done' : f.ask ? ' ask' : ''}`; box.dataset.name = name; chips.className = 'chips';
+  box.append(Object.assign(document.createElement('b'), { textContent: label }));
+  if (f.note && values === undefined) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: f.note }));
+  if (auto.has(name)) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: 'Filled from your voice. Tap to change.' }));
+  if (answered.has(name)) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: `From your answer "${answered.get(name)}". Tap to change.` }));
+  const chip = (text, on, act) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: text, onclick: () => { act(); auto.delete(name); answered.delete(name); const next = field([name, label, unit, many]); box.replaceWith(next); count(); } }); b.setAttribute('aria-pressed', on); chips.append(b); };
+  const offered = name === 'patient.sex' ? [...new Set([...f.options, 'male', 'female'])] : f.options, known = [...offered, ...(values || []).filter((v) => !offered.map(String).includes(String(v)))];
+  for (const o of known) {
+    const on = (values || []).map(String).includes(String(o));
+    chip(`${o}${unit ? ' ' + unit : ''}`, on, () => { if (many) { const now = on ? values.filter((v) => String(v) !== String(o)) : [...(values || []).filter((v) => o !== 'none' && v !== 'none'), o]; if (now.length) decided[name] = now; else delete decided[name]; } else if (on) delete decided[name]; else decided[name] = [o]; });
+  }
+  const numeric = name in LIMITS, input = Object.assign(document.createElement('input'), { placeholder: f.options.length ? 'Something else' : 'Type it', inputMode: numeric ? 'decimal' : 'text', autocomplete: 'off' });
+  input.setAttribute('aria-label', `${label}: type a value`);
+  input.onchange = () => {
+    const v = input.value.trim(); if (!v) return;
+    const [lo, hi] = LIMITS[name] || [], bp = v.match(/^(\d{2,3})\s*[/ ]\s*(\d{2,3})$/);
+    if (numeric && !(+v >= lo && +v <= hi)) { input.value = ''; input.placeholder = `${lo} to ${hi}`; return; }
+    if (name === 'vitals.blood_pressure' && !(bp && +bp[1] > +bp[2])) { input.value = ''; input.placeholder = 'Like 120/80'; return; }
+    const value = bp && name === 'vitals.blood_pressure' ? `${bp[1]}/${bp[2]}` : numeric ? +v : v;
+    decided[name] = many ? [...(values || []).filter((x) => x !== 'none'), value] : [value]; auto.delete(name); answered.delete(name); box.replaceWith(field([name, label, unit, many])); count();
+  };
+  chip('Not said', values !== undefined && !values.length, () => { if (values !== undefined && !values.length) delete decided[name]; else decided[name] = []; });
+  chips.append(input); box.append(chips); return box;
+}
+function choices([name, label]) {
+  const f = read[name], box = document.createElement('div'), chips = document.createElement('div'), single = SINGLE.has(name);
+  const values = decided[name], shown = values ?? f.suggested, list = CHOICES[name].map(([l]) => l);
+  box.className = `field${values !== undefined ? ' done' : f.ask || f.suggested.length ? ' ask' : ''}`; box.dataset.name = name; chips.className = 'chips';
+  box.append(Object.assign(document.createElement('b'), { textContent: label }));
+  const hint = answered.has(name) ? `From your answer "${answered.get(name)}". Tap to change.` : auto.has(name) ? 'Filled from your voice. Tap to change.' : values !== undefined ? '' : f.note || (f.suggested.length ? 'Pre-selected from what was heard. Check, then tap "Looks right".' : 'Nothing heard. Tap what applies, or "Not said".');
+  if (hint) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: hint }));
+  if (f.info) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: f.info }));
+  const redraw = () => { box.replaceWith(choices([name, label])); count(); };
+  const set = (v) => { decided[name] = v; auto.delete(name); answered.delete(name); redraw(); };
+  for (const o of [...new Set([...list, ...shown])]) {
+    const on = shown.includes(o), b = Object.assign(document.createElement('button'), { type: 'button', textContent: o + (f.suggested.includes(o) && values === undefined ? ' •' : '') });
+    b.setAttribute('aria-pressed', on);
+    b.onclick = () => { if (single) set(on ? [] : [o]); else { const none = o === 'None known'; set(on ? shown.filter((x) => x !== o) : none ? [o] : [...shown.filter((x) => x !== 'None known'), o]); } };
+    chips.append(b);
+  }
+  if (values === undefined && f.suggested.length) { const ok = Object.assign(document.createElement('button'), { type: 'button', className: 'go ok', textContent: 'Looks right' }); ok.onclick = () => set([...f.suggested]); chips.append(ok); }
+  const none = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Not said' }); none.setAttribute('aria-pressed', values !== undefined && !values.length); none.onclick = () => set([]); chips.append(none);
+  const input = Object.assign(document.createElement('input'), { placeholder: 'Other: type it', autocomplete: 'off' }); input.setAttribute('aria-label', `${label}: type something else`);
+  input.onchange = () => { const v = input.value.trim(); if (v) set(single ? [v] : [...shown.filter((x) => x !== 'None known'), v]); };
+  chips.append(input); box.append(chips); return box;
+}
+// Every detail that was heard, or is in doubt, needs a decision. The rest may stay empty.
+const open = () => FIELDS.filter(([n]) => decided[n] === undefined && (read[n].ask || read[n].options.length || read[n].suggested?.length));
+function count() { const n = open().length; $('left').textContent = n ? `${n} yellow ${n > 1 ? 'details need' : 'detail needs'} a tap.` : 'Nothing left to answer. Check the green ones and the empty ones, then confirm.'; $('finish').disabled = n > 0 || checking; $('end').hidden = true; $('askAgain').hidden = !n || asking || !Q[language]; }
+$('askAgain').onclick = () => { stopAsk = false; asked.clear(); askAll(); };
+$('qDone').onclick = () => finishAnswer?.();
+$('qSkip').onclick = () => { skipNow = true; finishAnswer?.(); };
+$('qStop').onclick = () => { stopAsk = true; window.speechSynthesis?.cancel(); finishAnswer?.(); };
+$('finish').onclick = () => {
+  $('report').replaceChildren(...FIELDS.map(([n, label, unit]) => { const tr = document.createElement('tr'), v = decided[n]; tr.append(Object.assign(document.createElement('td'), { textContent: label }), Object.assign(document.createElement('td'), { textContent: v?.length ? `${v.join(', ')}${unit ? ' ' + unit : ''}` : 'not stated' })); return tr; }));
+  run.decided = { ...decided }; run.filled_by_voice = [...auto]; run.filled_by_answer = Object.fromEntries(answered); $('end').hidden = false; $('end').scrollIntoView({ behavior: 'smooth' });
+};
+
+function toWav(all) {
+  const n = all.reduce((s, p) => s + p.length, 0), v = new DataView(new ArrayBuffer(44 + n * 2)), put = (at, t) => [...t].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
+  put(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); put(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); put(36, 'data'); v.setUint32(40, n * 2, true);
+  let at = 44; for (const p of all) for (const x of p) { v.setInt16(at, Math.max(-1, Math.min(1, x)) * 32767, true); at += 2; }
+  return new Blob([v.buffer], { type: 'audio/wav' });
+}
+$('start').onclick = async () => {
+  show(''); $('start').disabled = true;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: true } });
+    const ctx = new AudioContext({ sampleRate: 16000 }); await ctx.audioWorklet.addModule(micUrl); await ctx.resume();
+    const node = new AudioWorkletNode(ctx, 'mic'); ctx.createMediaStreamSource(stream).connect(node);
+    reset(); ears.postMessage({ start: true }); talking = true; checking = true; run = { offline: !navigator.onLine, startedAt: performance.now() };
+    mic = { stream, ctx, node }; let length = 0;
+    node.port.onmessage = ({ data }) => {
+      if (!data) return closed();
+      parts.push(data); length += data.length; let peak = 0; for (const x of data) peak = Math.max(peak, Math.abs(x));
+      $('level').firstElementChild.style.transform = `scaleX(${Math.min(1, peak * 1.6)})`; const s = Math.floor(length / 16000); $('clock').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+      ears.postMessage({ sound: data }); if (s >= 300) $('stop').click();
+    };
+    stream.getAudioTracks()[0].onended = () => { if (talking) { show('The microphone was taken by something else. What was said before that is kept.'); $('stop').click(); } };
+    $('start').hidden = true; $('live').hidden = false; $('talkNote').hidden = true; $('said').hidden = false; $('state').textContent = 'Text appears a few seconds behind you.';
+    navigator.wakeLock?.request('screen').then((l) => (lock = l)).catch(() => {});
+  } catch (e) { show(e.name === 'NotAllowedError' ? 'The microphone is blocked. Allow it for this page in Chrome, then press Start again.' : `The microphone did not start: ${e.message}`); }
+  $('start').disabled = false;
+};
+// The second listen waits until the questions are answered, so answers are heard at once
+$('stop').onclick = () => { if (!talking) return; talking = false; ears.postMessage({ pause: true }); run.stoppedAt = performance.now(); mic.node.port.postMessage('end'); $('live').hidden = true; $('talk').hidden = true; $('state').textContent = 'Listening to the rest…'; };
+async function closed() { // the last bit of sound has arrived
+  for (const t of mic.stream.getTracks()) { t.onended = null; t.stop(); } ears.postMessage({ stop: true }); lock?.release().catch(() => {}); lock = null;
+  run.audio_sec = +(parts.reduce((s, p) => s + p.length, 0) / 16000).toFixed(1); wav = toWav(parts); URL.revokeObjectURL($('play').src); $('play').src = URL.createObjectURL(wav); $('play').hidden = false; await mic.ctx.close(); mic = null;
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden && talking) run.hidden = true; if (!document.hidden && run.hidden && talking) show('The page was in the background, so part of the speech may be missing.'); });
+function reset() { parts = []; texts = []; read = {}; decided = {}; auto.clear(); asked.clear(); answered.clear(); repeats = {}; round++; stopAsk = false; skipNow = false; finishAnswer?.(); window.speechSynthesis?.cancel(); wav = null; calls++; $('heard').textContent = ''; $('clock').textContent = '0:00'; for (const id of ['form', 'end', 'after', 'check', 'play']) $(id).hidden = true; $('sent').textContent = ''; $('notes').replaceChildren(); }
+$('again').onclick = () => { reset(); ears.postMessage({ start: true }); checking = false; show(''); $('said').hidden = true; $('talk').hidden = false; $('start').hidden = false; $('talkTitle').textContent = '2. Speak'; scrollTo(0, 0); };
+$('send').onclick = async () => {
+  $('send').disabled = true; $('sent').textContent = 'Sending…';
+  try {
+    const r = await fetch('results', { method: 'POST', body: JSON.stringify({ page: 'live', phone: navigator.userAgent, cores: navigator.hardwareConcurrency, memory_gb: navigator.deviceMemory ?? null, language, ...info, ...run, decided }) });
+    if (!r.ok) throw 0; const { name } = await r.json();
+    if (wav) { const a = await fetch(`recording/${name}`, { method: 'POST', body: wav }); if (!a.ok) throw 0; }
+    $('sent').textContent = 'Sent. Go back to Claude and say "done".';
+  } catch { $('sent').textContent = 'Not sent. Turn airplane mode off, join the same Wi-Fi as the Mac and press again.'; }
+  $('send').disabled = false;
+};
+addEventListener('beforeunload', (e) => { if (talking || (Object.keys(read).length && !$('sent').textContent.startsWith('Sent'))) e.preventDefault(); });
+</script></body></html>

@@ -1,0 +1,875 @@
+{
+  "id": "HD-FAD2A543C7",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-16T14:18:20.490481+00:00",
+  "updated_at": "2026-12-16T14:18:20.490481+00:00",
+  "transcript": {
+    "file_name": "GH_TEST_007.m4a",
+    "text": "A woman 34 years old had an asthma attack which started 25 minutes ago. She is very breathless. She has been having asthma since childhood. She is allergic to penicillin, BP is 128 over 76, breathing rate is 30, SPO2 is 89, she is awake and talking. pulse is 110 oh sorry it is 118 you are I have given a nebulizer and oxygen we will be arriving in hospital in another 12 minutes",
+    "language": "en",
+    "language_probability": 0.742,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 2.61,
+        "end": 8.25,
+        "text": "A woman 34 years old had an asthma attack which started 25 minutes ago.",
+        "avg_logprob": -0.281,
+        "no_speech_prob": 0.758,
+        "compression_ratio": 1.39,
+        "words": [
+          {
+            "text": "A",
+            "start": 2.61,
+            "end": 3.09,
+            "probability": 0.185
+          },
+          {
+            "text": "woman",
+            "start": 3.09,
+            "end": 3.39,
+            "probability": 0.969
+          },
+          {
+            "text": "34",
+            "start": 3.39,
+            "end": 3.89,
+            "probability": 0.864
+          },
+          {
+            "text": "years",
+            "start": 3.89,
+            "end": 4.21,
+            "probability": 0.959
+          },
+          {
+            "text": "old",
+            "start": 4.21,
+            "end": 4.59,
+            "probability": 0.981
+          },
+          {
+            "text": "had",
+            "start": 4.59,
+            "end": 5.61,
+            "probability": 0.374
+          },
+          {
+            "text": "an",
+            "start": 5.61,
+            "end": 5.83,
+            "probability": 0.889
+          },
+          {
+            "text": "asthma",
+            "start": 5.83,
+            "end": 6.05,
+            "probability": 0.89
+          },
+          {
+            "text": "attack",
+            "start": 6.05,
+            "end": 6.59,
+            "probability": 0.991
+          },
+          {
+            "text": "which",
+            "start": 6.59,
+            "end": 6.85,
+            "probability": 0.8
+          },
+          {
+            "text": "started",
+            "start": 6.85,
+            "end": 7.15,
+            "probability": 0.988
+          },
+          {
+            "text": "25",
+            "start": 7.15,
+            "end": 7.61,
+            "probability": 0.951
+          },
+          {
+            "text": "minutes",
+            "start": 7.61,
+            "end": 7.81,
+            "probability": 0.879
+          },
+          {
+            "text": "ago.",
+            "start": 7.81,
+            "end": 8.25,
+            "probability": 0.989
+          }
+        ]
+      },
+      {
+        "start": 9.27,
+        "end": 10.97,
+        "text": "She is very breathless.",
+        "avg_logprob": -0.281,
+        "no_speech_prob": 0.758,
+        "compression_ratio": 1.39,
+        "words": [
+          {
+            "text": "She",
+            "start": 9.27,
+            "end": 9.27,
+            "probability": 0.963
+          },
+          {
+            "text": "is",
+            "start": 9.27,
+            "end": 9.97,
+            "probability": 0.771
+          },
+          {
+            "text": "very",
+            "start": 9.97,
+            "end": 10.21,
+            "probability": 0.99
+          },
+          {
+            "text": "breathless.",
+            "start": 10.21,
+            "end": 10.97,
+            "probability": 0.946
+          }
+        ]
+      },
+      {
+        "start": 12.73,
+        "end": 17.01,
+        "text": "She has been having asthma since childhood.",
+        "avg_logprob": -0.281,
+        "no_speech_prob": 0.758,
+        "compression_ratio": 1.39,
+        "words": [
+          {
+            "text": "She",
+            "start": 12.73,
+            "end": 12.73,
+            "probability": 0.969
+          },
+          {
+            "text": "has",
+            "start": 12.73,
+            "end": 13.45,
+            "probability": 0.928
+          },
+          {
+            "text": "been",
+            "start": 13.45,
+            "end": 14.51,
+            "probability": 0.991
+          },
+          {
+            "text": "having",
+            "start": 14.51,
+            "end": 14.97,
+            "probability": 0.986
+          },
+          {
+            "text": "asthma",
+            "start": 14.97,
+            "end": 15.87,
+            "probability": 0.872
+          },
+          {
+            "text": "since",
+            "start": 15.87,
+            "end": 16.33,
+            "probability": 0.98
+          },
+          {
+            "text": "childhood.",
+            "start": 16.33,
+            "end": 17.01,
+            "probability": 0.682
+          }
+        ]
+      },
+      {
+        "start": 18.21,
+        "end": 26.83,
+        "text": "She is allergic to penicillin, BP is 128 over 76, breathing rate is 30, SPO2 is 89, she",
+        "avg_logprob": -0.281,
+        "no_speech_prob": 0.758,
+        "compression_ratio": 1.39,
+        "words": [
+          {
+            "text": "She",
+            "start": 18.21,
+            "end": 18.65,
+            "probability": 0.966
+          },
+          {
+            "text": "is",
+            "start": 18.65,
+            "end": 18.75,
+            "probability": 0.918
+          },
+          {
+            "text": "allergic",
+            "start": 18.75,
+            "end": 19.09,
+            "probability": 0.994
+          },
+          {
+            "text": "to",
+            "start": 19.09,
+            "end": 19.33,
+            "probability": 0.998
+          },
+          {
+            "text": "penicillin,",
+            "start": 19.33,
+            "end": 19.95,
+            "probability": 0.965
+          },
+          {
+            "text": "BP",
+            "start": 20.13,
+            "end": 20.35,
+            "probability": 0.945
+          },
+          {
+            "text": "is",
+            "start": 20.35,
+            "end": 20.81,
+            "probability": 0.974
+          },
+          {
+            "text": "128",
+            "start": 20.81,
+            "end": 21.47,
+            "probability": 0.897
+          },
+          {
+            "text": "over",
+            "start": 21.47,
+            "end": 21.97,
+            "probability": 0.369
+          },
+          {
+            "text": "76,",
+            "start": 21.97,
+            "end": 22.61,
+            "probability": 0.992
+          },
+          {
+            "text": "breathing",
+            "start": 23.03,
+            "end": 23.31,
+            "probability": 0.898
+          },
+          {
+            "text": "rate",
+            "start": 23.31,
+            "end": 23.67,
+            "probability": 0.987
+          },
+          {
+            "text": "is",
+            "start": 23.67,
+            "end": 23.97,
+            "probability": 0.976
+          },
+          {
+            "text": "30,",
+            "start": 23.97,
+            "end": 24.33,
+            "probability": 0.992
+          },
+          {
+            "text": "SPO2",
+            "start": 24.65,
+            "end": 25.31,
+            "probability": 0.704
+          },
+          {
+            "text": "is",
+            "start": 25.31,
+            "end": 25.47,
+            "probability": 0.983
+          },
+          {
+            "text": "89,",
+            "start": 25.47,
+            "end": 25.95,
+            "probability": 0.995
+          },
+          {
+            "text": "she",
+            "start": 26.71,
+            "end": 26.83,
+            "probability": 0.908
+          }
+        ]
+      },
+      {
+        "start": 26.83,
+        "end": 27.89,
+        "text": "is awake and talking.",
+        "avg_logprob": -0.281,
+        "no_speech_prob": 0.758,
+        "compression_ratio": 1.39,
+        "words": [
+          {
+            "text": "is",
+            "start": 26.83,
+            "end": 26.95,
+            "probability": 0.884
+          },
+          {
+            "text": "awake",
+            "start": 26.95,
+            "end": 27.25,
+            "probability": 0.896
+          },
+          {
+            "text": "and",
+            "start": 27.25,
+            "end": 27.51,
+            "probability": 0.989
+          },
+          {
+            "text": "talking.",
+            "start": 27.51,
+            "end": 27.89,
+            "probability": 0.99
+          }
+        ]
+      },
+      {
+        "start": 27.89,
+        "end": 38.71,
+        "text": "pulse is 110 oh sorry it is 118 you are I have given a nebulizer and oxygen we",
+        "avg_logprob": -0.297,
+        "no_speech_prob": 0.239,
+        "compression_ratio": 1.21,
+        "words": [
+          {
+            "text": "pulse",
+            "start": 27.89,
+            "end": 28.67,
+            "probability": 0.195
+          },
+          {
+            "text": "is",
+            "start": 28.67,
+            "end": 29.15,
+            "probability": 0.929
+          },
+          {
+            "text": "110",
+            "start": 29.15,
+            "end": 29.97,
+            "probability": 0.453
+          },
+          {
+            "text": "oh",
+            "start": 29.97,
+            "end": 30.49,
+            "probability": 0.375
+          },
+          {
+            "text": "sorry",
+            "start": 30.49,
+            "end": 30.83,
+            "probability": 0.946
+          },
+          {
+            "text": "it",
+            "start": 30.83,
+            "end": 31.15,
+            "probability": 0.944
+          },
+          {
+            "text": "is",
+            "start": 31.15,
+            "end": 31.27,
+            "probability": 0.993
+          },
+          {
+            "text": "118",
+            "start": 31.27,
+            "end": 31.99,
+            "probability": 0.938
+          },
+          {
+            "text": "you",
+            "start": 31.99,
+            "end": 34.27,
+            "probability": 0.559
+          },
+          {
+            "text": "are",
+            "start": 34.27,
+            "end": 34.47,
+            "probability": 0.539
+          },
+          {
+            "text": "I",
+            "start": 34.47,
+            "end": 34.89,
+            "probability": 0.757
+          },
+          {
+            "text": "have",
+            "start": 34.89,
+            "end": 35.03,
+            "probability": 0.986
+          },
+          {
+            "text": "given",
+            "start": 35.03,
+            "end": 35.25,
+            "probability": 0.998
+          },
+          {
+            "text": "a",
+            "start": 35.25,
+            "end": 35.55,
+            "probability": 0.964
+          },
+          {
+            "text": "nebulizer",
+            "start": 35.55,
+            "end": 36.55,
+            "probability": 0.714
+          },
+          {
+            "text": "and",
+            "start": 36.55,
+            "end": 36.77,
+            "probability": 0.99
+          },
+          {
+            "text": "oxygen",
+            "start": 36.77,
+            "end": 37.27,
+            "probability": 0.986
+          },
+          {
+            "text": "we",
+            "start": 37.27,
+            "end": 38.71,
+            "probability": 0.8
+          }
+        ]
+      },
+      {
+        "start": 38.71,
+        "end": 41.13,
+        "text": "will be arriving in hospital in another 12 minutes",
+        "avg_logprob": -0.297,
+        "no_speech_prob": 0.239,
+        "compression_ratio": 1.21,
+        "words": [
+          {
+            "text": "will",
+            "start": 38.71,
+            "end": 38.83,
+            "probability": 0.807
+          },
+          {
+            "text": "be",
+            "start": 38.83,
+            "end": 38.93,
+            "probability": 0.999
+          },
+          {
+            "text": "arriving",
+            "start": 38.93,
+            "end": 39.27,
+            "probability": 0.984
+          },
+          {
+            "text": "in",
+            "start": 39.27,
+            "end": 39.51,
+            "probability": 0.992
+          },
+          {
+            "text": "hospital",
+            "start": 39.51,
+            "end": 39.85,
+            "probability": 0.933
+          },
+          {
+            "text": "in",
+            "start": 39.85,
+            "end": 40.25,
+            "probability": 0.997
+          },
+          {
+            "text": "another",
+            "start": 40.25,
+            "end": 40.49,
+            "probability": 0.995
+          },
+          {
+            "text": "12",
+            "start": 40.49,
+            "end": 40.83,
+            "probability": 0.974
+          },
+          {
+            "text": "minutes",
+            "start": 40.83,
+            "end": 41.13,
+            "probability": 0.991
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [
+      {
+        "text": "A",
+        "start": 2.61,
+        "end": 3.09,
+        "probability": 0.185
+      },
+      {
+        "text": "had",
+        "start": 4.59,
+        "end": 5.61,
+        "probability": 0.374
+      },
+      {
+        "text": "over",
+        "start": 21.47,
+        "end": 21.97,
+        "probability": 0.369
+      },
+      {
+        "text": "pulse",
+        "start": 27.89,
+        "end": 28.67,
+        "probability": 0.195
+      },
+      {
+        "text": "110",
+        "start": 29.15,
+        "end": 29.97,
+        "probability": 0.453
+      },
+      {
+        "text": "oh",
+        "start": 29.97,
+        "end": 30.49,
+        "probability": 0.375
+      }
+    ],
+    "warnings": [],
+    "audio_duration_sec": 42.67,
+    "preprocess_ms": 125,
+    "asr_ms": 6602,
+    "real_time_factor": 0.15,
+    "model": "small",
+    "compute_type": "int8",
+    "device": "cpu",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": 34,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "patient.sex": {
+      "value": "female",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.blood_pressure": {
+      "value": "128/76",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.pulse": {
+      "value": 118,
+      "status": "extracted",
+      "corrected_from": [
+        110
+      ],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "The speaker corrected this value."
+    },
+    "vitals.respiratory_rate": {
+      "value": 30,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.spo2": {
+      "value": 89,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.blood_glucose": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": 12,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptom_onset": {
+      "value": "about 25 minutes ago",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "chief_complaint": {
+      "value": "breathlessness",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.consciousness": {
+      "value": "awake and talking",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptoms": {
+      "value": [
+        "breathlessness"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "medical_history": {
+      "value": [
+        "asthma since childhood"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "allergies": {
+      "value": [
+        "penicillin"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "interventions": {
+      "value": [
+        "nebulizer",
+        "oxygen"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    }
+  },
+  "needs_review": [],
+  "missing_fields": [
+    "vitals.blood_glucose"
+  ],
+  "notes": [
+    "you are I have given a nebulizer and oxygen"
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "34 years",
+            "status": "extracted"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "female",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "about 25 minutes ago",
+            "status": "extracted"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "12 minutes",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "breathlessness",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "breathlessness",
+            "status": "extracted"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "asthma since childhood",
+            "status": "extracted"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "penicillin",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "128/76 mmHg",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "118 per minute (corrected from 110 per minute)",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "30 per minute",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "89%",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "not stated",
+            "status": "missing"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "awake and talking",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "nebulizer, oxygen",
+            "status": "extracted"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: 34 years\n  Sex: female\n\nT: Time\n  Started: about 25 minutes ago\n  Arriving in: 12 minutes\n\nM: Mechanism or complaint\n  Main problem: breathlessness\n\nI: Injuries and relevant information\n  Symptoms: breathlessness\n  History: asthma since childhood\n  Allergies: penicillin\n\nS: Signs\n  Blood pressure: 128/76 mmHg\n  Pulse: 118 per minute (corrected from 110 per minute)\n  Breathing rate: 30 per minute\n  SpO2: 89%\n  Blood glucose: not stated\n  Consciousness: awake and talking\n\nT: Treatment\n  Given: nebulizer, oxygen"
+  },
+  "timings": {
+    "preprocess_ms": 125,
+    "asr_ms": 6602,
+    "llm_ms": 5097,
+    "validation_ms": 24,
+    "report_ms": 0,
+    "total_ms": 11946,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper small",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2746,
+  "confirmed_at": null,
+  "case_id": null
+}

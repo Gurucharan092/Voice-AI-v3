@@ -1,0 +1,2201 @@
+{
+  "summary": {
+    "run_at": "2026-12-16T04:48:48+00:00",
+    "model": "llama3.2:3b",
+    "cases": 12,
+    "fields": 98,
+    "model_right": 88,
+    "final_right": 97,
+    "model_invented": 8,
+    "final_invented": 1,
+    "final_wrong": 0,
+    "checks": 32,
+    "checks_right": 30,
+    "failed": 0,
+    "median_ms": 4511
+  },
+  "cases": [
+    {
+      "id": "LLM-01",
+      "about": "age correction (from the project brief)",
+      "problems": [],
+      "transcript": "65 female—actually 67 female, sudden left-sided weakness. BP 185/105, pulse 92, respiratory rate 20, SpO2 95, RBS 140.",
+      "data": {
+        "patient": {
+          "age": 67,
+          "sex": "female"
+        },
+        "chief_complaint": "sudden left-sided weakness",
+        "symptom_onset": {
+          "as_stated": "actually",
+          "minutes_ago": null,
+          "approximate": false
+        },
+        "symptoms": [
+          "left-sided weakness"
+        ],
+        "medical_history": [],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": "185/105",
+          "pulse": 92,
+          "respiratory_rate": 20,
+          "spo2": 95,
+          "blood_glucose": 140,
+          "temperature": null,
+          "consciousness": null
+        },
+        "interventions": [],
+        "eta_minutes": null,
+        "uncertainties": [
+          "actually"
+        ],
+        "missing_fields": [
+          "vitals.consciousness",
+          "allergies",
+          "interventions",
+          "eta_minutes"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 67,
+          "status": "extracted",
+          "corrected_from": [
+            65
+          ],
+          "alternatives": [],
+          "reason": "The speaker corrected this value."
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "185/105",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 92,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 20,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 95,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": 140,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "actually",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "sudden left-sided weakness",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "left-sided weakness"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [],
+      "raw_output": "{\n  \"age\": 67,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"sudden left-sided weakness\",\n  \"symptom_onset\": \"actually\",\n  \"symptoms\": [\"left-sided weakness\"],\n  \"medical_history\": [],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"185/105\",\n  \"pulse\": 92,\n  \"respiratory_rate\": 20,\n  \"spo2\": 95,\n  \"blood_glucose\": 140,\n  \"temperature\": null,\n  \"consciousness\": null,\n  \"interventions\": [],\n  \"eta_minutes\": null,\n  \"unclear_statements\": [\n    \"actually\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 6031,
+      "model_load_ms": 1050,
+      "prompt_tokens": 374,
+      "output_tokens": 153
+    },
+    {
+      "id": "LLM-02",
+      "about": "Hindi-English (from the project brief)",
+      "problems": [],
+      "transcript": "65 female—actually 67 female, 40 minute pehle achanak left side haath pair kaam karna band kar diya aur awaaz ladkhada rahi hai. BP 185 by 105, pulse 92, RR 20, SpO2 95, RBS 140.",
+      "data": {
+        "patient": {
+          "age": 67,
+          "sex": "female"
+        },
+        "chief_complaint": "pain in left hand",
+        "symptom_onset": {
+          "as_stated": "40 minutes ago",
+          "minutes_ago": 40,
+          "approximate": false
+        },
+        "symptoms": [
+          "pain in left hand",
+          "loud voice"
+        ],
+        "medical_history": [
+          "diabetes"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": "185/105",
+          "pulse": 92,
+          "respiratory_rate": 20,
+          "spo2": 95,
+          "blood_glucose": 140,
+          "temperature": null,
+          "consciousness": null
+        },
+        "interventions": [],
+        "eta_minutes": null,
+        "uncertainties": [
+          "actually",
+          "chief_complaint: These words are not in the transcript. Please confirm.",
+          "symptoms: Not found in the transcript: pain in left hand, loud voice. Please confirm.",
+          "medical_history: Not found in the transcript: diabetes. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.consciousness",
+          "allergies",
+          "interventions",
+          "eta_minutes"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 67,
+          "status": "extracted",
+          "corrected_from": [
+            65
+          ],
+          "alternatives": [],
+          "reason": "The speaker corrected this value."
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "185/105",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 92,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 20,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 95,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": 140,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "40 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "pain in left hand",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "vitals.consciousness": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "pain in left hand",
+            "loud voice"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: pain in left hand, loud voice. Please confirm."
+        },
+        "medical_history": {
+          "value": [
+            "diabetes"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: diabetes. Please confirm."
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "chief_complaint",
+        "symptoms",
+        "medical_history"
+      ],
+      "raw_output": "{\n  \"age\": 67,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"pain in left hand\",\n  \"symptom_onset\": \"40 minutes ago\",\n  \"symptoms\": [\"pain in left hand\", \"loud voice\"],\n  \"medical_history\": [\"diabetes\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"185/105\",\n  \"pulse\": 92,\n  \"respiratory_rate\": 20,\n  \"spo2\": 95,\n  \"blood_glucose\": 140,\n  \"temperature\": null,\n  \"consciousness\": null,\n  \"interventions\": [],\n  \"eta_minutes\": null,\n  \"unclear_statements\": [\n    \"actually\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4297,
+      "model_load_ms": 0,
+      "prompt_tokens": 401,
+      "output_tokens": 161
+    },
+    {
+      "id": "LLM-03",
+      "about": "verified transcript of GH_TEST_001",
+      "problems": [],
+      "transcript": "Hello, Emergency, this is the ambulance crew with a pre-arrival handover. We are bringing in a 57-year-old man with severe chest pain. It started about 40 minutes ago while he was climbing the stairs at home. The pain is spreading to his left arm and jaw. He is sweating a lot. He is a known diabetic with no known drug allergies. He is alert and talking to us. Blood pressure is 146 over 84. Pulse is 106. Respiratory rate is 22. SpO2 is 93 percent on room air. Blood glucose is 186. ECG is showing ST elevation. We have given him 300 milligrams of aspirin, put in an IV line. We should reach you in about 9 minutes.\n",
+      "data": {
+        "patient": {
+          "age": 57,
+          "sex": "male"
+        },
+        "chief_complaint": "chest pain",
+        "symptom_onset": {
+          "as_stated": "about 40 minutes ago",
+          "minutes_ago": 40,
+          "approximate": true
+        },
+        "symptoms": [
+          "chest pain",
+          "sweating",
+          "arm pain",
+          "jaw pain"
+        ],
+        "medical_history": [
+          "diabetic"
+        ],
+        "allergies": [
+          "none"
+        ],
+        "vitals": {
+          "blood_pressure": "146/84",
+          "pulse": 106,
+          "respiratory_rate": 22,
+          "spo2": 93,
+          "blood_glucose": 186,
+          "temperature": null,
+          "consciousness": "alert"
+        },
+        "interventions": [
+          "aspirin 300mg",
+          "IV line"
+        ],
+        "eta_minutes": 9,
+        "uncertainties": [
+          "no known drug allergies"
+        ],
+        "missing_fields": []
+      },
+      "fields": {
+        "patient.age": {
+          "value": 57,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "male",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "146/84",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 106,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 22,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 93,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": 186,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 9,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "about 40 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "chest pain",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "alert",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "chest pain",
+            "sweating",
+            "arm pain",
+            "jaw pain"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "diabetic"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": [
+            "none"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": [
+            "aspirin 300mg",
+            "IV line"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [],
+      "raw_output": "{\n  \"age\": 57,\n  \"sex\": null,\n  \"chief_complaint\": \"chest pain\",\n  \"symptom_onset\": \"about 40 minutes ago\",\n  \"symptoms\": [\"chest pain\", \"sweating\", \"arm pain\", \"jaw pain\"],\n  \"medical_history\": [\"diabetic\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"146/84\",\n  \"pulse\": 106,\n  \"respiratory_rate\": 22,\n  \"spo2\": 93,\n  \"blood_glucose\": 186,\n  \"temperature\": null,\n  \"consciousness\": \"alert\",\n  \"interventions\": [\"aspirin 300mg\", \"IV line\"],\n  \"eta_minutes\": 9,\n  \"unclear_statements\": [\n    \"no known drug allergies\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 5085,
+      "model_load_ms": 0,
+      "prompt_tokens": 492,
+      "output_tokens": 183
+    },
+    {
+      "id": "LLM-04",
+      "about": "BP corrected",
+      "problems": [
+        "vitals.respiratory_rate: want None, got 94 (left for review)",
+        "vitals.respiratory_rate: not listed as missing"
+      ],
+      "transcript": "48 year old male, chest pain since 30 minutes. BP 100 by 70, sorry, 90 by 60. Pulse 118, SpO2 94. Reaching in 8 minutes.",
+      "data": {
+        "patient": {
+          "age": 48,
+          "sex": "male"
+        },
+        "chief_complaint": "chest pain",
+        "symptom_onset": {
+          "as_stated": "about 30 minutes ago",
+          "minutes_ago": 30,
+          "approximate": true
+        },
+        "symptoms": [
+          "chest pain"
+        ],
+        "medical_history": [
+          "none"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": "90/60",
+          "pulse": 118,
+          "respiratory_rate": 94,
+          "spo2": 94,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "none"
+        },
+        "interventions": [],
+        "eta_minutes": 8,
+        "uncertainties": [
+          "sorry, 90 by 60",
+          "vitals.respiratory_rate: The number was spoken, but not clearly for this field. Please confirm.",
+          "vitals.consciousness: These words are not in the transcript. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.blood_glucose",
+          "allergies",
+          "interventions"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 48,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "male",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "90/60",
+          "status": "extracted",
+          "corrected_from": [
+            "100/70"
+          ],
+          "alternatives": [],
+          "reason": "The speaker corrected this value."
+        },
+        "vitals.pulse": {
+          "value": 118,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 94,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "The number was spoken, but not clearly for this field. Please confirm."
+        },
+        "vitals.spo2": {
+          "value": 94,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 8,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "about 30 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "chest pain",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "none",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "symptoms": {
+          "value": [
+            "chest pain"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "none"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "vitals.respiratory_rate",
+        "vitals.consciousness"
+      ],
+      "raw_output": "{\n  \"age\": 48,\n  \"sex\": \"male\",\n  \"chief_complaint\": \"chest pain\",\n  \"symptom_onset\": \"about 30 minutes ago\",\n  \"symptoms\": [\"chest pain\"],\n  \"medical_history\": [\"none\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"90/60\",\n  \"pulse\": 118,\n  \"respiratory_rate\": 94,\n  \"spo2\": 94,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": \"none\",\n  \"interventions\": [],\n  \"eta_minutes\": 8,\n  \"unclear_statements\": [\n    \"sorry, 90 by 60\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4318,
+      "model_load_ms": 0,
+      "prompt_tokens": 379,
+      "output_tokens": 163
+    },
+    {
+      "id": "LLM-05",
+      "about": "two BP values, no correction",
+      "problems": [],
+      "transcript": "Female patient, 52 years old, dizziness. BP is 140 over 90. Pulse 88. SpO2 97. Blood pressure 110 over 70. ETA 12 minutes.",
+      "data": {
+        "patient": {
+          "age": 52,
+          "sex": "female"
+        },
+        "chief_complaint": "dizziness",
+        "symptom_onset": {
+          "as_stated": "about 5 minutes ago",
+          "minutes_ago": null,
+          "approximate": null
+        },
+        "symptoms": [
+          "dizziness"
+        ],
+        "medical_history": [
+          "hypertension",
+          "diabetes"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": null,
+          "pulse": 88,
+          "respiratory_rate": null,
+          "spo2": 97,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "alert"
+        },
+        "interventions": [],
+        "eta_minutes": 12,
+        "uncertainties": [
+          "BP is 140 over 90",
+          "Blood pressure 110 over 70",
+          "vitals.blood_pressure: Different values were spoken. Please confirm which is right. Options: 140/90 / 110/70.",
+          "symptom_onset: This time is not in the transcript. Please confirm. Options: about 5 minutes ago.",
+          "vitals.consciousness: These words are not in the transcript. Please confirm.",
+          "medical_history: Not found in the transcript: hypertension, diabetes. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.respiratory_rate",
+          "vitals.blood_glucose",
+          "allergies",
+          "interventions"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 52,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": null,
+          "status": "conflicting",
+          "corrected_from": [],
+          "alternatives": [
+            "140/90",
+            "110/70"
+          ],
+          "reason": "Different values were spoken. Please confirm which is right."
+        },
+        "vitals.pulse": {
+          "value": 88,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 97,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 12,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            "about 5 minutes ago"
+          ],
+          "reason": "This time is not in the transcript. Please confirm."
+        },
+        "chief_complaint": {
+          "value": "dizziness",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "alert",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "symptoms": {
+          "value": [
+            "dizziness"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "hypertension",
+            "diabetes"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: hypertension, diabetes. Please confirm."
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "vitals.blood_pressure",
+        "symptom_onset",
+        "vitals.consciousness",
+        "medical_history"
+      ],
+      "raw_output": "{\n  \"age\": 52,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"dizziness\",\n  \"symptom_onset\": \"about 5 minutes ago\",\n  \"symptoms\": [\"dizziness\"],\n  \"medical_history\": [\"hypertension\", \"diabetes\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"110/70\",\n  \"pulse\": 88,\n  \"respiratory_rate\": null,\n  \"spo2\": 97,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": \"alert\",\n  \"interventions\": [],\n  \"eta_minutes\": 12,\n  \"unclear_statements\": [\n    \"BP is 140 over 90\",\n    \"Blood pressure 110 over 70\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4641,
+      "model_load_ms": 0,
+      "prompt_tokens": 377,
+      "output_tokens": 175
+    },
+    {
+      "id": "LLM-06",
+      "about": "no vitals taken",
+      "problems": [],
+      "transcript": "30 year old male, fell from a ladder, right wrist is swollen. Vitals not taken yet. We will reach in 15 minutes.",
+      "data": {
+        "patient": {
+          "age": 30,
+          "sex": "male"
+        },
+        "chief_complaint": "right wrist swollen",
+        "symptom_onset": {
+          "as_stated": "fell from a ladder",
+          "minutes_ago": null,
+          "approximate": false
+        },
+        "symptoms": [
+          "right wrist swollen"
+        ],
+        "medical_history": [],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": null,
+          "pulse": null,
+          "respiratory_rate": null,
+          "spo2": null,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": null
+        },
+        "interventions": [],
+        "eta_minutes": 15,
+        "uncertainties": [
+          "Vitals not taken yet."
+        ],
+        "missing_fields": [
+          "vitals.blood_pressure",
+          "vitals.pulse",
+          "vitals.respiratory_rate",
+          "vitals.spo2",
+          "vitals.blood_glucose",
+          "vitals.consciousness",
+          "allergies",
+          "interventions"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 30,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "male",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 15,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "fell from a ladder",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "right wrist swollen",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "right wrist swollen"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [],
+      "raw_output": "{\n  \"age\": 30,\n  \"sex\": \"male\",\n  \"chief_complaint\": \"right wrist swollen\",\n  \"symptom_onset\": \"fell from a ladder\",\n  \"symptoms\": [\"right wrist swollen\"],\n  \"medical_history\": [],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": null,\n  \"pulse\": null,\n  \"respiratory_rate\": null,\n  \"spo2\": null,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": null,\n  \"interventions\": [],\n  \"eta_minutes\": 15,\n  \"unclear_statements\": [\n    \"Vitals not taken yet.\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4043,
+      "model_load_ms": 0,
+      "prompt_tokens": 364,
+      "output_tokens": 152
+    },
+    {
+      "id": "LLM-07",
+      "about": "numbers spoken in Hindi",
+      "problems": [],
+      "transcript": "Patient ek mahila hai. Umar pachaas saal. Saans lene mein bahut takleef hai. Yeh chaalees minute pehle shuru hua. Inko asthma hai. Kisi dawa se allergy nahi hai. BP ek sau chaalees by assi. Pulse ek sau paanch. Saans ki gati pachees. Sugar ek sau pachaas. Nebulizer diya hai. Oxygen lagayi hai. Oxygen par SpO2 baanve percent. Hum terah minute mein pahunchenge.",
+      "data": {
+        "patient": {
+          "age": 50,
+          "sex": "female"
+        },
+        "chief_complaint": "difficulty breathing",
+        "symptom_onset": {
+          "as_stated": "40 minutes ago",
+          "minutes_ago": 40,
+          "approximate": false
+        },
+        "symptoms": [
+          "difficulty breathing"
+        ],
+        "medical_history": [
+          "asthma"
+        ],
+        "allergies": [
+          "none"
+        ],
+        "vitals": {
+          "blood_pressure": "140/80",
+          "pulse": 105,
+          "respiratory_rate": 25,
+          "spo2": 92,
+          "blood_glucose": 150,
+          "temperature": null,
+          "consciousness": null
+        },
+        "interventions": [
+          "nebulizer",
+          "oxygen therapy"
+        ],
+        "eta_minutes": 13,
+        "uncertainties": [
+          "difficulty breathing",
+          "chief_complaint: These words are not in the transcript. Please confirm.",
+          "symptoms: Not found in the transcript: difficulty breathing. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.consciousness"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 50,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "140/80",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 105,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 25,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 92,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": 150,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 13,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "40 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "difficulty breathing",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "vitals.consciousness": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "difficulty breathing"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: difficulty breathing. Please confirm."
+        },
+        "medical_history": {
+          "value": [
+            "asthma"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": [
+            "none"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": [
+            "nebulizer",
+            "oxygen therapy"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "chief_complaint",
+        "symptoms"
+      ],
+      "raw_output": "{\n  \"age\": 50,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"difficulty breathing\",\n  \"symptom_onset\": \"40 minutes ago\",\n  \"symptoms\": [\"difficulty breathing\"],\n  \"medical_history\": [\"asthma\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"140/80\",\n  \"pulse\": 105,\n  \"respiratory_rate\": 25,\n  \"spo2\": 92,\n  \"blood_glucose\": 150,\n  \"temperature\": null,\n  \"consciousness\": null,\n  \"interventions\": [\"nebulizer\", \"oxygen therapy\"],\n  \"eta_minutes\": 13,\n  \"unclear_statements\": [\n    \"difficulty breathing\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4484,
+      "model_load_ms": 0,
+      "prompt_tokens": 441,
+      "output_tokens": 164
+    },
+    {
+      "id": "LLM-08",
+      "about": "numbers spoken in Tamil",
+      "problems": [],
+      "transcript": "Naapathi moonu vayasu female patient. Avanga diabetic. Oru muppathi rendu nimisham munnaadi romba sweating aagi mayakkam vandhuchu. Penicillin allergy irukku. Ippo konjam confused-aa irukkaanga. BP noothi naalu by arubathi aaru, pulse noothi rendu, respiratory rate pathombodhu, SpO2 thonnoothi ettu percent. Blood glucose naapathi aaru. IV line pottu dextrose kuduthutom. Innum padhinaaru nimishathula hospital-ku vandhuduvom.",
+      "data": {
+        "patient": {
+          "age": 43,
+          "sex": "female"
+        },
+        "chief_complaint": "sweating",
+        "symptom_onset": {
+          "as_stated": "about 32 minutes ago",
+          "minutes_ago": 32,
+          "approximate": true
+        },
+        "symptoms": [
+          "sweating"
+        ],
+        "medical_history": [
+          "diabetic"
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "vitals": {
+          "blood_pressure": "104/66",
+          "pulse": 102,
+          "respiratory_rate": 19,
+          "spo2": 98,
+          "blood_glucose": 46,
+          "temperature": null,
+          "consciousness": "confused"
+        },
+        "interventions": [
+          "IV line with dextrose"
+        ],
+        "eta_minutes": 16,
+        "uncertainties": [
+          "Oru 32 nimisham munnaadi romba sweating aagi mayakkam vandhuchu",
+          "patient.age: Found in the transcript but the model missed it. Please confirm."
+        ],
+        "missing_fields": []
+      },
+      "fields": {
+        "patient.age": {
+          "value": 43,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Found in the transcript but the model missed it. Please confirm."
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "104/66",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 102,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": 19,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 98,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": 46,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 16,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "about 32 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "sweating",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "confused",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "sweating"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "diabetic"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": [
+            "Penicillin"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": [
+            "IV line with dextrose"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "patient.age"
+      ],
+      "raw_output": "{\n  \"age\": null,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"sweating\",\n  \"symptom_onset\": \"about 32 minutes ago\",\n  \"symptoms\": [\"sweating\"],\n  \"medical_history\": [\"diabetic\"],\n  \"allergies\": [\"Penicillin\"],\n  \"blood_pressure\": \"104/66\",\n  \"pulse\": 102,\n  \"respiratory_rate\": 19,\n  \"spo2\": 98,\n  \"blood_glucose\": 46,\n  \"temperature\": null,\n  \"consciousness\": \"confused\",\n  \"interventions\": [\"IV line with dextrose\"],\n  \"eta_minutes\": 16,\n  \"unclear_statements\": [\n    \"Oru 32 nimisham munnaadi romba sweating aagi mayakkam vandhuchu\" ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 5138,
+      "model_load_ms": 0,
+      "prompt_tokens": 447,
+      "output_tokens": 190
+    },
+    {
+      "id": "LLM-09",
+      "about": "suspected, not confirmed",
+      "problems": [],
+      "transcript": "61 year old female, possible stroke, face drooping on the right side since 20 minutes. BP 170 over 98, pulse 84, alert. No known allergies. ETA 7 minutes.",
+      "data": {
+        "patient": {
+          "age": 61,
+          "sex": "female"
+        },
+        "chief_complaint": "stroke",
+        "symptom_onset": {
+          "as_stated": "20 minutes ago",
+          "minutes_ago": 20,
+          "approximate": false
+        },
+        "symptoms": [
+          "face drooping on the right side"
+        ],
+        "medical_history": [],
+        "allergies": [
+          "none"
+        ],
+        "vitals": {
+          "blood_pressure": "170/98",
+          "pulse": 84,
+          "respiratory_rate": null,
+          "spo2": null,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "alert"
+        },
+        "interventions": [],
+        "eta_minutes": 7,
+        "uncertainties": [
+          "possible stroke"
+        ],
+        "missing_fields": [
+          "vitals.respiratory_rate",
+          "vitals.spo2",
+          "vitals.blood_glucose",
+          "interventions"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 61,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "female",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "170/98",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 84,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 7,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "20 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "stroke",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "alert",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptoms": {
+          "value": [
+            "face drooping on the right side"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": [
+            "none"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [],
+      "raw_output": "{\n  \"age\": 61,\n  \"sex\": \"female\",\n  \"chief_complaint\": \"stroke\",\n  \"symptom_onset\": \"20 minutes ago\",\n  \"symptoms\": [\"face drooping on the right side\"],\n  \"medical_history\": [],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"170/98\",\n  \"pulse\": 84,\n  \"respiratory_rate\": null,\n  \"spo2\": null,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": \"alert\",\n  \"interventions\": [],\n  \"eta_minutes\": 7,\n  \"unclear_statements\": [\n    \"possible stroke\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4042,
+      "model_load_ms": 0,
+      "prompt_tokens": 377,
+      "output_tokens": 153
+    },
+    {
+      "id": "LLM-10",
+      "about": "pulse corrected, Hindi-English",
+      "problems": [],
+      "transcript": "34 male, bike accident, right leg mein fracture. BP 108 by 72, pulse 116, nahi nahi, 126. SpO2 97. Behosh nahi hua. IV saline start kar di hai. 13 minute mein pahunch jayenge.",
+      "data": {
+        "patient": {
+          "age": 34,
+          "sex": "male"
+        },
+        "chief_complaint": "right leg fracture",
+        "symptom_onset": {
+          "as_stated": "about 13 minutes ago",
+          "minutes_ago": 13,
+          "approximate": true
+        },
+        "symptoms": [
+          "right leg fracture"
+        ],
+        "medical_history": [
+          "none"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": "108/72",
+          "pulse": 126,
+          "respiratory_rate": null,
+          "spo2": 97,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "alert"
+        },
+        "interventions": [
+          "IV saline, 1000ml"
+        ],
+        "eta_minutes": 13,
+        "uncertainties": [
+          "nahi nahi",
+          "behosh nahi hua",
+          "vitals.consciousness: These words are not in the transcript. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.respiratory_rate",
+          "vitals.blood_glucose",
+          "allergies"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 34,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "male",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "108/72",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.pulse": {
+          "value": 126,
+          "status": "extracted",
+          "corrected_from": [
+            116
+          ],
+          "alternatives": [],
+          "reason": "The speaker corrected this value."
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 97,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 13,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "about 13 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "right leg fracture",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "alert",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "symptoms": {
+          "value": [
+            "right leg fracture"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "none"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": [
+            "IV saline, 1000ml"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "vitals.consciousness"
+      ],
+      "raw_output": "{\n  \"age\": 34,\n  \"sex\": \"male\",\n  \"chief_complaint\": \"right leg fracture\",\n  \"symptom_onset\": \"about 13 minutes ago\",\n  \"symptoms\": [\"right leg fracture\"],\n  \"medical_history\": [\"none\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"108/72\",\n  \"pulse\": 126,\n  \"respiratory_rate\": null,\n  \"spo2\": 97,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": \"alert\",\n  \"interventions\": [\"IV saline, 1000ml\"],\n  \"eta_minutes\": 13,\n  \"unclear_statements\": [\n    \"nahi nahi\",\n    \"behosh nahi hua\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4698,
+      "model_load_ms": 0,
+      "prompt_tokens": 396,
+      "output_tokens": 176
+    },
+    {
+      "id": "LLM-11",
+      "about": "unusual value needs a person",
+      "problems": [],
+      "transcript": "70 year old male, very weak. BP 80 over 120, pulse 110, SpO2 93. ETA 5 minutes.",
+      "data": {
+        "patient": {
+          "age": 70,
+          "sex": "male"
+        },
+        "chief_complaint": "very weak",
+        "symptom_onset": {
+          "as_stated": "about 5 minutes ago",
+          "minutes_ago": 5,
+          "approximate": true
+        },
+        "symptoms": [
+          "weak"
+        ],
+        "medical_history": [
+          "hypertension",
+          "diabetes"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": "80/120",
+          "pulse": 110,
+          "respiratory_rate": null,
+          "spo2": 93,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "unconscious"
+        },
+        "interventions": [],
+        "eta_minutes": 5,
+        "uncertainties": [
+          "BP 80 over 120",
+          "vitals.blood_pressure: Unusual value. Please confirm.",
+          "vitals.consciousness: These words are not in the transcript. Please confirm.",
+          "medical_history: Not found in the transcript: hypertension, diabetes. Please confirm."
+        ],
+        "missing_fields": [
+          "vitals.respiratory_rate",
+          "vitals.blood_glucose",
+          "allergies",
+          "interventions"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": 70,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": "male",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": "80/120",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Unusual value. Please confirm."
+        },
+        "vitals.pulse": {
+          "value": 110,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.spo2": {
+          "value": 93,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "eta_minutes": {
+          "value": 5,
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "symptom_onset": {
+          "value": "about 5 minutes ago",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "chief_complaint": {
+          "value": "very weak",
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.consciousness": {
+          "value": "unconscious",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "symptoms": {
+          "value": [
+            "weak"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "hypertension",
+            "diabetes"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: hypertension, diabetes. Please confirm."
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        }
+      },
+      "needs_review": [
+        "vitals.blood_pressure",
+        "vitals.consciousness",
+        "medical_history"
+      ],
+      "raw_output": "{\n  \"age\": 70,\n  \"sex\": \"male\",\n  \"chief_complaint\": \"very weak\",\n  \"symptom_onset\": \"about 5 minutes ago\",\n  \"symptoms\": [\"weak\"],\n  \"medical_history\": [\"hypertension\", \"diabetes\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"80/120\",\n  \"pulse\": 110,\n  \"respiratory_rate\": null,\n  \"spo2\": 93,\n  \"blood_glucose\": null,\n  \"temperature\": null,\n  \"consciousness\": \"unconscious\",\n  \"interventions\": [],\n  \"eta_minutes\": 5,\n  \"unclear_statements\": [\n    \"BP 80 over 120\"\n  ]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4397,
+      "model_load_ms": 0,
+      "prompt_tokens": 365,
+      "output_tokens": 165
+    },
+    {
+      "id": "LLM-12",
+      "about": "almost nothing said",
+      "problems": [
+        "eta_minutes: not listed as missing"
+      ],
+      "transcript": "Patient is breathing fast, we are coming soon.",
+      "data": {
+        "patient": {
+          "age": null,
+          "sex": null
+        },
+        "chief_complaint": "chest pain",
+        "symptom_onset": {
+          "as_stated": "about 10 minutes ago",
+          "minutes_ago": null,
+          "approximate": null
+        },
+        "symptoms": [
+          "breathing fast"
+        ],
+        "medical_history": [
+          "high blood pressure",
+          "diabetes"
+        ],
+        "allergies": [],
+        "vitals": {
+          "blood_pressure": null,
+          "pulse": null,
+          "respiratory_rate": null,
+          "spo2": null,
+          "blood_glucose": null,
+          "temperature": null,
+          "consciousness": "alert"
+        },
+        "interventions": [
+          "aspirin 300mg"
+        ],
+        "eta_minutes": null,
+        "uncertainties": [
+          "none",
+          "vitals.blood_pressure: This number is not in the transcript. Please confirm. Options: 140/90.",
+          "vitals.pulse: This number is not in the transcript. Please confirm. Options: 120.",
+          "vitals.respiratory_rate: This number is not in the transcript. Please confirm. Options: 24.",
+          "vitals.spo2: This number is not in the transcript. Please confirm. Options: 92.",
+          "vitals.blood_glucose: This number is not in the transcript. Please confirm. Options: 180.",
+          "vitals.temperature: This number is not in the transcript. Please confirm. Options: 37.5.",
+          "eta_minutes: This number is not in the transcript. Please confirm. Options: 5.",
+          "symptom_onset: This time is not in the transcript. Please confirm. Options: about 10 minutes ago.",
+          "chief_complaint: These words are not in the transcript. Please confirm.",
+          "vitals.consciousness: These words are not in the transcript. Please confirm.",
+          "medical_history: Not found in the transcript: high blood pressure, diabetes. Please confirm.",
+          "interventions: Not found in the transcript: aspirin 300mg. Please confirm."
+        ],
+        "missing_fields": [
+          "patient.age",
+          "patient.sex",
+          "allergies"
+        ]
+      },
+      "fields": {
+        "patient.age": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "patient.sex": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "vitals.blood_pressure": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            "140/90"
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "vitals.pulse": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            120
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "vitals.respiratory_rate": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            24
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "vitals.spo2": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            92
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "vitals.blood_glucose": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            180
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "vitals.temperature": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            37.5
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "eta_minutes": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            5
+          ],
+          "reason": "This number is not in the transcript. Please confirm."
+        },
+        "symptom_onset": {
+          "value": null,
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [
+            "about 10 minutes ago"
+          ],
+          "reason": "This time is not in the transcript. Please confirm."
+        },
+        "chief_complaint": {
+          "value": "chest pain",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "vitals.consciousness": {
+          "value": "alert",
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "These words are not in the transcript. Please confirm."
+        },
+        "symptoms": {
+          "value": [
+            "breathing fast"
+          ],
+          "status": "extracted",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "medical_history": {
+          "value": [
+            "high blood pressure",
+            "diabetes"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: high blood pressure, diabetes. Please confirm."
+        },
+        "allergies": {
+          "value": null,
+          "status": "missing",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": null
+        },
+        "interventions": {
+          "value": [
+            "aspirin 300mg"
+          ],
+          "status": "uncertain",
+          "corrected_from": [],
+          "alternatives": [],
+          "reason": "Not found in the transcript: aspirin 300mg. Please confirm."
+        }
+      },
+      "needs_review": [
+        "vitals.blood_pressure",
+        "vitals.pulse",
+        "vitals.respiratory_rate",
+        "vitals.spo2",
+        "vitals.blood_glucose",
+        "vitals.temperature",
+        "eta_minutes",
+        "symptom_onset",
+        "chief_complaint",
+        "vitals.consciousness",
+        "medical_history",
+        "interventions"
+      ],
+      "raw_output": "{\n  \"age\": null,\n  \"sex\": null,\n  \"chief_complaint\": \"chest pain\",\n  \"symptom_onset\": \"about 10 minutes ago\",\n  \"symptoms\": [\"breathing fast\"],\n  \"medical_history\": [\"high blood pressure\", \"diabetes\"],\n  \"allergies\": [\"none\"],\n  \"blood_pressure\": \"140/90\",\n  \"pulse\": 120,\n  \"respiratory_rate\": 24,\n  \"spo2\": 92,\n  \"blood_glucose\": 180,\n  \"temperature\": 37.5,\n  \"consciousness\": \"alert\",\n  \"interventions\": [\"aspirin 300mg\"],\n  \"eta_minutes\": 5,\n  \"unclear_statements\": [\"none\"]\n}",
+      "model": "llama3.2:3b",
+      "attempts": 1,
+      "llm_ms": 4511,
+      "model_load_ms": 0,
+      "prompt_tokens": 345,
+      "output_tokens": 166
+    }
+  ]
+}

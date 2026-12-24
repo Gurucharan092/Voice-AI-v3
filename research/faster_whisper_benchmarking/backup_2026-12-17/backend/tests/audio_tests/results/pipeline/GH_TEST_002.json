@@ -1,0 +1,835 @@
+{
+  "id": "HD-E4D66E5FF0",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-17T07:14:12.750381+00:00",
+  "updated_at": "2026-12-17T07:14:12.750381+00:00",
+  "transcript": {
+    "file_name": "GH_TEST_002.m4a",
+    "text": "पेशेंट एक माइला है, उमर पच्छास साल, सास लेने में बहुत तक्लीफ है, यह चारिस मिनिट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पेशन्ट होश में है बीपी एक सो चालीस बई आसी हैं पल्स एक सो पांच सास की गटी 25 शुगर एक सो पचास नेबुलाइजर दे दिया है ऑक्सिजन लगाया है ऑक्सिजन पर स्पी ओटू बनावे परसंट हम 13 मिनिट में पहुंच जाएंगे",
+    "english_text": "Patient is a woman. She is 55 years old. She is in pain in breathing. She is 40 years old. The first minute has started, they have asthma, they are not allergic to any medicine. They are in a patient's body, DP100. 40 by 80 equals to 105.75. Sugar 150, Nebulizer is given, Oxygen is applied, SPO2 is made on Oxygen. we will reach in 13 minutes",
+    "second_listen_ms": 14457,
+    "language": "hi",
+    "language_probability": 0.744,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 0.89,
+        "end": 9.03,
+        "text": "पेशेंट एक माइला है, उमर पच्छास साल, सास लेने में बहुत तक्लीफ है, यह चारिस",
+        "avg_logprob": -0.171,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.53,
+        "words": [
+          {
+            "text": "पेशेंट",
+            "start": 0.89,
+            "end": 1.51,
+            "probability": 0.907
+          },
+          {
+            "text": "एक",
+            "start": 1.51,
+            "end": 1.73,
+            "probability": 0.897
+          },
+          {
+            "text": "माइला",
+            "start": 1.73,
+            "end": 2.17,
+            "probability": 0.813
+          },
+          {
+            "text": "है,",
+            "start": 2.17,
+            "end": 2.53,
+            "probability": 0.982
+          },
+          {
+            "text": "उमर",
+            "start": 3.13,
+            "end": 3.81,
+            "probability": 0.973
+          },
+          {
+            "text": "पच्छास",
+            "start": 3.81,
+            "end": 4.75,
+            "probability": 0.807
+          },
+          {
+            "text": "साल,",
+            "start": 4.75,
+            "end": 5.13,
+            "probability": 0.991
+          },
+          {
+            "text": "सास",
+            "start": 5.49,
+            "end": 6.15,
+            "probability": 0.963
+          },
+          {
+            "text": "लेने",
+            "start": 6.15,
+            "end": 6.49,
+            "probability": 0.879
+          },
+          {
+            "text": "में",
+            "start": 6.49,
+            "end": 6.67,
+            "probability": 0.995
+          },
+          {
+            "text": "बहुत",
+            "start": 6.67,
+            "end": 6.95,
+            "probability": 0.992
+          },
+          {
+            "text": "तक्लीफ",
+            "start": 6.95,
+            "end": 7.47,
+            "probability": 0.865
+          },
+          {
+            "text": "है,",
+            "start": 7.47,
+            "end": 7.67,
+            "probability": 0.994
+          },
+          {
+            "text": "यह",
+            "start": 8.21,
+            "end": 8.47,
+            "probability": 0.866
+          },
+          {
+            "text": "चारिस",
+            "start": 8.47,
+            "end": 9.03,
+            "probability": 0.735
+          }
+        ]
+      },
+      {
+        "start": 10.17,
+        "end": 20.55,
+        "text": "मिनिट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पेशन्ट होश में है बीपी एक सो",
+        "avg_logprob": -0.103,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.67,
+        "words": [
+          {
+            "text": "मिनिट",
+            "start": 10.17,
+            "end": 10.69,
+            "probability": 0.858
+          },
+          {
+            "text": "पहले",
+            "start": 10.69,
+            "end": 11.19,
+            "probability": 0.965
+          },
+          {
+            "text": "शुरू",
+            "start": 11.19,
+            "end": 11.65,
+            "probability": 0.983
+          },
+          {
+            "text": "हुआ",
+            "start": 11.65,
+            "end": 11.99,
+            "probability": 0.921
+          },
+          {
+            "text": "इनको",
+            "start": 11.99,
+            "end": 12.73,
+            "probability": 0.935
+          },
+          {
+            "text": "आस्मा",
+            "start": 12.73,
+            "end": 13.29,
+            "probability": 0.92
+          },
+          {
+            "text": "है",
+            "start": 13.29,
+            "end": 13.61,
+            "probability": 0.968
+          },
+          {
+            "text": "किसी",
+            "start": 13.61,
+            "end": 14.55,
+            "probability": 0.968
+          },
+          {
+            "text": "दवाई",
+            "start": 14.55,
+            "end": 15.09,
+            "probability": 0.943
+          },
+          {
+            "text": "से",
+            "start": 15.09,
+            "end": 15.41,
+            "probability": 0.984
+          },
+          {
+            "text": "अलर्जी",
+            "start": 15.41,
+            "end": 15.87,
+            "probability": 0.952
+          },
+          {
+            "text": "नहीं",
+            "start": 15.87,
+            "end": 16.13,
+            "probability": 0.995
+          },
+          {
+            "text": "है",
+            "start": 16.13,
+            "end": 16.41,
+            "probability": 0.989
+          },
+          {
+            "text": "पेशन्ट",
+            "start": 16.41,
+            "end": 17.25,
+            "probability": 0.917
+          },
+          {
+            "text": "होश",
+            "start": 17.25,
+            "end": 17.85,
+            "probability": 0.809
+          },
+          {
+            "text": "में",
+            "start": 17.85,
+            "end": 18.13,
+            "probability": 0.983
+          },
+          {
+            "text": "है",
+            "start": 18.13,
+            "end": 18.41,
+            "probability": 0.99
+          },
+          {
+            "text": "बीपी",
+            "start": 18.41,
+            "end": 19.69,
+            "probability": 0.724
+          },
+          {
+            "text": "एक",
+            "start": 19.69,
+            "end": 20.07,
+            "probability": 0.841
+          },
+          {
+            "text": "सो",
+            "start": 20.07,
+            "end": 20.55,
+            "probability": 0.782
+          }
+        ]
+      },
+      {
+        "start": 21.08,
+        "end": 29.58,
+        "text": "चालीस बई आसी हैं पल्स एक सो पांच सास की गटी 25",
+        "avg_logprob": -0.226,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.26,
+        "words": [
+          {
+            "text": "चालीस",
+            "start": 21.08,
+            "end": 21.82,
+            "probability": 0.728
+          },
+          {
+            "text": "बई",
+            "start": 21.82,
+            "end": 22.22,
+            "probability": 0.749
+          },
+          {
+            "text": "आसी",
+            "start": 22.22,
+            "end": 22.74,
+            "probability": 0.852
+          },
+          {
+            "text": "हैं",
+            "start": 22.74,
+            "end": 23.24,
+            "probability": 0.784
+          },
+          {
+            "text": "पल्स",
+            "start": 23.24,
+            "end": 24.6,
+            "probability": 0.861
+          },
+          {
+            "text": "एक",
+            "start": 24.6,
+            "end": 24.92,
+            "probability": 0.891
+          },
+          {
+            "text": "सो",
+            "start": 24.92,
+            "end": 25.12,
+            "probability": 0.795
+          },
+          {
+            "text": "पांच",
+            "start": 25.12,
+            "end": 25.66,
+            "probability": 0.942
+          },
+          {
+            "text": "सास",
+            "start": 25.66,
+            "end": 26.64,
+            "probability": 0.932
+          },
+          {
+            "text": "की",
+            "start": 26.64,
+            "end": 27.78,
+            "probability": 0.782
+          },
+          {
+            "text": "गटी",
+            "start": 27.78,
+            "end": 28.32,
+            "probability": 0.97
+          },
+          {
+            "text": "25",
+            "start": 28.32,
+            "end": 29.58,
+            "probability": 0.311
+          }
+        ]
+      },
+      {
+        "start": 35.1,
+        "end": 45.86,
+        "text": "शुगर एक सो पचास नेबुलाइजर दे दिया है ऑक्सिजन लगाया है ऑक्सिजन पर स्पी ओटू बनावे परसंट",
+        "avg_logprob": -0.137,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.7,
+        "words": [
+          {
+            "text": "शुगर",
+            "start": 35.1,
+            "end": 35.58,
+            "probability": 0.863
+          },
+          {
+            "text": "एक",
+            "start": 35.58,
+            "end": 35.98,
+            "probability": 0.764
+          },
+          {
+            "text": "सो",
+            "start": 35.98,
+            "end": 36.24,
+            "probability": 0.796
+          },
+          {
+            "text": "पचास",
+            "start": 36.24,
+            "end": 36.94,
+            "probability": 0.897
+          },
+          {
+            "text": "नेबुलाइजर",
+            "start": 36.94,
+            "end": 37.86,
+            "probability": 0.88
+          },
+          {
+            "text": "दे",
+            "start": 37.86,
+            "end": 38.12,
+            "probability": 0.98
+          },
+          {
+            "text": "दिया",
+            "start": 38.12,
+            "end": 38.54,
+            "probability": 0.977
+          },
+          {
+            "text": "है",
+            "start": 38.54,
+            "end": 38.76,
+            "probability": 0.997
+          },
+          {
+            "text": "ऑक्सिजन",
+            "start": 38.76,
+            "end": 39.82,
+            "probability": 0.785
+          },
+          {
+            "text": "लगाया",
+            "start": 39.82,
+            "end": 40.44,
+            "probability": 0.993
+          },
+          {
+            "text": "है",
+            "start": 40.44,
+            "end": 40.7,
+            "probability": 0.998
+          },
+          {
+            "text": "ऑक्सिजन",
+            "start": 40.7,
+            "end": 41.76,
+            "probability": 0.986
+          },
+          {
+            "text": "पर",
+            "start": 41.76,
+            "end": 42.12,
+            "probability": 0.996
+          },
+          {
+            "text": "स्पी",
+            "start": 42.12,
+            "end": 43.12,
+            "probability": 0.759
+          },
+          {
+            "text": "ओटू",
+            "start": 43.12,
+            "end": 43.62,
+            "probability": 0.818
+          },
+          {
+            "text": "बनावे",
+            "start": 43.62,
+            "end": 45.12,
+            "probability": 0.966
+          },
+          {
+            "text": "परसंट",
+            "start": 45.12,
+            "end": 45.86,
+            "probability": 0.871
+          }
+        ]
+      },
+      {
+        "start": 47.9,
+        "end": 52.16,
+        "text": "हम 13 मिनिट में पहुंच जाएंगे",
+        "avg_logprob": -0.065,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.09,
+        "words": [
+          {
+            "text": "हम",
+            "start": 47.9,
+            "end": 48.34,
+            "probability": 0.884
+          },
+          {
+            "text": "13",
+            "start": 48.34,
+            "end": 49.98,
+            "probability": 0.701
+          },
+          {
+            "text": "मिनिट",
+            "start": 49.98,
+            "end": 50.7,
+            "probability": 0.952
+          },
+          {
+            "text": "में",
+            "start": 50.7,
+            "end": 51.28,
+            "probability": 0.98
+          },
+          {
+            "text": "पहुंच",
+            "start": 51.28,
+            "end": 51.68,
+            "probability": 0.93
+          },
+          {
+            "text": "जाएंगे",
+            "start": 51.68,
+            "end": 52.16,
+            "probability": 0.993
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [
+      {
+        "text": "25",
+        "start": 28.32,
+        "end": 29.58,
+        "probability": 0.311
+      }
+    ],
+    "warnings": [],
+    "audio_duration_sec": 54.44,
+    "preprocess_ms": 125,
+    "asr_ms": 29953,
+    "real_time_factor": 0.55,
+    "model": "large-v3-turbo",
+    "compute_type": "float16",
+    "device": "mps",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": null,
+      "status": "conflicting",
+      "corrected_from": [],
+      "alternatives": [
+        50,
+        55,
+        40
+      ],
+      "alternatives_heard": true,
+      "reason": "The two listens heard different things. Please listen and choose."
+    },
+    "patient.sex": {
+      "value": "female",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_pressure": {
+      "value": null,
+      "status": "conflicting",
+      "corrected_from": [],
+      "alternatives": [
+        "140/80",
+        "40/80"
+      ],
+      "alternatives_heard": true,
+      "reason": "The two listens heard different things. Please listen and choose."
+    },
+    "vitals.pulse": {
+      "value": 105,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.respiratory_rate": {
+      "value": 25,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.spo2": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [
+        92
+      ],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.blood_glucose": {
+      "value": 150,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.gcs": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": 13,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "symptom_onset": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [
+        "40 minutes ago"
+      ],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "chief_complaint": {
+      "value": "breathing pain",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "vitals.consciousness": {
+      "value": "alert",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "symptoms": {
+      "value": [
+        "breathing pain"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "medical_history": {
+      "value": [
+        "asthma"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "allergies": {
+      "value": [
+        "none"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "interventions": {
+      "value": [
+        "Nebulizer",
+        "Oxygen",
+        "Oxygen therapy"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    }
+  },
+  "needs_review": [
+    "patient.age",
+    "patient.sex",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.respiratory_rate",
+    "vitals.spo2",
+    "vitals.blood_glucose",
+    "eta_minutes",
+    "symptom_onset",
+    "chief_complaint",
+    "vitals.consciousness",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "interventions"
+  ],
+  "missing_fields": [],
+  "notes": [
+    "40 by 80 equals to 105.75"
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "CONFLICT: 50 years or 55 years or 40 years",
+            "status": "conflicting"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "female [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "possibly 40 minutes ago [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "13 minutes [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "breathing pain [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "breathing pain [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "asthma [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "none known [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "CONFLICT: 140/80 mmHg or 40/80 mmHg",
+            "status": "conflicting"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "105 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "25 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "possibly 92% [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "150 mg/dL [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "alert [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "Nebulizer, Oxygen, Oxygen therapy [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: CONFLICT: 50 years or 55 years or 40 years\n  Sex: female [PLEASE CONFIRM]\n\nT: Time\n  Started: possibly 40 minutes ago [PLEASE CONFIRM]\n  Arriving in: 13 minutes [PLEASE CONFIRM]\n\nM: Mechanism or complaint\n  Main problem: breathing pain [PLEASE CONFIRM]\n\nI: Injuries and relevant information\n  Symptoms: breathing pain [PLEASE CONFIRM]\n  History: asthma [PLEASE CONFIRM]\n  Allergies: none known [PLEASE CONFIRM]\n\nS: Signs\n  Blood pressure: CONFLICT: 140/80 mmHg or 40/80 mmHg\n  Pulse: 105 per minute [PLEASE CONFIRM]\n  Breathing rate: 25 per minute [PLEASE CONFIRM]\n  SpO2: possibly 92% [PLEASE CONFIRM]\n  Blood glucose: 150 mg/dL [PLEASE CONFIRM]\n  Consciousness: alert [PLEASE CONFIRM]\n\nT: Treatment\n  Given: Nebulizer, Oxygen, Oxygen therapy [PLEASE CONFIRM]"
+  },
+  "timings": {
+    "preprocess_ms": 125,
+    "asr_ms": 44410,
+    "llm_ms": 9253,
+    "validation_ms": 35,
+    "report_ms": 0,
+    "total_ms": 54607,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper large-v3-turbo",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2284,
+  "confirmed_at": null,
+  "case_id": null
+}

@@ -1,0 +1,187 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "te",
+  "threads": 1,
+  "twoSecondsMs": 2188,
+  "offline": false,
+  "startedAt": 1526381.9850000069,
+  "stoppedAt": 1569871.1350000054,
+  "audio_sec": 43.1,
+  "firstAfterStopMs": 9326,
+  "firstWorkMs": 42856,
+  "first": "నమస్తే హాస్పిటల్ మేము ఒక నలపే ముూదు సంస్థ మేల్ పేషెంట్ని తీసుకుంటున్నాను పదిహేను నిమిషాల క్రితం పురుగుల మందు తాగుతాడు బీపీి తొంభై ఐదు బై అరవై అయఐదు కిడ్నీ సమస్యకి మాత్రాలు వేసుకుతుాడు వేస్త ఎలర్జీ ఏమీ లేదుదిహేడు నిమిషాల రీచ్ అవుతం తలనొప్పి ఉంది ఎ ఎనభై సలైన్ వేసాం పల్స్ నూట ఇరవై మూడు సీ నూట నలభై రెండు వాగత ఉంది పిలిస్తే కళ్లు తెరుస్తున్నాడు థైరాడ్ పేషెంట్ స్పలిిట్ ఇంకే వేయలేదు",
+  "fields": {
+    "patient.age": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "95/60"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        123,
+        120
+      ],
+      "note": "Heard in different ways. Choose the right one.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        80
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Poisoning or overdose"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Kidney disease"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Drowsy, wakes to voice"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Heard \"స్పలిిట్ ఇంకే వేయలేదు\": something was NOT given. Please check the treatments.",
+      "ask": true,
+      "suggested": []
+    }
+  },
+  "notes": [
+    "The number 142 was spoken but is not used in any field. Please check.",
+    "The number 40 was spoken but is not used in any field. Please check.",
+    "The number 65 was spoken but is not used in any field. Please check.",
+    "The number 42 was spoken but is not used in any field. Please check."
+  ],
+  "second": "నమస్తే హాస్పిటల్ మేము ఒక నలభై మూదు సంస్థ మేల్ పేషెంట్ని తీసుకుంటన్నాను పదిహేను నిమిషాల క్రితం పురుగుల మందు తాగుతాడు బీబి తొంభై ఐదు బై అరవై ఐదు కిడ్నీ సమస్యకి మాత్రాలు వేసుతున్నాడు ఐవీ లైన్ వేస్తాం అలర్జీ ఏమీ లేదు పదిహేను నిమిషాల రీచ్ అవుతాం తలనొప్పి ఉంది ఎస్పీిోటు ఎనభై మూదు సలైన్ వేస్తాం పల్స్ నూట ఇరవై మూదు సీ నూత నలభై రెండు వాగత ఉంది పిలిస్తే కళ్లు తెరుస్తున్నాడు థైరాడ్ పేషెంట్ స్పలిిట్ ఇంకే వేయలేదు",
+  "secondMs": 43950,
+  "decided": {
+    "patient.age": [
+      43
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      15
+    ],
+    "eta_minutes": [
+      15
+    ],
+    "chief_complaint": [
+      "Poisoning or overdose"
+    ],
+    "medical_history": [
+      "Kidney disease",
+      "Thyroid"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "97/65"
+    ],
+    "vitals.pulse": [
+      142
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      83
+    ],
+    "vitals.blood_glucose": [],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+      "IV line",
+      "Saline started"
+    ],
+    "symptoms": [
+      "Headache"
+    ]
+  }
+}

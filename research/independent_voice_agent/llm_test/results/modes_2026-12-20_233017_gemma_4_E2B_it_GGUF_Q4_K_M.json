@@ -1,0 +1,1343 @@
+{
+ "model": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+ "totals": {
+  "lists": {
+   "wanted": 125,
+   "missed": 26,
+   "invented": 30,
+   "not given listed": 1,
+   "seconds": 63.23049100100616
+  },
+  "by_language": {
+   "lists ta": {
+    "cases": 8,
+    "wanted": 57,
+    "missed": 15,
+    "invented": 8,
+    "not given listed": 0
+   },
+   "lists hi": {
+    "cases": 7,
+    "wanted": 36,
+    "missed": 10,
+    "invented": 18,
+    "not given listed": 1
+   },
+   "lists en": {
+    "cases": 5,
+    "wanted": 32,
+    "missed": 1,
+    "invented": 4,
+    "not given listed": 0
+   }
+  }
+ },
+ "answers": [
+  {
+   "mode": "lists",
+   "case": "free_1_asthma",
+   "language": "ta",
+   "seconds": 6.8,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "consciousness: Drowsy, wakes to voice"
+    ],
+    "invented": [
+     "consciousness: Confused"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "free_2_abdomen",
+   "language": "ta",
+   "seconds": 3.3,
+   "answer": {
+    "chief_complaint": [
+     "Abdominal pain",
+     "Vomiting"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Pain"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "IV line",
+     "Painkiller (tablet or injection)",
+     "Glucose or dextrose"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Abdominal pain",
+     "Vomiting"
+    ],
+    "symptoms": [
+     "Pain"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV line",
+     "Painkiller (tablet or injection)",
+     "Glucose or dextrose"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Abdominal pain",
+     "symptoms: Vomiting"
+    ],
+    "invented": [
+     "chief_complaint: Vomiting",
+     "interventions: Glucose or dextrose"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_car",
+   "language": "ta",
+   "seconds": 2.9,
+   "answer": {
+    "chief_complaint": [
+     "Road accident",
+     "Bleeding"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Road accident",
+     "Bleeding"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone"
+    ],
+    "invented": [
+     "medical_history: None known"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_stroke",
+   "language": "ta",
+   "seconds": 2.8,
+   "answer": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "Sulfa"
+    ],
+    "allergies": [
+     "Sulfa"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Slurred speech"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [
+     "(not a list item, dropped) Sulfa"
+    ],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Weakness on one side",
+     "medical_history: High BP"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_bee",
+   "language": "ta",
+   "seconds": 2.8,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Allergic reaction"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+     "(not a list item, dropped) Allergic reaction"
+    ],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Allergic reaction",
+     "symptoms: Swelling",
+     "allergies: Penicillin"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "ta_005_low_sugar",
+   "language": "ta",
+   "seconds": 3.0,
+   "answer": {
+    "chief_complaint": [
+     "Vomiting"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "interventions": [
+     "IV line",
+     "Glucose or dextrose"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Vomiting"
+    ],
+    "symptoms": [
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line",
+     "Glucose or dextrose"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Low or high sugar",
+     "symptoms: Dizzy or fainting",
+     "symptoms: Sweating"
+    ],
+    "invented": [
+     "chief_complaint: Vomiting",
+     "symptoms: Vomiting"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "ta_006_bike",
+   "language": "ta",
+   "seconds": 3.2,
+   "answer": {
+    "chief_complaint": [
+     "Road accident"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Painkiller (tablet or injection)",
+     "Splint"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Road accident"
+    ],
+    "symptoms": [
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Painkiller (tablet or injection)",
+     "Splint"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone",
+     "symptoms: Pain"
+    ],
+    "invented": [
+     "symptoms: Dizzy or fainting",
+     "medical_history: None known"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "ta_010_fall",
+   "language": "ta",
+   "seconds": 2.9,
+   "answer": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_002_asthma",
+   "language": "hi",
+   "seconds": 3.2,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_011_fall",
+   "language": "hi",
+   "seconds": 3.3,
+   "answer": {
+    "chief_complaint": [
+     "Fall",
+     "Bleeding",
+     "Vomiting"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Fall",
+     "Bleeding",
+     "Vomiting"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone",
+     "symptoms: Vomiting"
+    ],
+    "invented": [
+     "chief_complaint: Bleeding",
+     "chief_complaint: Vomiting",
+     "symptoms: Chest pain"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_001_chest",
+   "language": "en",
+   "seconds": 3.3,
+   "answer": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Chest pain",
+     "Sweating"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Aspirin",
+     "IV line"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [
+     "Chest pain",
+     "Sweating"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Aspirin",
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_asthma",
+   "language": "en",
+   "seconds": 3.3,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_ladder",
+   "language": "en",
+   "seconds": 2.9,
+   "answer": {
+    "chief_complaint": [
+     "Fall",
+     "Broken bone"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Splint",
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "Splint",
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [
+     "(not a list item, dropped) Broken bone"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone"
+    ],
+    "invented": [
+     "symptoms: Chest pain"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_stroke",
+   "language": "en",
+   "seconds": 3.1,
+   "answer": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "consciousness": [
+     "Drowsy"
+    ],
+    "symptoms": [
+     "Slurred speech",
+     "Weakness on one side"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Slurred speech",
+     "Weakness on one side"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "en_chest_not_given",
+   "language": "en",
+   "seconds": 2.7,
+   "answer": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "Aspirin"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "Aspirin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [
+     "medical_history: High BP",
+     "allergies: Aspirin",
+     "consciousness: Alert and talking"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_new_1",
+   "language": "hi",
+   "seconds": 3.2,
+   "answer": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Dizzy or fainting",
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "Previous stroke"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Dizzy or fainting",
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "Previous stroke"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Seizure",
+     "symptoms: Seizure",
+     "medical_history: Epilepsy"
+    ],
+    "invented": [
+     "chief_complaint: Stroke signs",
+     "symptoms: Dizzy or fainting",
+     "symptoms: Slurred speech",
+     "medical_history: Previous stroke",
+     "interventions: IV line"
+    ],
+    "not given listed": [
+     "IV line"
+    ]
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_new_2",
+   "language": "hi",
+   "seconds": 2.5,
+   "answer": {
+    "chief_complaint": [
+     "Burns"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Burns"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Burns"
+    ],
+    "symptoms": [],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [
+     "(not a list item, dropped) Burns"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [],
+    "invented": [
+     "medical_history: Diabetes",
+     "consciousness: Alert and talking"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_new_3",
+   "language": "hi",
+   "seconds": 2.7,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Glucose or dextrose"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Glucose or dextrose"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Poisoning or overdose",
+     "consciousness: No response at all"
+    ],
+    "invented": [
+     "chief_complaint: Breathing difficulty",
+     "symptoms: Chest pain",
+     "medical_history: Diabetes",
+     "allergies: None known",
+     "consciousness: Alert and talking",
+     "interventions: Glucose or dextrose"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_new_4",
+   "language": "hi",
+   "seconds": 3.0,
+   "answer": {
+    "chief_complaint": [
+     "Vomiting",
+     "Dizzy or fainting"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Dizzy or fainting",
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Liver disease"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "IV fluids"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Vomiting",
+     "Unconscious or fainted"
+    ],
+    "symptoms": [
+     "Dizzy or fainting",
+     "Vomiting"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV fluids"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [
+     "(not a list item, dropped) Liver disease"
+    ],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Bleeding",
+     "symptoms: Bleeding"
+    ],
+    "invented": [
+     "chief_complaint: Unconscious or fainted"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "hi_new_5",
+   "language": "hi",
+   "seconds": 2.5,
+   "answer": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Sweating"
+    ],
+    "medical_history": [
+     "Allergic reaction"
+    ],
+    "allergies": [
+     "Sulfa"
+    ],
+    "interventions": [
+     "IV fluids"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Sweating"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV fluids"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [
+     "(not a list item, dropped) Allergic reaction"
+    ],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Unconscious or fainted"
+    ],
+    "invented": [
+     "symptoms: Sweating"
+    ],
+    "not given listed": []
+   }
+  }
+ ]
+}

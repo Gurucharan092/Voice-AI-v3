@@ -1,0 +1,726 @@
+{
+  "id": "HD-82791097A3",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-17T17:27:48.702958+00:00",
+  "updated_at": "2026-12-17T17:27:48.702958+00:00",
+  "transcript": {
+    "file_name": "Tamil2.m4a",
+    "text": "இருபத்தி நாலு வயசு ஆண்டன் பதினைந்து நிமிஷத்துக்கு முன்னாடி ஒரு கார் எக்ஸிடென்ட் ஆயிடுச்சு எடுத்துக்கால் உடைஞ்சிருக்கு � முடிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவருக்கு எந்த அலர்ஜி இல்ல பிபி எண்பத்தி எட்டு ஐம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூத்தி பதினெட்டு சாரி நூத்தி இருபத்தி எட்டு ஸ்பிரேட் முப்பது எஸ்பி டூ தொண்ணூத்தி மூனு பர்சன்ட் சுகர் நூத்தி ஒன்னு பேண்டேஜ் போட்டிருக்காங்க பெண்கள் கொடுக்கல இன்னும் ஏழு நிமிஷத்துக்குள் ஹாஸ்பிடலுக்கு வந்துடுவோம",
+    "english_text": "24 years old, 15 minutes ago, a car accident happened. It has broken in the leg. Blood is coming a lot. B.P.88. Pulse rate is 128, S.P.O.T.U.S. 93% Sugar 101, We have come to the hospital",
+    "second_listen_ms": 22055,
+    "language": "ta",
+    "language_probability": 0.967,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 0.31,
+        "end": 9.07,
+        "text": "இருபத்தி நாலு வயசு ஆண்டன் பதினைந்து நிமிஷத்துக்கு முன்னாடி ஒரு கார் எக்ஸிடென்ட் ஆயிடுச்சு எடுத்துக்கால் உடைஞ்சிருக்கு �",
+        "avg_logprob": -0.047,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.07,
+        "words": [
+          {
+            "text": "இருபத்தி",
+            "start": 0.31,
+            "end": 1.57,
+            "probability": 0.997
+          },
+          {
+            "text": "நாலு",
+            "start": 1.57,
+            "end": 2.13,
+            "probability": 0.991
+          },
+          {
+            "text": "வயசு",
+            "start": 2.13,
+            "end": 2.49,
+            "probability": 0.994
+          },
+          {
+            "text": "ஆண்டன்",
+            "start": 2.49,
+            "end": 3.51,
+            "probability": 0.83
+          },
+          {
+            "text": "பதினைந்து",
+            "start": 3.51,
+            "end": 4.31,
+            "probability": 0.974
+          },
+          {
+            "text": "நிமிஷத்துக்கு",
+            "start": 4.31,
+            "end": 5.07,
+            "probability": 1.0
+          },
+          {
+            "text": "முன்னாடி",
+            "start": 5.07,
+            "end": 5.55,
+            "probability": 1.0
+          },
+          {
+            "text": "ஒரு",
+            "start": 5.55,
+            "end": 5.77,
+            "probability": 1.0
+          },
+          {
+            "text": "கார்",
+            "start": 5.77,
+            "end": 6.19,
+            "probability": 0.993
+          },
+          {
+            "text": "எக்ஸிடென்ட்",
+            "start": 6.19,
+            "end": 6.53,
+            "probability": 0.911
+          },
+          {
+            "text": "ஆயிடுச்சு",
+            "start": 6.53,
+            "end": 7.63,
+            "probability": 0.996
+          },
+          {
+            "text": "எடுத்துக்கால்",
+            "start": 7.63,
+            "end": 8.33,
+            "probability": 0.919
+          },
+          {
+            "text": "உடைஞ்சிருக்கு",
+            "start": 8.33,
+            "end": 8.99,
+            "probability": 0.947
+          },
+          {
+            "text": "�",
+            "start": 8.99,
+            "end": 9.07,
+            "probability": 0.971
+          }
+        ]
+      },
+      {
+        "start": 10.61,
+        "end": 18.11,
+        "text": "முடிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவருக்கு எந்த அலர்ஜி இல்ல பிபி எண்பத்தி எட்டு",
+        "avg_logprob": -0.043,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.92,
+        "words": [
+          {
+            "text": "முடிச்சிட்டு",
+            "start": 10.61,
+            "end": 11.19,
+            "probability": 0.94
+          },
+          {
+            "text": "தான்",
+            "start": 11.19,
+            "end": 11.43,
+            "probability": 0.95
+          },
+          {
+            "text": "இருக்காங்க",
+            "start": 11.43,
+            "end": 11.99,
+            "probability": 1.0
+          },
+          {
+            "text": "பேசுறாங்க",
+            "start": 11.99,
+            "end": 13.85,
+            "probability": 0.995
+          },
+          {
+            "text": "அவருக்கு",
+            "start": 13.85,
+            "end": 14.65,
+            "probability": 0.999
+          },
+          {
+            "text": "எந்த",
+            "start": 14.65,
+            "end": 14.97,
+            "probability": 1.0
+          },
+          {
+            "text": "அலர்ஜி",
+            "start": 14.97,
+            "end": 15.39,
+            "probability": 0.967
+          },
+          {
+            "text": "இல்ல",
+            "start": 15.39,
+            "end": 15.97,
+            "probability": 0.769
+          },
+          {
+            "text": "பிபி",
+            "start": 15.97,
+            "end": 17.09,
+            "probability": 0.922
+          },
+          {
+            "text": "எண்பத்தி",
+            "start": 17.09,
+            "end": 17.57,
+            "probability": 0.991
+          },
+          {
+            "text": "எட்டு",
+            "start": 17.57,
+            "end": 18.11,
+            "probability": 0.999
+          }
+        ]
+      },
+      {
+        "start": 19.16,
+        "end": 27.16,
+        "text": "ஐம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூத்தி பதினெட்டு சாரி நூத்தி இருபத்தி எட்டு ஸ்பிரேட்",
+        "avg_logprob": -0.037,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.06,
+        "words": [
+          {
+            "text": "ஐம்பத்தி",
+            "start": 19.16,
+            "end": 19.82,
+            "probability": 0.952
+          },
+          {
+            "text": "நாலு",
+            "start": 19.82,
+            "end": 20.26,
+            "probability": 0.98
+          },
+          {
+            "text": "பல்ஸ்",
+            "start": 20.26,
+            "end": 21.16,
+            "probability": 0.975
+          },
+          {
+            "text": "ரேட்",
+            "start": 21.16,
+            "end": 21.46,
+            "probability": 0.97
+          },
+          {
+            "text": "வந்து",
+            "start": 21.46,
+            "end": 22.72,
+            "probability": 1.0
+          },
+          {
+            "text": "நூத்தி",
+            "start": 22.72,
+            "end": 23.14,
+            "probability": 0.993
+          },
+          {
+            "text": "பதினெட்டு",
+            "start": 23.14,
+            "end": 23.7,
+            "probability": 1.0
+          },
+          {
+            "text": "சாரி",
+            "start": 23.7,
+            "end": 24.18,
+            "probability": 0.96
+          },
+          {
+            "text": "நூத்தி",
+            "start": 24.18,
+            "end": 24.62,
+            "probability": 0.992
+          },
+          {
+            "text": "இருபத்தி",
+            "start": 24.62,
+            "end": 25.26,
+            "probability": 0.998
+          },
+          {
+            "text": "எட்டு",
+            "start": 25.26,
+            "end": 26.42,
+            "probability": 0.999
+          },
+          {
+            "text": "ஸ்பிரேட்",
+            "start": 26.42,
+            "end": 27.16,
+            "probability": 0.843
+          }
+        ]
+      },
+      {
+        "start": 27.58,
+        "end": 38.62,
+        "text": "முப்பது எஸ்பி டூ தொண்ணூத்தி மூனு பர்சன்ட் சுகர் நூத்தி ஒன்னு பேண்டேஜ் போட்டிருக்காங்க பெண்கள் கொடுக்கல இன்னும் ஏழு நிமிஷத்துக்குள்",
+        "avg_logprob": -0.042,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.2,
+        "words": [
+          {
+            "text": "முப்பது",
+            "start": 27.58,
+            "end": 29.48,
+            "probability": 1.0
+          },
+          {
+            "text": "எஸ்பி",
+            "start": 29.48,
+            "end": 30.08,
+            "probability": 0.954
+          },
+          {
+            "text": "டூ",
+            "start": 30.08,
+            "end": 30.38,
+            "probability": 0.791
+          },
+          {
+            "text": "தொண்ணூத்தி",
+            "start": 30.38,
+            "end": 31.38,
+            "probability": 0.987
+          },
+          {
+            "text": "மூனு",
+            "start": 31.38,
+            "end": 31.88,
+            "probability": 0.995
+          },
+          {
+            "text": "பர்சன்ட்",
+            "start": 31.88,
+            "end": 32.34,
+            "probability": 0.987
+          },
+          {
+            "text": "சுகர்",
+            "start": 32.34,
+            "end": 32.88,
+            "probability": 0.973
+          },
+          {
+            "text": "நூத்தி",
+            "start": 32.88,
+            "end": 33.22,
+            "probability": 0.99
+          },
+          {
+            "text": "ஒன்னு",
+            "start": 33.22,
+            "end": 33.58,
+            "probability": 0.984
+          },
+          {
+            "text": "பேண்டேஜ்",
+            "start": 33.58,
+            "end": 34.06,
+            "probability": 0.991
+          },
+          {
+            "text": "போட்டிருக்காங்க",
+            "start": 34.06,
+            "end": 34.72,
+            "probability": 0.948
+          },
+          {
+            "text": "பெண்கள்",
+            "start": 34.72,
+            "end": 35.28,
+            "probability": 0.867
+          },
+          {
+            "text": "கொடுக்கல",
+            "start": 35.28,
+            "end": 35.82,
+            "probability": 0.957
+          },
+          {
+            "text": "இன்னும்",
+            "start": 35.82,
+            "end": 37.06,
+            "probability": 0.986
+          },
+          {
+            "text": "ஏழு",
+            "start": 37.06,
+            "end": 37.8,
+            "probability": 0.861
+          },
+          {
+            "text": "நிமிஷத்துக்குள்",
+            "start": 37.8,
+            "end": 38.62,
+            "probability": 0.996
+          }
+        ]
+      },
+      {
+        "start": 38.83,
+        "end": 40.37,
+        "text": "ஹாஸ்பிடலுக்கு வந்துடுவோம",
+        "avg_logprob": -0.005,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.11,
+        "words": [
+          {
+            "text": "ஹாஸ்பிடலுக்கு",
+            "start": 38.83,
+            "end": 39.77,
+            "probability": 0.995
+          },
+          {
+            "text": "வந்துடுவோம",
+            "start": 39.77,
+            "end": 40.37,
+            "probability": 0.994
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [],
+    "warnings": [],
+    "audio_duration_sec": 41.49,
+    "preprocess_ms": 193,
+    "asr_ms": 102484,
+    "real_time_factor": 2.47,
+    "model": "itsskofficial/livewhisper-ta-medium",
+    "compute_type": "int8",
+    "device": "cpu",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": 24,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "patient.sex": {
+      "value": "male",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Tamil can be misheard. Please confirm."
+    },
+    "vitals.blood_pressure": {
+      "value": "88/54",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.pulse": {
+      "value": 128,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.respiratory_rate": {
+      "value": 30,
+      "status": "uncertain",
+      "corrected_from": [
+        118
+      ],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.spo2": {
+      "value": 93,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_glucose": {
+      "value": 101,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.gcs": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptom_onset": {
+      "value": "15 minutes ago",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "chief_complaint": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [
+        "leg injury",
+        "car accident"
+      ],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.consciousness": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptoms": {
+      "value": [
+        "leg injury",
+        "blood loss",
+        "It has broken in the leg"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "medical_history": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "allergies": {
+      "value": [
+        "none"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "interventions": {
+      "value": [
+        "bandage",
+        "painkiller"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    }
+  },
+  "needs_review": [
+    "patient.age",
+    "patient.sex",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.respiratory_rate",
+    "vitals.spo2",
+    "vitals.blood_glucose",
+    "symptom_onset",
+    "chief_complaint",
+    "symptoms",
+    "allergies",
+    "interventions"
+  ],
+  "missing_fields": [
+    "vitals.consciousness",
+    "eta_minutes"
+  ],
+  "notes": [
+    "B.P.88. Pulse rate is 128, S.P.O.T.U.S. 93% Sugar 101, We have come to the hospital",
+    "Heard \"போட்டிருக்காங்க பெண்கள் கொடுக்கல\": something was NOT given. Please check the treatments."
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "24 years [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "male [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "15 minutes ago [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "not stated",
+            "status": "missing"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "possibly leg injury or car accident [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "leg injury, blood loss, It has broken in the leg [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "none known [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "88/54 mmHg [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "128 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "30 per minute [PLEASE CONFIRM] (corrected from 118 per minute)",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "93% [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "101 mg/dL [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "not stated",
+            "status": "missing"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "bandage, painkiller [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: 24 years [PLEASE CONFIRM]\n  Sex: male [PLEASE CONFIRM]\n\nT: Time\n  Started: 15 minutes ago [PLEASE CONFIRM]\n  Arriving in: not stated\n\nM: Mechanism or complaint\n  Main problem: possibly leg injury or car accident [PLEASE CONFIRM]\n\nI: Injuries and relevant information\n  Symptoms: leg injury, blood loss, It has broken in the leg [PLEASE CONFIRM]\n  Allergies: none known [PLEASE CONFIRM]\n\nS: Signs\n  Blood pressure: 88/54 mmHg [PLEASE CONFIRM]\n  Pulse: 128 per minute [PLEASE CONFIRM]\n  Breathing rate: 30 per minute [PLEASE CONFIRM] (corrected from 118 per minute)\n  SpO2: 93% [PLEASE CONFIRM]\n  Blood glucose: 101 mg/dL [PLEASE CONFIRM]\n  Consciousness: not stated\n\nT: Treatment\n  Given: bandage, painkiller [PLEASE CONFIRM]"
+  },
+  "timings": {
+    "preprocess_ms": 193,
+    "asr_ms": 124539,
+    "llm_ms": 8498,
+    "validation_ms": 46,
+    "report_ms": 0,
+    "total_ms": 133964,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper itsskofficial/livewhisper-ta-medium",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2962,
+  "confirmed_at": null,
+  "case_id": null
+}

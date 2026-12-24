@@ -1,0 +1,996 @@
+{
+  "id": "HD-B096AD50BB",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-17T07:19:28.175124+00:00",
+  "updated_at": "2026-12-17T07:19:28.175124+00:00",
+  "transcript": {
+    "file_name": "GH_TEST_011.webm",
+    "text": "हम एक बावन साल का मेल को ला रहे हैं जो करीब 30 मिनिट पहले सीधियों से गिर गए गये थे उनका राइट आम तूट गया है और उन्हें कि उल्टी भी हुई है उन्हें डाइबेटीज है और कोई ड्रग अलर्जीस नहीं है वह वोश में है और बात कर रहे हैं वाइटिल्स बीपी एक सो साथ बाई पिचानवे है पल्स बनावे सारी सारी आतन्वे, SpO2, 95% और शुगर 210 है हमने हाथ पर bandage बंद दिया है हमने हाथ पर bandage बंद दिया है हम लगबग 15 मिनिट में हॉस्पिटल पहुंच जाएंगे",
+    "english_text": "We are bringing a 25 year old male who had fallen down from the stairs 30 minutes ago. their right arm broke and they, They have diabetes and no other drug allergies. They are in consciousness. and we are talking about Vitals BP107 by Pichanve Pulse Banawe sorry sorry, Atanway, SpO2, Pichanway Percent and Sugar 210. We have tied a bandage on our hands. We will reach the hospital in about 15 minutes",
+    "second_listen_ms": 13737,
+    "language": "hi",
+    "language_probability": 0.948,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 2.36,
+        "end": 13.24,
+        "text": "हम एक बावन साल का मेल को ला रहे हैं जो करीब 30 मिनिट पहले सीधियों से गिर गए गये थे",
+        "avg_logprob": -0.076,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.63,
+        "words": [
+          {
+            "text": "हम",
+            "start": 2.36,
+            "end": 2.74,
+            "probability": 0.892
+          },
+          {
+            "text": "एक",
+            "start": 2.74,
+            "end": 3.06,
+            "probability": 0.96
+          },
+          {
+            "text": "बावन",
+            "start": 3.06,
+            "end": 3.6,
+            "probability": 0.907
+          },
+          {
+            "text": "साल",
+            "start": 3.6,
+            "end": 3.98,
+            "probability": 0.983
+          },
+          {
+            "text": "का",
+            "start": 3.98,
+            "end": 4.36,
+            "probability": 0.994
+          },
+          {
+            "text": "मेल",
+            "start": 4.36,
+            "end": 5.64,
+            "probability": 0.954
+          },
+          {
+            "text": "को",
+            "start": 5.64,
+            "end": 5.92,
+            "probability": 0.986
+          },
+          {
+            "text": "ला",
+            "start": 5.92,
+            "end": 6.18,
+            "probability": 0.997
+          },
+          {
+            "text": "रहे",
+            "start": 6.18,
+            "end": 6.5,
+            "probability": 0.987
+          },
+          {
+            "text": "हैं",
+            "start": 6.5,
+            "end": 7.48,
+            "probability": 0.977
+          },
+          {
+            "text": "जो",
+            "start": 7.48,
+            "end": 7.94,
+            "probability": 0.948
+          },
+          {
+            "text": "करीब",
+            "start": 7.94,
+            "end": 8.44,
+            "probability": 0.979
+          },
+          {
+            "text": "30",
+            "start": 8.44,
+            "end": 9.06,
+            "probability": 0.705
+          },
+          {
+            "text": "मिनिट",
+            "start": 9.06,
+            "end": 9.56,
+            "probability": 0.99
+          },
+          {
+            "text": "पहले",
+            "start": 9.56,
+            "end": 10.12,
+            "probability": 0.995
+          },
+          {
+            "text": "सीधियों",
+            "start": 10.12,
+            "end": 11.38,
+            "probability": 0.919
+          },
+          {
+            "text": "से",
+            "start": 11.38,
+            "end": 11.94,
+            "probability": 0.995
+          },
+          {
+            "text": "गिर",
+            "start": 11.94,
+            "end": 12.2,
+            "probability": 0.888
+          },
+          {
+            "text": "गए",
+            "start": 12.2,
+            "end": 12.46,
+            "probability": 0.895
+          },
+          {
+            "text": "गये",
+            "start": 12.46,
+            "end": 13.04,
+            "probability": 0.753
+          },
+          {
+            "text": "थे",
+            "start": 13.04,
+            "end": 13.24,
+            "probability": 0.875
+          }
+        ]
+      },
+      {
+        "start": 13.72,
+        "end": 18.76,
+        "text": "उनका राइट आम तूट गया है और उन्हें",
+        "avg_logprob": -0.076,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.18,
+        "words": [
+          {
+            "text": "उनका",
+            "start": 13.72,
+            "end": 14.36,
+            "probability": 0.937
+          },
+          {
+            "text": "राइट",
+            "start": 14.36,
+            "end": 14.72,
+            "probability": 0.946
+          },
+          {
+            "text": "आम",
+            "start": 14.72,
+            "end": 14.94,
+            "probability": 0.846
+          },
+          {
+            "text": "तूट",
+            "start": 14.94,
+            "end": 15.26,
+            "probability": 0.912
+          },
+          {
+            "text": "गया",
+            "start": 15.26,
+            "end": 15.7,
+            "probability": 0.987
+          },
+          {
+            "text": "है",
+            "start": 15.7,
+            "end": 16.38,
+            "probability": 0.99
+          },
+          {
+            "text": "और",
+            "start": 16.38,
+            "end": 17.68,
+            "probability": 0.906
+          },
+          {
+            "text": "उन्हें",
+            "start": 17.68,
+            "end": 18.76,
+            "probability": 0.941
+          }
+        ]
+      },
+      {
+        "start": 28.18,
+        "end": 38.66,
+        "text": "कि उल्टी भी हुई है उन्हें डाइबेटीज है और कोई ड्रग अलर्जीस नहीं है वह वोश में है",
+        "avg_logprob": -0.134,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.64,
+        "words": [
+          {
+            "text": "कि",
+            "start": 28.18,
+            "end": 28.32,
+            "probability": 0.349
+          },
+          {
+            "text": "उल्टी",
+            "start": 28.32,
+            "end": 28.72,
+            "probability": 0.895
+          },
+          {
+            "text": "भी",
+            "start": 28.72,
+            "end": 29.02,
+            "probability": 0.847
+          },
+          {
+            "text": "हुई",
+            "start": 29.02,
+            "end": 29.4,
+            "probability": 0.955
+          },
+          {
+            "text": "है",
+            "start": 29.4,
+            "end": 29.84,
+            "probability": 0.79
+          },
+          {
+            "text": "उन्हें",
+            "start": 29.84,
+            "end": 32.56,
+            "probability": 0.86
+          },
+          {
+            "text": "डाइबेटीज",
+            "start": 32.56,
+            "end": 33.32,
+            "probability": 0.851
+          },
+          {
+            "text": "है",
+            "start": 33.32,
+            "end": 33.58,
+            "probability": 0.964
+          },
+          {
+            "text": "और",
+            "start": 33.58,
+            "end": 34.0,
+            "probability": 0.99
+          },
+          {
+            "text": "कोई",
+            "start": 34.0,
+            "end": 34.48,
+            "probability": 0.993
+          },
+          {
+            "text": "ड्रग",
+            "start": 34.48,
+            "end": 35.12,
+            "probability": 0.951
+          },
+          {
+            "text": "अलर्जीस",
+            "start": 35.12,
+            "end": 35.62,
+            "probability": 0.895
+          },
+          {
+            "text": "नहीं",
+            "start": 35.62,
+            "end": 35.96,
+            "probability": 0.995
+          },
+          {
+            "text": "है",
+            "start": 35.96,
+            "end": 36.26,
+            "probability": 0.996
+          },
+          {
+            "text": "वह",
+            "start": 36.26,
+            "end": 37.0,
+            "probability": 0.836
+          },
+          {
+            "text": "वोश",
+            "start": 37.0,
+            "end": 37.52,
+            "probability": 0.874
+          },
+          {
+            "text": "में",
+            "start": 37.52,
+            "end": 37.96,
+            "probability": 0.991
+          },
+          {
+            "text": "है",
+            "start": 37.96,
+            "end": 38.66,
+            "probability": 0.992
+          }
+        ]
+      },
+      {
+        "start": 39.04,
+        "end": 50.7,
+        "text": "और बात कर रहे हैं वाइटिल्स बीपी एक सो साथ बाई पिचानवे है पल्स बनावे सारी सारी",
+        "avg_logprob": -0.125,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.76,
+        "words": [
+          {
+            "text": "और",
+            "start": 39.04,
+            "end": 39.5,
+            "probability": 0.935
+          },
+          {
+            "text": "बात",
+            "start": 39.5,
+            "end": 39.86,
+            "probability": 0.997
+          },
+          {
+            "text": "कर",
+            "start": 39.86,
+            "end": 40.1,
+            "probability": 0.997
+          },
+          {
+            "text": "रहे",
+            "start": 40.1,
+            "end": 40.3,
+            "probability": 0.992
+          },
+          {
+            "text": "हैं",
+            "start": 40.3,
+            "end": 40.8,
+            "probability": 0.986
+          },
+          {
+            "text": "वाइटिल्स",
+            "start": 40.8,
+            "end": 41.78,
+            "probability": 0.868
+          },
+          {
+            "text": "बीपी",
+            "start": 41.78,
+            "end": 42.68,
+            "probability": 0.889
+          },
+          {
+            "text": "एक",
+            "start": 42.68,
+            "end": 43.02,
+            "probability": 0.839
+          },
+          {
+            "text": "सो",
+            "start": 43.02,
+            "end": 43.34,
+            "probability": 0.824
+          },
+          {
+            "text": "साथ",
+            "start": 43.34,
+            "end": 44.4,
+            "probability": 0.874
+          },
+          {
+            "text": "बाई",
+            "start": 44.4,
+            "end": 45.16,
+            "probability": 0.795
+          },
+          {
+            "text": "पिचानवे",
+            "start": 45.16,
+            "end": 47.38,
+            "probability": 0.786
+          },
+          {
+            "text": "है",
+            "start": 47.38,
+            "end": 47.8,
+            "probability": 0.993
+          },
+          {
+            "text": "पल्स",
+            "start": 47.8,
+            "end": 48.96,
+            "probability": 0.942
+          },
+          {
+            "text": "बनावे",
+            "start": 48.96,
+            "end": 49.74,
+            "probability": 0.984
+          },
+          {
+            "text": "सारी",
+            "start": 49.74,
+            "end": 50.4,
+            "probability": 0.849
+          },
+          {
+            "text": "सारी",
+            "start": 50.4,
+            "end": 50.7,
+            "probability": 0.968
+          }
+        ]
+      },
+      {
+        "start": 51.61,
+        "end": 60.69,
+        "text": "आतन्वे, SpO2, 95% और शुगर 210 है",
+        "avg_logprob": -0.209,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 0.9,
+        "words": [
+          {
+            "text": "आतन्वे,",
+            "start": 51.61,
+            "end": 52.53,
+            "probability": 0.825
+          },
+          {
+            "text": "SpO2,",
+            "start": 53.17,
+            "end": 54.33,
+            "probability": 0.757
+          },
+          {
+            "text": "95",
+            "start": 54.55,
+            "end": 54.93,
+            "probability": 0.792
+          },
+          {
+            "text": "%",
+            "start": 54.93,
+            "end": 55.89,
+            "probability": 0.866
+          },
+          {
+            "text": "और",
+            "start": 55.89,
+            "end": 57.99,
+            "probability": 0.985
+          },
+          {
+            "text": "शुगर",
+            "start": 57.99,
+            "end": 58.51,
+            "probability": 0.929
+          },
+          {
+            "text": "210",
+            "start": 58.51,
+            "end": 59.29,
+            "probability": 0.97
+          },
+          {
+            "text": "है",
+            "start": 59.29,
+            "end": 60.69,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "start": 62.87,
+        "end": 73.87,
+        "text": "हमने हाथ पर bandage बंद दिया है हमने हाथ पर bandage बंद दिया है",
+        "avg_logprob": -0.093,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.85,
+        "words": [
+          {
+            "text": "हमने",
+            "start": 62.87,
+            "end": 63.49,
+            "probability": 0.957
+          },
+          {
+            "text": "हाथ",
+            "start": 63.49,
+            "end": 64.11,
+            "probability": 0.929
+          },
+          {
+            "text": "पर",
+            "start": 64.11,
+            "end": 64.55,
+            "probability": 0.995
+          },
+          {
+            "text": "bandage",
+            "start": 64.55,
+            "end": 65.67,
+            "probability": 0.628
+          },
+          {
+            "text": "बंद",
+            "start": 65.67,
+            "end": 66.51,
+            "probability": 0.914
+          },
+          {
+            "text": "दिया",
+            "start": 66.51,
+            "end": 66.93,
+            "probability": 0.985
+          },
+          {
+            "text": "है",
+            "start": 66.93,
+            "end": 67.23,
+            "probability": 0.997
+          },
+          {
+            "text": "हमने",
+            "start": 67.23,
+            "end": 71.33,
+            "probability": 0.811
+          },
+          {
+            "text": "हाथ",
+            "start": 71.33,
+            "end": 71.99,
+            "probability": 0.991
+          },
+          {
+            "text": "पर",
+            "start": 71.99,
+            "end": 72.35,
+            "probability": 0.997
+          },
+          {
+            "text": "bandage",
+            "start": 72.35,
+            "end": 72.93,
+            "probability": 0.994
+          },
+          {
+            "text": "बंद",
+            "start": 72.93,
+            "end": 73.35,
+            "probability": 0.895
+          },
+          {
+            "text": "दिया",
+            "start": 73.35,
+            "end": 73.63,
+            "probability": 0.994
+          },
+          {
+            "text": "है",
+            "start": 73.63,
+            "end": 73.87,
+            "probability": 0.999
+          }
+        ]
+      },
+      {
+        "start": 76.25,
+        "end": 80.15,
+        "text": "हम लगबग 15 मिनिट में हॉस्पिटल पहुंच जाएंगे",
+        "avg_logprob": -0.072,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.21,
+        "words": [
+          {
+            "text": "हम",
+            "start": 76.25,
+            "end": 76.59,
+            "probability": 0.945
+          },
+          {
+            "text": "लगबग",
+            "start": 76.59,
+            "end": 77.19,
+            "probability": 0.954
+          },
+          {
+            "text": "15",
+            "start": 77.19,
+            "end": 77.57,
+            "probability": 0.846
+          },
+          {
+            "text": "मिनिट",
+            "start": 77.57,
+            "end": 78.21,
+            "probability": 0.978
+          },
+          {
+            "text": "में",
+            "start": 78.21,
+            "end": 78.71,
+            "probability": 0.997
+          },
+          {
+            "text": "हॉस्पिटल",
+            "start": 78.71,
+            "end": 79.29,
+            "probability": 0.878
+          },
+          {
+            "text": "पहुंच",
+            "start": 79.29,
+            "end": 79.67,
+            "probability": 0.918
+          },
+          {
+            "text": "जाएंगे",
+            "start": 79.67,
+            "end": 80.15,
+            "probability": 0.99
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [
+      {
+        "text": "कि",
+        "start": 28.18,
+        "end": 28.32,
+        "probability": 0.349
+      }
+    ],
+    "warnings": [],
+    "audio_duration_sec": 81.54,
+    "preprocess_ms": 390,
+    "asr_ms": 41805,
+    "real_time_factor": 0.51,
+    "model": "large-v3-turbo",
+    "compute_type": "float16",
+    "device": "mps",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": null,
+      "status": "conflicting",
+      "corrected_from": [],
+      "alternatives": [
+        52,
+        25
+      ],
+      "alternatives_heard": true,
+      "reason": "The two listens heard different things. Please listen and choose."
+    },
+    "patient.sex": {
+      "value": "male",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_pressure": {
+      "value": "160/95",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.pulse": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [
+        98,
+        92
+      ],
+      "alternatives_heard": true,
+      "reason": "Heard as \"बनावे ... आतन्वे\", which may mean 98 or 92. Please confirm."
+    },
+    "vitals.respiratory_rate": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.spo2": {
+      "value": 95,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.blood_glucose": {
+      "value": 210,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.gcs": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": 15,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "symptom_onset": {
+      "value": "30 minutes ago",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "chief_complaint": {
+      "value": "fall down from stairs",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "vitals.consciousness": {
+      "value": "in consciousness",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "symptoms": {
+      "value": [
+        "broken right arm",
+        "vomiting"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "medical_history": {
+      "value": [
+        "diabetes"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "allergies": {
+      "value": [
+        "none"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "interventions": {
+      "value": [
+        "tied bandage on hands"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    }
+  },
+  "needs_review": [
+    "patient.age",
+    "patient.sex",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.spo2",
+    "vitals.blood_glucose",
+    "eta_minutes",
+    "symptom_onset",
+    "chief_complaint",
+    "vitals.consciousness",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "interventions"
+  ],
+  "missing_fields": [
+    "vitals.respiratory_rate"
+  ],
+  "notes": [
+    "BP107 by Pichanve",
+    "Pulse 92 sorry",
+    "Atanway, SpO2, Pichanway Percent"
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "CONFLICT: 52 years or 25 years",
+            "status": "conflicting"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "male [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "30 minutes ago [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "15 minutes [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "fall down from stairs [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "broken right arm, vomiting [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "diabetes [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "none known [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "160/95 mmHg [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "possibly 98 per minute or 92 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "not stated",
+            "status": "missing"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "95% [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "210 mg/dL [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "in consciousness [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "tied bandage on hands [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: CONFLICT: 52 years or 25 years\n  Sex: male [PLEASE CONFIRM]\n\nT: Time\n  Started: 30 minutes ago [PLEASE CONFIRM]\n  Arriving in: 15 minutes [PLEASE CONFIRM]\n\nM: Mechanism or complaint\n  Main problem: fall down from stairs [PLEASE CONFIRM]\n\nI: Injuries and relevant information\n  Symptoms: broken right arm, vomiting [PLEASE CONFIRM]\n  History: diabetes [PLEASE CONFIRM]\n  Allergies: none known [PLEASE CONFIRM]\n\nS: Signs\n  Blood pressure: 160/95 mmHg [PLEASE CONFIRM]\n  Pulse: possibly 98 per minute or 92 per minute [PLEASE CONFIRM]\n  Breathing rate: not stated\n  SpO2: 95% [PLEASE CONFIRM]\n  Blood glucose: 210 mg/dL [PLEASE CONFIRM]\n  Consciousness: in consciousness [PLEASE CONFIRM]\n\nT: Treatment\n  Given: tied bandage on hands [PLEASE CONFIRM]"
+  },
+  "timings": {
+    "preprocess_ms": 390,
+    "asr_ms": 55542,
+    "llm_ms": 6127,
+    "validation_ms": 24,
+    "report_ms": 0,
+    "total_ms": 62288,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper large-v3-turbo",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2301,
+  "confirmed_at": null,
+  "case_id": null
+}

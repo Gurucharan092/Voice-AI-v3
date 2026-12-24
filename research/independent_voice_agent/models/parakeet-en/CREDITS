@@ -1,0 +1,4 @@
+NVIDIA Parakeet TDT-CTC 110M English (nvidia/parakeet-tdt_ctc-110m), licence CC-BY-4.0: https://huggingface.co/nvidia/parakeet-tdt_ctc-110m
+ONNX int8 CTC export by the sherpa-onnx project (Apache-2.0): https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
+File: sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8.tar.bz2, SHA-256 17f945007b52ccd8b7200ffc7c5652e9e8e961dfdf479cefcabd06cf5703630b (checked 21 Dec 2026).
+Attribution required under CC-BY-4.0 if shipped in the app.

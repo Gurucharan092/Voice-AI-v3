@@ -1,0 +1,191 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 295389.2550000027,
+  "stoppedAt": 357895.9699999988,
+  "audio_sec": 62.1,
+  "firstAfterStopMs": 4231,
+  "firstWorkMs": 38127,
+  "first": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸ்லருந்து பேசுகிறோம் அறுபத்தி மூணு வயசு பெண் பேஷண்ட்டை கூட்டிகிட்டு வரும் பதினஞ்சு நிமிஷம் மூச்சு விட ரொம்ப கஷ்டமா இருக்கு புல்ஸ் ஒன் பிஃப்டி கனுலா போட்டிருக்கோம் ரொம்ப வேர்க்குது நட போட்டாச்சு ப்ப நூத்தி எழுவத்தி நாலு பை தொன்னூத்தி மூணு அப்புறம் நினைவோட இருக்காங்க இன்னும் பதினெட்டு நிமிஷத்துல வந்துருவோம் சுகர் இருநூத்தி தொண்ணூத்தி மூணு அலர்ஜி எதுவும் இல்ல எஸ்பிஓ டூ தொன்னூத்தி நாலு பர்சன்ட்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        63
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        18
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "174/93"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        150
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        94
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        293
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Breathing difficulty"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "sweating"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Sweating",
+        "Breathing difficulty"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "IV line",
+        "Bandage",
+        "Splint"
+      ]
+    }
+  },
+  "notes": [
+    "The number 15 was spoken but is not used in any field. Please check."
+  ],
+  "second": "ஹெல்லோ எமெர்ஜென்சி அம்புலான்ஸ் ல இருந்து பேசுறோம் அறுபத்தி மூணு வயசு பெண் படின்ட் அ கூட்டிட்டு வரும் பதினஞ்சு நிமிஷம் மு மூச்சு விட புல்ஸ் ஒன் பிஃப்டி கனுலா போட்டிருக்கோம் ரொம்ப வேர்க்குது நட போட்டாச்சு ப்ப நூத்தி எழுபத்தி நாலு பி தொண்ணூத்தி மூணு அப்புறம் நினைவோட இருக்காங்க இன்னும் பதினெட்டு நிமிஷத்துல வந்துருவோம் சுகர் இருநூத்தி தொண்ணூத்தி மூணு அலர்ஜி எதுவும் இல்லை ஸ்போ டூ",
+  "secondMs": 39455,
+  "decided": {
+    "patient.age": [
+      63
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      15
+    ],
+    "eta_minutes": [
+      18
+    ],
+    "chief_complaint": [
+      "Breathing difficulty"
+    ],
+    "symptoms": [
+      "Sweating",
+      "Breathing difficulty"
+    ],
+    "medical_history": [],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "174/93"
+    ],
+    "vitals.pulse": [
+      150
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      94
+    ],
+    "vitals.blood_glucose": [
+      293
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Neck collar"
+    ]
+  }
+}

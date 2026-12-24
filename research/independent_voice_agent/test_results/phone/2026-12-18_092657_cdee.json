@@ -1,0 +1,171 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1411,
+  "offline": true,
+  "startedAt": 74274.68499999959,
+  "stoppedAt": 132890.21999999974,
+  "audio_sec": 58.2,
+  "firstAfterStopMs": 4607,
+  "firstWorkMs": 36176,
+  "first": "நாங்க ஒரு அறுபத்தஞ்சு வயசு ஆண் படின்ட் அ கூட்டிட்டு வரோம் ஒரு பதினஞ்சு நிமிஷம் முன்னாடி மூச்சு விட ரொம்ப கஷ்டமாக இருக்காங்க இருக்குன்னு கூப்பிட்டு கூப்பிட்டாங்க அது வரைக்கும் நார்மலா தான் இருந்தாங்க அவங்களுக்கு ஆஸ்மா ஹிஸ்டரி இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ கொஞ்சம் மயக்கமாக இருக்காங்க ஆனால் கூப் கூப்டா ரெஸ்பான்ட் பண்ணுறாங்க பைட்டில்ஸ் வந்து பிபி நூற்றி நாற்பது பை தொண்ணூறு பல்ஸ் நூற்றி இருபது சாரி நூற்றி இருபத்தஞ்சு எஸ்பிஓ டூ எண்பத்தி எட்டு பர்சன்ட் அப்புறம் சுகர் நூற்றி முப்பது நாங்கள் ஆக்சிஜன் மாஸ்க் போட்டிருக்கோம் ஒரு நெபிலைஸர் கொடுத்துருக்கோம் இன்னும் எட்டு நிமிஷத்தில் ஹாஸ்பிட்டல் ரீச் ஆகிடுவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        65
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        8
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "140/90"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        125
+      ],
+      "note": "Corrected while speaking, from 120.",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        88
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        130
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "symptoms": {
+      "options": [
+        "fainting or dizziness"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    }
+  },
+  "notes": [],
+  "second": "நாங்கள் ஒரு அறுபத்தஞ்சி வயசு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் ஒரு பதினஞ்சு நிமிஷம் முன்னாடி மூச்சு விட ரொம்ப கஷ்டமாக இருக்காங்க இருக்குன்னு கூப்பிட்டு கூப்பிட்டாங்க அது வரைக்கும் நார்மலாக தான் இருந்தாங்க அவங்களுக்கு ஆஸ்மா ஹிஸ்ட்ரி இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ கொஞ்சம் மயக்கமாக இருக்காங்க ஆனால் கூப் கூப்பிட்டா ரெஸ்பான்ட் பண்ணுறாங்க வைட்டில்ஸ் வந்து பிபி நூற்றி நாற்பது பை தொண்ணூறு பல்ஸ் நூற்றி இருபது சாரி நூற்றி இருபத்தஞ்சு எஸ்பிஓ டு எண்பத்தி எட்டு பர்சன்ட் அப்புறம் சுகர் நூற்றி முப்பது நாங்கள் ஆக்சிஜன் மாஸ்க் போட்டிருக்கோம் ஒரு நெபிலைஸர் கொடுத்துருக்கோம் இன்னும் எட்டு நிமிஷத்தில் ஹாஸ்பிட்டல் ரீச் ஆகிடுவோம்",
+  "secondMs": 37453,
+  "decided": {
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      15
+    ],
+    "eta_minutes": [
+      8
+    ],
+    "symptoms": [
+      "I did say the patient had breathing difficulty"
+    ],
+    "medical_history": [
+      "I did say asthma history"
+    ],
+    "vitals.blood_pressure": [
+      "140/90"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "vitals.pulse": [
+      125
+    ],
+    "vitals.spo2": [
+      88
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.blood_glucose": [
+      130
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "interventions": [
+      "I given oxygen mask and nebulizer."
+    ],
+    "vitals.consciousness": [
+      "The patient is a bit dizzy , but is able to respond when asked to"
+    ],
+    "patient.age": [
+      65
+    ],
+    "chief_complaint": []
+  }
+}

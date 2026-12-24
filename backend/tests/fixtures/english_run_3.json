@@ -1,0 +1,36 @@
+{
+ "GH_TEST_009": {
+  "transcript": "Hello emergency. This is an ambulance crew with a pre-arrival handover. We are bringing in a 68-year-old female With a suspected stroke Symptoms started 35 minutes ago. She has a She has left-sided facial droop slurred speech and left-sided weakness She has a history of hypertension and no known allergies She has no drug allergies. She is drowsy with GCS of 13, vitals are BP178 by 96, pulse 88, respiratory rate 18, SP02, 96% and blood glucose 112. We have paced two IV lines and our estimated time of arrival to the hospital is 7 minutes.",
+  "llama": {
+   "age": 68,
+   "sex": "female",
+   "chief_complaint": "stroke",
+   "symptom_onset": "35 minutes ago",
+   "symptoms": [
+    "left-sided facial droop",
+    "slurred speech",
+    "left-sided weakness"
+   ],
+   "medical_history": [
+    "hypertension"
+   ],
+   "allergies": [
+    "none"
+   ],
+   "blood_pressure": "178/96",
+   "pulse": 88,
+   "respiratory_rate": 18,
+   "spo2": 96,
+   "blood_glucose": 112,
+   "temperature": null,
+   "consciousness": "drowsy",
+   "interventions": [
+    "paced 2 IV lines"
+   ],
+   "eta_minutes": 7,
+   "unclear_statements": [
+    "With a suspected stroke"
+   ]
+  }
+ }
+}

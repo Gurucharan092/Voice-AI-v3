@@ -91,6 +91,8 @@ export interface HealthStatus {
   local_asr_wav_only?: boolean;
   /** Rules parser + phone speech recognition take over when every AI provider fails */
   keyless_fallback?: boolean;
+  /** When cloud AI fails, the server's own pipeline takes new recordings and the paramedic reviews them */
+  local_pipeline?: boolean;
   /** Live key health: a key can be set and still be revoked, out of quota or unreachable */
   ai?: AiStatus;
 }
@@ -110,6 +112,11 @@ export async function fetchHealth(): Promise<HealthStatus> {
 }
 
 /** True only when the backend answers /health within 4 s: the real test for "go to SMS". */
+/** The server runs on this computer, so it can be reached even with no internet. */
+export function serverIsOnThisComputer(): boolean {
+  return ['localhost', '127.0.0.1', '[::1]'].includes(new URL(apiUrl('/'), window.location.href).hostname);
+}
+
 export async function backendReachable(): Promise<boolean> {
   if (typeof navigator !== 'undefined' && !navigator.onLine) return false;
   try {

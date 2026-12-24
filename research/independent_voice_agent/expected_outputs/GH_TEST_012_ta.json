@@ -1,0 +1,33 @@
+{
+  "recording": "GH_TEST_012",
+  "language": "ta",
+  "status": "script only; the speaker must confirm what was really said",
+  "made_up_patient": true,
+  "spoken_numbers": "67 50 186 104 78 88 18 96 134 12",
+  "expected": {
+    "age": 67,
+    "sex": "male",
+    "onset_minutes": 50,
+    "bp": "186/104",
+    "pulse": 88,
+    "pulse_first_said": 78,
+    "rr": 18,
+    "spo2": 96,
+    "glucose": 134,
+    "eta_minutes": 12
+  },
+  "facts": [
+    "sudden weakness in right arm",
+    "sudden weakness in right leg",
+    "slurred speech",
+    "mouth drooping on one side",
+    "awake",
+    "confused",
+    "high blood pressure",
+    "sulfa allergy",
+    "IV line placed",
+    "aspirin NOT given"
+  ],
+  "test_settings_fixed_before_recording": "IndicConformer Tamil, pieces of 12 s",
+  "speaker": "the user (confirmed 17 Dec 2026)"
+}

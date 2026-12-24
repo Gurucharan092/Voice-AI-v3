@@ -87,6 +87,7 @@ async def process_new_handover(
     filename: Optional[str],
     content_type: Optional[str],
     transcript_hint: Optional[str] = None,
+    cloud_only: bool = False,
 ) -> CasePayload:
     started = time.perf_counter()
     asr_res = await transcribe_audio(
@@ -94,11 +95,13 @@ async def process_new_handover(
         filename=filename,
         content_type=content_type,
         transcript_hint=transcript_hint,
+        cloud_only=cloud_only,
     )
     return await _create_case_from_transcript(
         transcript=asr_res.transcript,
         asr_provider=asr_res.provider,
         started=started,
+        cloud_only=cloud_only,
     )
 
 
@@ -115,8 +118,9 @@ async def _create_case_from_transcript(
     transcript: str,
     asr_provider: str,
     started: float,
+    cloud_only: bool = False,
 ) -> CasePayload:
-    ext = await extract_atmist(transcript)
+    ext = await extract_atmist(transcript, cloud_only=cloud_only)
     if _is_empty_handover(ext.atmist):
         # A blank or garbled recording used to create an "? · Incoming handover" card on the ER board
         log_audit(case_id="-", event_type="handover.rejected_empty", created_at=utc_now_iso(),

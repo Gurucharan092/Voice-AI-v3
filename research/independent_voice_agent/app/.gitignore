@@ -1,0 +1,8 @@
+# Built from phone_test/site and models/ by make_www.py: never commit these (700 MB)
+node_modules/
+www/
+android/app/src/main/assets/public/
+android/app/build/
+android/.gradle/
+android/build/
+_to_delete/

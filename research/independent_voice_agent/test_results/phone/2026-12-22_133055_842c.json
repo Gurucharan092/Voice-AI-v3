@@ -1,0 +1,432 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1834,
+  "offline": true,
+  "startedAt": 30902.635000005364,
+  "stoppedAt": 80023.76000000536,
+  "audio_sec": 48.7,
+  "firstAfterStopMs": 5547,
+  "firstWorkMs": 37463,
+  "first": "हैलो एमरजेंसी ये एंबुलेंस क्रू से प्री अरेबल हैंड ओवर है हम एक पैंतीस साल की फ़ीमेल को ले रहे हैं जिनके दोनों हाथों और चेहरे पर पच्चीस मिनट पहले गर्म तेल गिरने से बंस हुए हैं वो अलट है और बात कर रही है लेकिन दर्द में है उन्हें डायबिटीज नहीं है पर उन्हें पेसिलिन से अलर्जी है वाइटल्स बी पी एक सौ अतााईस बाई अस्सी पल्स के एक सौ आठ एस पी ओ टू अठानवे पर्सेंट और शुगर एक सौ तीस हमने जले हुए कि हिस्से पर साफ़ ट्रेसिंग की है हम बारह मिनट में पहुंच रहे हैं वाद",
+  "fields": {
+    "patient.age": {
+      "options": [
+        35
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        25
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Your answer \"ब्प ओन त्वेंटी आइट बाय आइट है\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        98,
+        58
+      ],
+      "note": "Heard as \"अठान\", which may mean 58. Please confirm.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        130
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Burns"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Your answer \"वो पेन में हैं\": maybe Chest pain, Abdominal pain. Please check and tap.",
+      "ask": true,
+      "denied": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Chest pain",
+        "Abdominal pain"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "Your answer \"उनको डायबिटिस नहीं है\": said as not present: Diabetes. Tap \"None known\" or what is present.",
+      "ask": true,
+      "denied": [
+        "diabetes"
+      ],
+      "heardLabels": [],
+      "info": "Said as not present: Diabetes.",
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "पेसिलिन",
+        "पेंेंसिलिन"
+      ],
+      "ask": true,
+      "note": "Written as it was heard. Please check the name.",
+      "heardLabels": [
+        "पेसिलिन",
+        "पेंेंसिलिन"
+      ],
+      "info": "",
+      "suggested": [
+        "पेसिलिन",
+        "पेंेंसिलिन"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "talking"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Alert and talking"
+      ],
+      "info": "",
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Your answer \"क्लीन ड्रेसिंग\": not understood. Please tap or type it.",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": []
+    }
+  },
+  "notes": [
+    "The number 100 was spoken but is not used in any field. Please check.",
+    "The number 80 was spoken but is not used in any field. Please check.",
+    "The number 108 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "उन्हें",
+      "result": {
+        "heard": "उन्हें",
+        "yes": [],
+        "no": []
+      },
+      "ms": 12424
+    },
+    {
+      "name": "medical_history",
+      "question": "कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?",
+      "heard": "उनको कुछ नहीं कोई बीमारी नहीं है",
+      "result": {
+        "heard": "उनको कुछ नहीं कोई बीमारी नहीं है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 16952
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "है",
+      "result": {
+        "heard": "है"
+      },
+      "filled": [
+        "None known"
+      ],
+      "ms": 6540
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 13375
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "पल्स एक सौ आठ है",
+      "result": {
+        "heard": "पल्स एक सौ आठ है",
+        "options": [
+          108
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        108
+      ],
+      "ms": 13158
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "लगा दिया है अ वो बंट एरिया अ के ऊपर में",
+      "result": {
+        "heard": "लगा दिया है अ वो बंट एरिया अ के ऊपर में",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 13172
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "उनको को अ पेन में है",
+      "result": {
+        "heard": "उनको को अ पेन में है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 12864
+    },
+    {
+      "name": "medical_history",
+      "question": "कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?",
+      "heard": "उनको डायबिटिस नहीं है",
+      "result": {
+        "heard": "उनको डायबिटिस नहीं है",
+        "yes": [],
+        "no": [
+          "diabetes"
+        ]
+      },
+      "ms": 11490
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ब्प ओन त्वेंटी आइट बाई आइट",
+      "result": {
+        "heard": "ब्प ओन त्वेंटी आइट बाई आइट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 12026
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "रस्पीओ टू अठानवे पर्सेंट",
+      "result": {
+        "heard": "रस्पीओ टू अठानवे पर्सेंट",
+        "options": [
+          98
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        98
+      ],
+      "ms": 10007
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "मैंने क्लीन ड्रेसिंग अप्लाई किया है",
+      "result": {
+        "heard": "मैंने क्लीन ड्रेसिंग अप्लाई किया है",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 11779
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "वो पेन में हैं",
+      "result": {
+        "heard": "वो पेन में हैं",
+        "yes": [],
+        "no": []
+      },
+      "ms": 6092
+    },
+    {
+      "name": "medical_history",
+      "question": "कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?",
+      "heard": "उनको डायबिटिस नहीं है",
+      "result": {
+        "heard": "उनको डायबिटिस नहीं है",
+        "yes": [],
+        "no": [
+          "diabetes"
+        ]
+      },
+      "ms": 11883
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ब्प ओन त्वेंटी आइट बाय आइट है",
+      "result": {
+        "heard": "ब्प ओन त्वेंटी आइट बाय आइट है",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11679
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "क्लीन ड्रेसिंग",
+      "result": {
+        "heard": "क्लीन ड्रेसिंग",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 11611
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "हेलो इमरजेंसी ये एमबुलेंस क्रू से प्रीअरेबल हैंड ओवर है हम एक पैंतीस साल की फीमेल को ले रहे हैं जिनके दोनों हाथों और चेहरे पर पच्चीस मिनट पहले गर्म तेल गिरने से बंस हुए हैं वो अलर्ट है और बात कर रही हैं लेकिन दर्द में हैं उन्हें डायबिटीज नहीं है पर उन्हें पेंेंसिलिन से अलर्जी है व्इटल्स बी पी एक सौ अटताईस बाई अस्सी पल्स के एक सौ आठ एस पी ओ टू अठान पसट और शुगर एक सौ तीस हमने जले हुए हिस्से पर साफ़ ट्रेसिंग की है हम बारह मिनट में पहुंच रहे हैं",
+  "secondMs": 154084,
+  "decided": {
+    "allergies": [
+      "None known"
+    ],
+    "vitals.pulse": [
+      108
+    ],
+    "patient.age": [
+      35
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      25
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [
+      "Burns"
+    ],
+    "vitals.blood_glucose": [
+      130
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "vitals.spo2": [
+      98
+    ],
+    "interventions": [
+      "Bandage"
+    ],
+    "vitals.blood_pressure": [
+      "128/80"
+    ],
+    "medical_history": [
+      "None known"
+    ],
+    "symptoms": [
+      "Pain"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "chief_complaint",
+    "vitals.blood_glucose",
+    "vitals.consciousness"
+  ],
+  "filled_by_answer": {
+    "allergies": "है",
+    "vitals.pulse": "पल्स एक सौ आठ है",
+    "vitals.spo2": "रस्पीओ टू अठानवे पर्सेंट"
+  }
+}

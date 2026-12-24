@@ -1,0 +1,381 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1374,
+  "offline": true,
+  "startedAt": 74718.49499999732,
+  "stoppedAt": 167413.7199999988,
+  "audio_sec": 92.3,
+  "firstAfterStopMs": 3724,
+  "firstWorkMs": 55951,
+  "first": "हेलो इमरजेंसी एम्बुलेंस से बोल रहे हैं हम एक उनचास साल के पुरुष को ला रहे हैं पच्चीस मिनट पहले काम करते समय उनके दायन पैर में श ने काट लिया पैर में सूजन और तेज़ दर्द है उन्हें पहले से हाई बी पी और शुगर की कोई बीमारी नहीं है किसी भी द अभी कॉनशियस है और अलर्ट है बा है कर रहे पर थोड़ा गबरा रहे हैं पलस एक च है सतानवे परसेंट और शुगर एक सौ बारह तो हमने पैर को हिलाने से रो है साफ ड्रेसिंग कर दी है आईव कला लगा दिया है है सोलह मिनट में पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [
+        49
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        25
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        16
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        97
+      ],
+      "note": "Your answer \"सतानवे पर्सेंट\": Heard as \"सतानवे\", which may mean 97. Please confirm.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        112
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "words": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": []
+    },
+    "symptoms": {
+      "options": [
+        "swelling"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Swelling"
+      ],
+      "info": "",
+      "suggested": [
+        "Swelling"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "Your answer \"उनको कोई आईबीपी और शुगर भी नहीं है\": maybe None known, Diabetes. Please check and tap.",
+      "ask": true,
+      "denied": [
+        "diabetes",
+        "high blood pressure"
+      ],
+      "heardLabels": [],
+      "info": "Said as not present: Diabetes, High BP.",
+      "suggested": [
+        "None known",
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "talking",
+        "alert"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Alert and talking"
+      ],
+      "info": "",
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "iv line",
+        "bandage"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "IV line",
+        "Bandage"
+      ],
+      "info": "",
+      "suggested": [
+        "IV line",
+        "Bandage"
+      ]
+    }
+  },
+  "notes": [
+    "The number 12 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "chief_complaint",
+      "question": "मुख्य समस्या क्या है?",
+      "heard": "ह",
+      "empty": true
+    },
+    {
+      "name": "chief_complaint",
+      "question": "मुख्य समस्या क्या है?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 12508
+    },
+    {
+      "name": "medical_history",
+      "question": "कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?",
+      "heard": "उनको",
+      "result": {
+        "heard": "उनको",
+        "yes": [],
+        "no": []
+      },
+      "ms": 8623
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "मर्जी नहीं है",
+      "result": {
+        "heard": "मर्जी नहीं है",
+        "none": true
+      },
+      "filled": [
+        "None known"
+      ],
+      "ms": 5169
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "बी पी एक सौ छब्बीस बाई चौरासी",
+      "result": {
+        "heard": "बी पी एक सौ छब्बीस बाई चौरासी",
+        "options": [
+          "126/84"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "126/84"
+      ],
+      "ms": 11003
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "पल्स",
+      "result": {
+        "heard": "पल्स",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 7035
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "एसपीओ टू सतानवे पर्सेंट",
+      "result": {
+        "heard": "एसपीओ टू सतानवे पर्सेंट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10043
+    },
+    {
+      "name": "chief_complaint",
+      "question": "मुख्य समस्या क्या है?",
+      "heard": "डायन पैर में शंप को ने काट लिया",
+      "result": {
+        "heard": "डायन पैर में शंप को ने काट लिया"
+      },
+      "filled": [
+        "Poisoning or overdose"
+      ],
+      "ms": 45671
+    },
+    {
+      "name": "medical_history",
+      "question": "कोई पुरानी बीमारी है? जैसे शुगर, बीपी या अस्थमा?",
+      "heard": "उनको कोई आईबीपी और शुगर भी नहीं है",
+      "result": {
+        "heard": "उनको कोई आईबीपी और शुगर भी नहीं है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 13858
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "पल्स एक सौ चालीस",
+      "result": {
+        "heard": "पल्स एक सौ चालीस",
+        "options": [
+          140
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        140
+      ],
+      "ms": 10237
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "सतानवे पर्सेंट",
+      "result": {
+        "heard": "सतानवे पर्सेंट",
+        "options": [
+          97
+        ],
+        "note": "Heard as \"सतानवे\", which may mean 97. Please confirm.",
+        "ask": true
+      },
+      "ms": 8666
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "शुगर कितनी है?",
+      "heard": "एक सौ बारह",
+      "result": {
+        "heard": "एक सौ बारह",
+        "options": [
+          112
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        112
+      ],
+      "ms": 9022
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "हेलो एमरजेंसी एम्बुलेंस से बोल रहे हैं हम एक उनचास साल के पुरुष को ला रहे हैं पच्चीस मिनट पहले काम करते समय उनके दायन पैर में शामप शप ने काट लिया पैर में सूजन और तेज दर्द है उन्हें पहले से आईबीपी और शुगर की कोई बीमारी नहीं है किसी भी दवा से अलर्जी नहीं है अभी कॉनशियस है और अलर्ट है बात कर रहे हैंो और शुग एक बारह हमने पैर को हिलाने से रोका है है साफ ड्रेसिंग कर दी है और आई वी कनुला लगा दिया है हम सोलह मिनट में पहुँच जाएंगे",
+  "secondMs": 131221,
+  "readBack": [],
+  "decided": {
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "126/84"
+    ],
+    "patient.age": [
+      49
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      25
+    ],
+    "eta_minutes": [
+      16
+    ],
+    "symptoms": [
+      "Swelling"
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "IV line",
+      "Bandage"
+    ],
+    "chief_complaint": [
+      "Poisoning or overdose"
+    ],
+    "vitals.pulse": [
+      140
+    ],
+    "vitals.blood_glucose": [
+      112
+    ],
+    "medical_history": [
+      "None known"
+    ],
+    "vitals.spo2": [
+      97
+    ]
+  }
+}

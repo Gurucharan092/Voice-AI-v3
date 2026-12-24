@@ -17,6 +17,8 @@ import app.main as main_module
 def isolated_db(tmp_path, monkeypatch):
     db_file = tmp_path / "test_goldenhour.db"
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{db_file}")
+    # Otherwise the result would depend on whether this computer has a Whisper model
+    monkeypatch.setenv("LOCAL_PIPELINE_FALLBACK", "false")
     get_settings.cache_clear()
     db_module._engine = None
     db_module.init_db()

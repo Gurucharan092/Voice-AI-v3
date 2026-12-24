@@ -38,3 +38,19 @@ _backup_*/
 # Phase 9 generated audio (large; regenerate with backend/scripts)
 test-audio/noisy/
 test-audio/.asr_cache.json
+
+# Python environment for training the picker (rebuild it: see WINDOWS_SETUP.md)
+train_venv/
+
+# Rebuilt from model_parts/ by restore_models.py (GitHub refuses files over 100 MB)
+research/independent_voice_agent/models/muril-base-cased/pytorch_model.bin
+research/independent_voice_agent/round2/muril_picker/model.safetensors
+research/independent_voice_agent/models/indicconformer-hi/model.int8.onnx
+research/independent_voice_agent/models/indicconformer-hi-only/model.int8.onnx
+research/independent_voice_agent/models/indicconformer-ta/encoder.int8.onnx
+research/independent_voice_agent/models/indicconformer-te/model.int8.onnx
+research/independent_voice_agent/models/parakeet-en/model.int8.onnx
+research/independent_voice_agent/models/parakeet-en-tdt/encoder.int8.onnx
+
+# Temporary folder used once for uploading
+_push_tmp/

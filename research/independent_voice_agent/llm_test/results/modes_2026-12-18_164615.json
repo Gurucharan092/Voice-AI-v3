@@ -1,0 +1,125 @@
+{
+ "model": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+ "totals": {
+  "lists": {
+   "wanted": 6,
+   "missed": 2,
+   "invented": 1,
+   "not given listed": 0,
+   "seconds": 15.908048208002583
+  },
+  "other": {
+   "wanted": 0,
+   "missed": 0,
+   "invented": 0,
+   "not given listed": 0,
+   "seconds": 0.0
+  }
+ },
+ "answers": [
+  {
+   "mode": "lists",
+   "case": "free_1_asthma",
+   "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 4 column 5 (char 40)"
+  },
+  {
+   "mode": "lists",
+   "case": "free_2_abdomen",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "lists",
+   "case": "script_car",
+   "seconds": 15.9,
+   "answer": {
+    "allergies": [
+     "None known"
+    ],
+    "chief_complaint": "Bleeding",
+    "consciousness": "Alert and talking",
+    "interventions": [
+     "Bandage"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Bleeding"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Road accident",
+     "symptoms: Broken bone"
+    ],
+    "invented": [
+     "medical_history: None known"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_stroke",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "lists",
+   "case": "script_bee",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "other",
+   "case": "free_1_asthma",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "other",
+   "case": "free_2_abdomen",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "other",
+   "case": "script_car",
+   "error": "JSONDecodeError: Unterminated string starting at: line 8 column 3 (char 86)"
+  },
+  {
+   "mode": "other",
+   "case": "script_stroke",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "mode": "other",
+   "case": "script_bee",
+   "error": "JSONDecodeError: Unterminated string starting at: line 8 column 22 (char 114)"
+  }
+ ]
+}

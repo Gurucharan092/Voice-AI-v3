@@ -1,0 +1,13 @@
+ta            321 details | filled right  61.1% | asked  36.4% | part missing   7 | missed   1 | WRONG without a question   0
+ta numbers    175 details | filled right  61.1% | asked  38.9% | part missing   0 | missed   0 | WRONG without a question   0
+ta lists      146 details | filled right  61.0% | asked  33.6% | part missing   7 | missed   1 | WRONG without a question   0
+hi            321 details | filled right  62.0% | asked  37.7% | part missing   1 | missed   0 | WRONG without a question   0
+hi numbers    175 details | filled right  60.6% | asked  39.4% | part missing   0 | missed   0 | WRONG without a question   0
+hi lists      146 details | filled right  63.7% | asked  35.6% | part missing   1 | missed   0 | WRONG without a question   0
+te            321 details | filled right  41.7% | asked  55.1% | part missing   1 | missed   9 | WRONG without a question   0
+te numbers    175 details | filled right  31.4% | asked  64.6% | part missing   0 | missed   7 | WRONG without a question   0
+te lists      146 details | filled right  54.1% | asked  43.8% | part missing   1 | missed   2 | WRONG without a question   0
+en            321 details | filled right  53.6% | asked  42.4% | part missing   9 | missed   4 | WRONG without a question   0
+en numbers    175 details | filled right  54.3% | asked  43.4% | part missing   0 | missed   4 | WRONG without a question   0
+en lists      146 details | filled right  52.7% | asked  41.1% | part missing   9 | missed   0 | WRONG without a question   0
+ALL          1284 details | filled right  54.6% | WRONG without a question 0

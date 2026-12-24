@@ -1,0 +1,283 @@
+{
+  "fields": {
+    "GH_TEST_005": {
+      "ms": 8259,
+      "fields": {
+        "patient.age": {
+          "result": "agree",
+          "options": [
+            43
+          ]
+        },
+        "symptom_onset": {
+          "result": "agree",
+          "options": [
+            32
+          ]
+        },
+        "vitals.blood_pressure": {
+          "result": "ask",
+          "options": [
+            "104/56",
+            "104/86"
+          ]
+        },
+        "vitals.pulse": {
+          "result": "agree",
+          "options": [
+            102
+          ]
+        },
+        "vitals.respiratory_rate": {
+          "result": "agree",
+          "options": [
+            19
+          ]
+        },
+        "vitals.spo2": {
+          "result": "agree",
+          "options": [
+            94
+          ]
+        },
+        "vitals.blood_glucose": {
+          "result": "agree",
+          "options": [
+            46
+          ]
+        },
+        "eta_minutes": {
+          "result": "agree",
+          "options": [
+            16
+          ]
+        }
+      }
+    },
+    "GH_TEST_006": {
+      "ms": 4889,
+      "fields": {
+        "patient.age": {
+          "result": "agree",
+          "options": [
+            28
+          ]
+        },
+        "symptom_onset": {
+          "result": "agree",
+          "options": [
+            20
+          ]
+        },
+        "vitals.blood_pressure": {
+          "result": "agree",
+          "options": [
+            "118/74"
+          ]
+        },
+        "vitals.pulse": {
+          "result": "agree",
+          "options": [
+            124
+          ]
+        },
+        "vitals.respiratory_rate": {
+          "result": "agree",
+          "options": [
+            26
+          ]
+        },
+        "vitals.spo2": {
+          "result": "agree",
+          "options": [
+            97
+          ]
+        },
+        "vitals.blood_glucose": {
+          "result": "not heard",
+          "options": []
+        },
+        "eta_minutes": {
+          "result": "agree",
+          "options": [
+            8
+          ]
+        }
+      }
+    },
+    "GH_TEST_010": {
+      "ms": 5810,
+      "fields": {
+        "patient.age": {
+          "result": "agree",
+          "options": [
+            52
+          ]
+        },
+        "symptom_onset": {
+          "result": "agree",
+          "options": [
+            30
+          ]
+        },
+        "vitals.blood_pressure": {
+          "result": "ask",
+          "options": [
+            "160/90",
+            "160/95"
+          ]
+        },
+        "vitals.pulse": {
+          "result": "ask",
+          "options": [
+            108,
+            102
+          ]
+        },
+        "vitals.respiratory_rate": {
+          "result": "not heard",
+          "options": []
+        },
+        "vitals.spo2": {
+          "result": "agree",
+          "options": [
+            95
+          ]
+        },
+        "vitals.blood_glucose": {
+          "result": "ask",
+          "options": [
+            210
+          ]
+        },
+        "eta_minutes": {
+          "result": "agree",
+          "options": [
+            15
+          ]
+        }
+      }
+    },
+    "GH_TEST_012": {
+      "ms": 6853,
+      "fields": {
+        "patient.age": {
+          "result": "agree",
+          "options": [
+            67
+          ]
+        },
+        "symptom_onset": {
+          "result": "agree",
+          "options": [
+            50
+          ]
+        },
+        "vitals.blood_pressure": {
+          "result": "agree",
+          "options": [
+            "186/104"
+          ]
+        },
+        "vitals.pulse": {
+          "result": "agree",
+          "options": [
+            88
+          ]
+        },
+        "vitals.respiratory_rate": {
+          "result": "agree",
+          "options": [
+            18
+          ]
+        },
+        "vitals.spo2": {
+          "result": "agree",
+          "options": [
+            96
+          ]
+        },
+        "vitals.blood_glucose": {
+          "result": "agree",
+          "options": [
+            134
+          ]
+        },
+        "eta_minutes": {
+          "result": "agree",
+          "options": [
+            12
+          ]
+        }
+      }
+    },
+    "GH_TEST_013": {
+      "ms": 6787,
+      "fields": {
+        "patient.age": {
+          "result": "agree",
+          "options": [
+            36
+          ]
+        },
+        "symptom_onset": {
+          "result": "agree",
+          "options": [
+            25
+          ]
+        },
+        "vitals.blood_pressure": {
+          "result": "ask",
+          "options": [
+            "94/58"
+          ]
+        },
+        "vitals.pulse": {
+          "result": "agree",
+          "options": [
+            132
+          ]
+        },
+        "vitals.respiratory_rate": {
+          "result": "agree",
+          "options": [
+            28
+          ]
+        },
+        "vitals.spo2": {
+          "result": "agree",
+          "options": [
+            98
+          ]
+        },
+        "vitals.blood_glucose": {
+          "result": "agree",
+          "options": [
+            112
+          ]
+        },
+        "eta_minutes": {
+          "result": "ask",
+          "options": [
+            9,
+            30
+          ]
+        }
+      }
+    }
+  },
+  "three": {
+    "right": 32,
+    "asked, right one offered": 6,
+    "asked, right one missing": 0,
+    "not heard": 0,
+    "WRONG, NOT ASKED": 0
+  },
+  "only_12s": {
+    "right": 35,
+    "asked, right one offered": 1,
+    "asked, right one missing": 0,
+    "not heard": 1,
+    "WRONG, NOT ASKED": 1
+  }
+}

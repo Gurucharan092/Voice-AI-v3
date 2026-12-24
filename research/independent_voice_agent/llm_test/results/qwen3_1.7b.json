@@ -1,0 +1,175 @@
+{
+ "totals": {
+  "model right": 24,
+  "final right": 20,
+  "final wrong, not flagged": 4,
+  "numbers": 38
+ },
+ "answers": [
+  {
+   "case": "free_1_asthma",
+   "seconds": 15.5,
+   "answer": {
+    "age": 45,
+    "sex": "male",
+    "chief_complaint": "wheezing",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "wheezing"
+    ],
+    "medical_history": [
+     "asthma"
+    ],
+    "allergies": [],
+    "blood_pressure": "140/90",
+    "pulse": 120,
+    "respiratory_rate": 88,
+    "spo2": 100,
+    "blood_glucose": 130,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "administered epinephrine"
+    ],
+    "eta_minutes": 8,
+    "unclear_statements": [
+     "respiratory rate"
+    ]
+   }
+  },
+  {
+   "case": "free_2_abdomen",
+   "seconds": 4.9,
+   "answer": {
+    "age": 32,
+    "sex": "female",
+    "chief_complaint": "abdominal pain",
+    "symptom_onset": "about 40 minutes ago",
+    "symptoms": [
+     "abdominal pain"
+    ],
+    "medical_history": [
+     "hypothyroidism"
+    ],
+    "allergies": [],
+    "blood_pressure": "120/80",
+    "pulse": 94,
+    "respiratory_rate": 101,
+    "spo2": 98,
+    "blood_glucose": 170,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "intravenous injection of pain"
+    ],
+    "eta_minutes": 12,
+    "unclear_statements": [
+     "voltage"
+    ]
+   }
+  },
+  {
+   "case": "script_car",
+   "seconds": 5.1,
+   "answer": {
+    "age": 24,
+    "sex": "male",
+    "chief_complaint": "left leg swelling",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "left leg swelling"
+    ],
+    "medical_history": [
+     "not diabetic"
+    ],
+    "allergies": [],
+    "blood_pressure": "118/128",
+    "pulse": 54,
+    "respiratory_rate": 12,
+    "spo2": 93,
+    "blood_glucose": 101,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "administered 7 mL of pain relief"
+    ],
+    "eta_minutes": 30,
+    "unclear_statements": [
+     "the paramedic mentioned 'pib 88' and '54 pulses' but did not clarify the meaning"
+    ]
+   }
+  },
+  {
+   "case": "script_stroke",
+   "seconds": 6.4,
+   "answer": {
+    "age": 67,
+    "sex": "male",
+    "chief_complaint": "sudden left upper limb pain, left lower limb weakness, chest pain, shortness of breath",
+    "symptom_onset": "about 50 minutes ago",
+    "symptoms": [
+     "left upper limb pain",
+     "left lower limb weakness",
+     "chest pain",
+     "shortness of breath"
+    ],
+    "medical_history": [
+     "hypertension",
+     "diabetes"
+    ],
+    "allergies": [],
+    "blood_pressure": "186/104",
+    "pulse": 78,
+    "respiratory_rate": 88,
+    "spo2": 134,
+    "blood_glucose": 96,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "hikapaa (hypnotic)",
+     "sarpasa (antihistamine)"
+    ],
+    "eta_minutes": 12,
+    "unclear_statements": [
+     "the paramedic mentioned the patient's condition but did not specify the exact nature of the symptoms or the treatment provided"
+    ]
+   }
+  },
+  {
+   "case": "script_bee",
+   "seconds": 5.4,
+   "answer": {
+    "age": 36,
+    "sex": "female",
+    "chief_complaint": "chest pain",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "sudden chest pain",
+     "difficulty breathing",
+     "dizziness",
+     "cough",
+     "wheezing"
+    ],
+    "medical_history": [
+     "asthma"
+    ],
+    "allergies": [],
+    "blood_pressure": "132/94",
+    "pulse": 132,
+    "respiratory_rate": 28,
+    "spo2": 98,
+    "blood_glucose": 112,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "administered albuterol",
+     "started oxygen"
+    ],
+    "eta_minutes": 30,
+    "unclear_statements": [
+     "pulmonary edema"
+    ]
+   }
+  }
+ ]
+}

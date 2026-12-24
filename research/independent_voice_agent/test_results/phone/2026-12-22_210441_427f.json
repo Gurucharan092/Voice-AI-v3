@@ -1,0 +1,399 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "en",
+  "threads": 1,
+  "twoSecondsMs": 671,
+  "offline": true,
+  "startedAt": 101209.17499999702,
+  "stoppedAt": 168224.3999999985,
+  "audio_sec": 66.6,
+  "firstAfterStopMs": 1393,
+  "firstWorkMs": 15107,
+  "first": "Hello Eergency Department We are bringing in a forty eight year old female. Twenty minutes ago she started having sudden slur speech and weakness on her left side, Past history of high blood pressure, no diabetes. No known drug allergies. She is conscious, looks confused and is foollowing simple commands pulse is ninety two, BP is one hundred one hundred and seventy eight over one hundred and four SPO two is ninety six percent. Sugar is one thirty four. We have placed an Ivy canola and kept her Nill by mth. We will be with you in eleven minutes.",
+  "fields": {
+    "patient.age": {
+      "options": [
+        48
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Your answer \"ven minutes.\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "178/104"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        92
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        96
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        134
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "Stroke signs"
+      ],
+      "note": "Only this was named. Is it the main problem?",
+      "ask": true,
+      "words": [
+        "Stroke signs"
+      ],
+      "heardLabels": [
+        "Stroke signs"
+      ],
+      "info": "",
+      "suggested": [
+        "Stroke signs"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "started having sudden slurred speech and weakness",
+        "slurred speech"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Weakness on one side",
+        "Slurred speech"
+      ],
+      "info": "",
+      "suggested": [
+        "Weakness on one side",
+        "Slurred speech"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "high blood pressure"
+      ],
+      "note": "Said as NOT present: Diabetes. Tap it only if it is present.",
+      "ask": true,
+      "denied": [
+        "diabetes"
+      ],
+      "heardLabels": [
+        "High BP"
+      ],
+      "info": "Said as not present: Diabetes.",
+      "suggested": [
+        "High BP"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "Your answer \"Non drug allgies.\": maybe None known, Sulfa. Please check and tap.",
+      "ask": true,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known",
+        "Sulfa"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "confused"
+      ],
+      "note": "Your answer \"Patient is conscious and looks confused and is following simple commands.\": heard as Alert and talking or Confused. Please tap one.",
+      "ask": true,
+      "heardLabels": [
+        "Confused",
+        "Alert and talking"
+      ],
+      "info": "",
+      "suggested": [
+        "Alert and talking",
+        "Confused"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "iv line"
+      ],
+      "note": "Guessed, not clearly heard: CPR. Check, then tap \"Looks right\".",
+      "ask": true,
+      "heardLabels": [
+        "IV line"
+      ],
+      "info": "",
+      "suggested": [
+        "IV line",
+        "CPR"
+      ]
+    }
+  },
+  "notes": [
+    "The number 101 was spoken but is not used in any field. Please check.",
+    "The number 11 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "eta_minutes",
+      "question": "In how many minutes will you reach the hospital?",
+      "heard": "And it.",
+      "result": {
+        "heard": "And it.",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 7519
+    },
+    {
+      "name": "chief_complaint",
+      "question": "What is the main problem?",
+      "heard": "Sudden slurred speech and leapsided weakness.",
+      "result": {
+        "heard": "Sudden slurred speech and leapsided weakness."
+      },
+      "filled": [
+        "Stroke signs"
+      ],
+      "ms": 10229
+    },
+    {
+      "name": "symptoms",
+      "question": "What symptoms or injuries are there?",
+      "heard": "Ityptoms are sudden slurred to speech and webssided weakness.",
+      "result": {
+        "heard": "Ityptoms are sudden slurred to speech and webssided weakness.",
+        "yes": [
+          "slurred speech"
+        ],
+        "no": []
+      },
+      "filled": [
+        "Slurred speech"
+      ],
+      "ms": 9612
+    },
+    {
+      "name": "medical_history",
+      "question": "Any past illness, like diabetes, BP or asthma?",
+      "heard": "Past history of past history is high blood pressure and no diabetes.",
+      "result": {
+        "heard": "Past history of past history is high blood pressure and no diabetes.",
+        "yes": [],
+        "no": [
+          "diabetes",
+          "high blood pressure"
+        ]
+      },
+      "ms": 16369
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "Is the patient alert and talking, waking only to voice or pain, or not responding?",
+      "heard": "One patient is conscious, but looks confused and is following simple commands.",
+      "result": {
+        "heard": "One patient is conscious, but looks confused and is following simple commands."
+      },
+      "ms": 16176
+    },
+    {
+      "name": "eta_minutes",
+      "question": "In how many minutes will you reach the hospital?",
+      "heard": "ven minutes.",
+      "result": {
+        "heard": "ven minutes.",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10218
+    },
+    {
+      "name": "medical_history",
+      "question": "Any past illness, like diabetes, BP or asthma?",
+      "heard": "High blood pressure.",
+      "result": {
+        "heard": "High blood pressure.",
+        "yes": [
+          "high blood pressure"
+        ],
+        "no": []
+      },
+      "filled": [
+        "High BP"
+      ],
+      "ms": 9987
+    },
+    {
+      "name": "allergies",
+      "question": "Any allergies?",
+      "heard": "Non drug allgies.",
+      "result": {
+        "heard": "Non drug allgies."
+      },
+      "ms": 7424
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "Is the patient alert and talking, waking only to voice or pain, or not responding?",
+      "heard": "Patient is conscious and looks confused and is following simple commands.",
+      "result": {
+        "heard": "Patient is conscious and looks confused and is following simple commands."
+      },
+      "ms": 16891
+    },
+    {
+      "name": "interventions",
+      "question": "What treatment have you given?",
+      "heard": "I have placed an Iivy cannula.",
+      "result": {
+        "heard": "I have placed an Iivy cannula.",
+        "given": [
+          "iv line"
+        ],
+        "not_given": []
+      },
+      "filled": [
+        "IV line"
+      ],
+      "ms": 7408
+    },
+    {
+      "name": "eta_minutes",
+      "question": "In how many minutes will you reach the hospital?",
+      "heard": "Eleven minutes.",
+      "result": {
+        "heard": "Eleven minutes.",
+        "options": [
+          11
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        11
+      ],
+      "ms": 7082
+    }
+  ],
+  "voice": "English Australia (en_AU), offline",
+  "second": "Hello emergency Department we are bringing in a forty eight year old female twenty minutes ago She started having sudden slurred speech and weakness on her leftbs side, past history of high blood pressure, no diabetes. non drug allergies. She is conscious, looks confused and is following simple commands, pulse is ninety two, BP is one hundred one hundred seventy eight over one hundred four. SPO two is ninety six percent, Sugar is one hundred and thirty four. We have placed an Ivy canola and kept her. Nill by mouth We will be with you in eleven minutes.",
+  "secondMs": 78493,
+  "readBack": [],
+  "confirmed": "tap",
+  "decided": {
+    "chief_complaint": [
+      "Stroke signs"
+    ],
+    "symptoms": [
+      "Slurred speech",
+      "Weakness on one side"
+    ],
+    "patient.age": [
+      48
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "vitals.blood_pressure": [
+      "178/104"
+    ],
+    "vitals.pulse": [
+      92
+    ],
+    "vitals.spo2": [
+      96
+    ],
+    "vitals.blood_glucose": [
+      134
+    ],
+    "medical_history": [
+      "High BP"
+    ],
+    "interventions": [
+      "IV line"
+    ],
+    "vitals.consciousness": [
+      "Alert and talking",
+      "Confused"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "eta_minutes": [
+      11
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.spo2",
+    "vitals.blood_glucose"
+  ],
+  "filled_by_answer": {
+    "chief_complaint": "Sudden slurred speech and leapsided weakness.",
+    "medical_history": "High blood pressure.",
+    "interventions": "I have placed an Iivy cannula.",
+    "eta_minutes": "Eleven minutes."
+  }
+}

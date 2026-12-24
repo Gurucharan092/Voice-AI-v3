@@ -1,0 +1,101 @@
+{
+ "GH_TEST_002": {
+  "language": "hi",
+  "transcript": "पेशेंट एक माइला है, उमर पच्छास साल, सास लेने में बहुत तक्लीफ है, यह चारिस मिनिट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पेशन्ट होश में है बीपी एक सो चालीस बई आसी हैं पल्स एक सो पांच सास की गटी 25 शुगर एक सो पचास नेबुलाइजर दे दिया है ऑक्सिजन लगाया है ऑक्सिजन पर स्पी ओटू बनावे परसंट हम 13 मिनिट में पहुंच जाएंगे",
+  "english": "Patient is a woman. She is 50 years old. She is in pain in breathing. She is 40 years old. The first minute has started. He has asthma. He is not allergic to any medicine. He is in a patient's senses. DP100. 40 by 80. 1st 105. 75. Sugar 150, Nebulizer is given, Oxygen is applied, SPO2 is produced on Oxygen. We will reach in 13 minutes.",
+  "llama_stand_in": {
+   "sex": "female",
+   "chief_complaint": "pain in breathing",
+   "medical_history": [
+    "asthma"
+   ],
+   "allergies": [
+    "none"
+   ],
+   "interventions": [
+    "nebulizer",
+    "oxygen"
+   ]
+  }
+ },
+ "GH_TEST_005": {
+  "language": "ta",
+  "transcript": "ஜென்சி ஆம்புலன்ஸ் இருந்து பேசுறோம் ஒரு பேண்ட் கொடுக்கணும் நாற்பத்தி மூனு வயசு மெயில் பேண்ட் கூட்டிட்டு வரோம் அவங்க இன்சுலன்ட் போட்டுட்டு சாப்பிடாம இருக்காங்க சாப்பிடாம இருந்தாங்க ஒரு முப்பத்தி ரெண்டு நிமிஷமா முன்னாடி ரொம்ப செட்டிங் செட்டிங் இருந்துச்சு நாயகம் வந்து உக்காந்துட்டாங்க அவங்களுக்கு பென்சிலின் அலர்ஜி இருக்கு பெனிசிலின் அலர்ஜி இருக்கு இப்ப கொஞ்சம் கன்ஃபியூஸ் இருக்காங்க ஆனா பேசுறா பிபி நூத்தி நாலு பை எண்பத்தி ஆறு பல்ஸ் நூத்தி ரெண்டு ஸ்பிரேட்டரி ரேட் நடத்தும்போது எஸ்பி ஓட்டும் தொண்ணூத்தி நாலு பர்சன்ட் ரூம் ரூம்ல பிளட் குளுக்கோஸ் நாற்பத்தி ஆறு தான் இருந்துச்சு ஐவி லைன் போட்டு டெக்ஸ் கொடுத்துட்டோம் இன்னும் பதினாறு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துரு",
+  "english": "Hello emergency, we are talking from ambulance. We need to give a patient handover. 43-year-old female patient. They are not eating even after putting an insulant on them. 32 minutes passed and it was very setting up. Maayakamma came and... They have a penicillin allergy. Now they are confused but they are talking. BP 104 by 96, pulse 102, respiratory rate 19. SPO 2.99% room air, room air love. Blood glucose was only 46. We put IV line and gave dextrose. We will come to the hospital in 16 minutes.",
+  "llama_stand_in": {
+   "sex": "female",
+   "chief_complaint": "confused",
+   "medical_history": [],
+   "allergies": [
+    "penicillin"
+   ],
+   "consciousness": "confused but talking",
+   "interventions": [
+    "IV line",
+    "dextrose"
+   ]
+  }
+ },
+ "GH_TEST_006": {
+  "language": "ta",
+  "transcript": "டுவென்ட்டி எயிட் ஹோல்ட் ஒரு மேன் பைக் ஆக்சன் ஆயிடுச்சு டுவென்ட்டி இருபது நிமிஷம் முன்னாடி லெஃப்ட்ல வந்து உடைஞ்சு ரொம்ப வழியில இருக்காரு அவர் முழுச்சின்ன இருக்காரு கொஞ்சம் பேசுறாரு அவருக்கு எந்த இல்ல பிபி வந்து நூத்தி பதினெட்டு எழுபத்தி நாலு பல்ஸ் நூத்தி இருபத்தி நாலு ஸ்டேட் வந்து இருபத்தி ஆறு எஸ்பி ஓட்டு வந்து தொண்ணூத்தி ஏழு பெண்கள் கொடுத்துட்டோம் ஒரு ஸ்பிரின்ட் கால் ஒரு ஸ்பிரின்ட் வச்சிருக்கோம் எட்டு நிமிஷத்துல வந்துடுவோம் ஹாஸ்ப",
+  "english": "28 years old man became a bike accident 20 minutes back left leg was broken He is in pain. He is completely fine. He is talking. He doesn't have any drug. BP is 118.74 Pulse is 124 Respiratory rate is 26 SPO2, 907. We have given a painkiller. We have kept a splint in the leg. We will come in 8 minutes to the hospital.",
+  "llama_stand_in": {
+   "sex": "male",
+   "chief_complaint": "bike accident",
+   "symptoms": [
+    "left leg broken",
+    "in pain"
+   ],
+   "consciousness": "talking",
+   "interventions": [
+    "painkiller",
+    "splint in the leg"
+   ]
+  }
+ },
+ "GH_TEST_010": {
+  "language": "ta",
+  "transcript": "ஃபிஃப்டி டூ இயர்ஸ் ஒரு மேன் வந்து படிக்கட்டிலிருந்து விழுந்துட்டாரு முப்பது நிமிஷத்துக்கு முன்னாடி அவரோட ரைட் வந்து உடைஞ்சிருக்கு அவர் வாமிட்டு எடுத்திருக்காரு அவர் வந்து அவருக்கு எந்த டிரஸ் கிடையாது அவர் இப்போ வந்து முடிச்சு தான் இருக்காரு பேசிட்டு தான் இருக்காரு அவரோட வாட்ஸ் வந்து ஒன் சிக்ஸ்டி நைன்டி ஃபைவ் எஸ்பி டூ தொண்ணூத்தி அஞ்சு சுகர் வந்து இருநூத்தி பத்து பல்ஸ் வந்து நூத்தி ரெண்டு இல்ல இல்ல சாரி நூத்தி எட்டு அவருக்கு இப்போ பேண்டேஜ் போட்டாச்சு பதினஞ்சு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துடுவோம",
+  "english": "A man who was 52 years old fell down from his bed 30 minutes ago. His right arm fell down. He has taken a vomit. He is diabetic. He has no drug allergies. He is full now. He is talking. His vitals are BP. 160 by 95, SpO2 95, Sugar 210, Pulse 102 He is now under bandage. He will come to hospital in 15 minutes.",
+  "llama_stand_in": {
+   "sex": "male",
+   "chief_complaint": "fell down from his bed",
+   "symptoms": [
+    "vomit"
+   ],
+   "medical_history": [
+    "diabetic"
+   ],
+   "allergies": [
+    "none"
+   ],
+   "consciousness": "talking",
+   "interventions": [
+    "bandage"
+   ]
+  }
+ },
+ "GH_TEST_011": {
+  "language": "hi",
+  "transcript": "हम एक बावन साल का मेल को ला रहे हैं जो करीब 30 मिनिट पहले सीधियों से गिर गए गये थे उनका राइट आम तूट गया है और उन्हें कि उल्टी भी हुई है उन्हें डाइबेटीज है और कोई ड्रग अलर्जीस नहीं है वह वोश में है और बात कर रहे हैं वाइटिल्स बीपी एक सो साथ बाई पिचानवे है पल्स बनावे सारी सारी आतन्वे, SpO2, 95% और शुगर 210 है हमने हाथ पर bandage बंद दिया है हमने हाथ पर bandage बंद दिया है हम लगबग 15 मिनिट में हॉस्पिटल पहुंच जाएंगे",
+  "english": "We are bringing a 25 year old male who had fallen down from the stairs 30 minutes ago. their right arm broke and they They have diabetes and no other drug allergies. They are in consciousness. and we are talking about Vitals BP107 by Pichanveh Pulse Banawe sorry sorry Atanway, SPO2, Pichanway % and sugar is 210. We have tied a bandage on our hands. We will reach the hospital in about 15 minutes.",
+  "llama_stand_in": {
+   "sex": "male",
+   "chief_complaint": "fallen down from the stairs",
+   "symptoms": [
+    "right arm broke"
+   ],
+   "medical_history": [
+    "diabetes"
+   ],
+   "allergies": [
+    "none"
+   ],
+   "consciousness": "in consciousness",
+   "interventions": [
+    "bandage"
+   ]
+  }
+ }
+}

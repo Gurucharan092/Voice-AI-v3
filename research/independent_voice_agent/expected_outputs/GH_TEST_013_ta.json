@@ -1,0 +1,31 @@
+{
+  "recording": "GH_TEST_013",
+  "language": "ta",
+  "status": "script only; the speaker must confirm what was really said",
+  "made_up_patient": true,
+  "spoken_numbers": "36 25 94 58 132 28 97 91 112 9",
+  "expected": {
+    "age": 36,
+    "sex": "female",
+    "onset_minutes": 25,
+    "bp": "94/58",
+    "pulse": 132,
+    "rr": 28,
+    "spo2": 91,
+    "spo2_first_said": 97,
+    "glucose": 112,
+    "eta_minutes": 9
+  },
+  "facts": [
+    "bee sting",
+    "swollen face",
+    "difficulty breathing",
+    "awake",
+    "talking",
+    "asthma",
+    "penicillin allergy",
+    "oxygen given",
+    "IV line NOT placed"
+  ],
+  "test_settings_fixed_before_recording": "IndicConformer Tamil, pieces of 12 s, prototype/spellings.py sha256 a3d6aab7b5e4835d86f662ce79e6b74e423c96c3ecacec695dc2c4dec4958a5c"
+}

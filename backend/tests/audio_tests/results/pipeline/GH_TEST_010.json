@@ -1,0 +1,785 @@
+{
+  "id": "HD-CC48536462",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-17T07:18:25.841928+00:00",
+  "updated_at": "2026-12-17T07:18:25.841928+00:00",
+  "transcript": {
+    "file_name": "GH_TEST_010.webm",
+    "text": "ஃபிஃப்டி டூ இயர்ஸ் ஒரு மேன் வந்து படிக்கட்டிலிருந்து விழுந்துட்டாரு முப்பது நிமிஷத்துக்கு முன்னாடி அவரோட ரைட் வந்து உடைஞ்சிருக்கு அவர் வாமிட்டு எடுத்திருக்காரு அவர் வந்து அவருக்கு எந்த டிரஸ் கிடையாது அவர் இப்போ வந்து முடிச்சிருந்தா இருக்காரு பேசிட்டு தான் இருக்காரு அவரோட வாட்டி வந்து ஒன் சிக்ஸ்டி நைன்டி ஃபைவ் எஸ்பி டூ தொண்ணூத்தி அஞ்சு சுகர் வந்து இருநூத்தி பத்து பல்ஸ் வந்து நூத்தி ரெண்டு இல்ல இல்ல சாரி நூத்தி எட்டு அவருக்கு இப்போ பேண்டேஜ் போட்டாச்சு பதினஞ்சு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துடுவோம",
+    "english_text": "A man who was 52 years old fell down from his bed 30 minutes ago. His right arm... He has taken a vomit. He is diabetic. He has no drug allergies. He is full now. He is talking. His vitals are BP. 160 by 95, SPO2 95, Sugar 210, Pulse 102, oh no sorry, He is now under bandage and will come to the hospital in 15 minutes.",
+    "second_listen_ms": 10094,
+    "language": "ta",
+    "language_probability": 0.986,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 10.42,
+        "end": 21.76,
+        "text": "ஃபிஃப்டி டூ இயர்ஸ் ஒரு மேன் வந்து படிக்கட்டிலிருந்து விழுந்துட்டாரு முப்பது நிமிஷத்துக்கு முன்னாடி அவரோட ரைட் வந்து",
+        "avg_logprob": -0.044,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.23,
+        "words": [
+          {
+            "text": "ஃபிஃப்டி",
+            "start": 10.42,
+            "end": 10.94,
+            "probability": 0.954
+          },
+          {
+            "text": "டூ",
+            "start": 10.94,
+            "end": 11.66,
+            "probability": 0.998
+          },
+          {
+            "text": "இயர்ஸ்",
+            "start": 11.66,
+            "end": 12.28,
+            "probability": 0.979
+          },
+          {
+            "text": "ஒரு",
+            "start": 12.28,
+            "end": 12.8,
+            "probability": 0.764
+          },
+          {
+            "text": "மேன்",
+            "start": 12.8,
+            "end": 13.26,
+            "probability": 0.993
+          },
+          {
+            "text": "வந்து",
+            "start": 13.26,
+            "end": 14.8,
+            "probability": 1.0
+          },
+          {
+            "text": "படிக்கட்டிலிருந்து",
+            "start": 14.8,
+            "end": 15.74,
+            "probability": 0.968
+          },
+          {
+            "text": "விழுந்துட்டாரு",
+            "start": 15.74,
+            "end": 17.2,
+            "probability": 0.935
+          },
+          {
+            "text": "முப்பது",
+            "start": 17.2,
+            "end": 17.64,
+            "probability": 1.0
+          },
+          {
+            "text": "நிமிஷத்துக்கு",
+            "start": 17.64,
+            "end": 18.14,
+            "probability": 1.0
+          },
+          {
+            "text": "முன்னாடி",
+            "start": 18.14,
+            "end": 19.8,
+            "probability": 1.0
+          },
+          {
+            "text": "அவரோட",
+            "start": 19.8,
+            "end": 20.46,
+            "probability": 0.999
+          },
+          {
+            "text": "ரைட்",
+            "start": 20.46,
+            "end": 21.24,
+            "probability": 0.978
+          },
+          {
+            "text": "வந்து",
+            "start": 21.24,
+            "end": 21.76,
+            "probability": 0.872
+          }
+        ]
+      },
+      {
+        "start": 22.23,
+        "end": 27.21,
+        "text": "உடைஞ்சிருக்கு அவர் வாமிட்டு எடுத்திருக்காரு",
+        "avg_logprob": -0.067,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.52,
+        "words": [
+          {
+            "text": "உடைஞ்சிருக்கு",
+            "start": 22.23,
+            "end": 24.85,
+            "probability": 0.935
+          },
+          {
+            "text": "அவர்",
+            "start": 24.85,
+            "end": 25.45,
+            "probability": 0.99
+          },
+          {
+            "text": "வாமிட்டு",
+            "start": 25.45,
+            "end": 25.93,
+            "probability": 0.909
+          },
+          {
+            "text": "எடுத்திருக்காரு",
+            "start": 25.93,
+            "end": 27.21,
+            "probability": 0.962
+          }
+        ]
+      },
+      {
+        "start": 28.98,
+        "end": 40.5,
+        "text": "அவர் வந்து அவருக்கு எந்த டிரஸ் கிடையாது அவர் இப்போ வந்து முடிச்சிருந்தா இருக்காரு பேசிட்டு தான் இருக்காரு அவரோட வாட்டி வந்து",
+        "avg_logprob": -0.117,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.39,
+        "words": [
+          {
+            "text": "அவர்",
+            "start": 28.98,
+            "end": 29.8,
+            "probability": 0.997
+          },
+          {
+            "text": "வந்து",
+            "start": 29.8,
+            "end": 30.72,
+            "probability": 1.0
+          },
+          {
+            "text": "அவருக்கு",
+            "start": 30.72,
+            "end": 31.68,
+            "probability": 0.97
+          },
+          {
+            "text": "எந்த",
+            "start": 31.68,
+            "end": 32.08,
+            "probability": 1.0
+          },
+          {
+            "text": "டிரஸ்",
+            "start": 32.08,
+            "end": 32.58,
+            "probability": 0.832
+          },
+          {
+            "text": "கிடையாது",
+            "start": 32.58,
+            "end": 33.92,
+            "probability": 0.996
+          },
+          {
+            "text": "அவர்",
+            "start": 33.92,
+            "end": 34.44,
+            "probability": 0.996
+          },
+          {
+            "text": "இப்போ",
+            "start": 34.44,
+            "end": 34.74,
+            "probability": 0.918
+          },
+          {
+            "text": "வந்து",
+            "start": 34.74,
+            "end": 35.9,
+            "probability": 0.981
+          },
+          {
+            "text": "முடிச்சிருந்தா",
+            "start": 35.9,
+            "end": 36.5,
+            "probability": 0.852
+          },
+          {
+            "text": "இருக்காரு",
+            "start": 36.5,
+            "end": 37.06,
+            "probability": 0.929
+          },
+          {
+            "text": "பேசிட்டு",
+            "start": 37.06,
+            "end": 37.66,
+            "probability": 0.994
+          },
+          {
+            "text": "தான்",
+            "start": 37.66,
+            "end": 37.78,
+            "probability": 0.968
+          },
+          {
+            "text": "இருக்காரு",
+            "start": 37.78,
+            "end": 38.8,
+            "probability": 0.996
+          },
+          {
+            "text": "அவரோட",
+            "start": 38.8,
+            "end": 39.2,
+            "probability": 0.99
+          },
+          {
+            "text": "வாட்டி",
+            "start": 39.2,
+            "end": 39.72,
+            "probability": 0.731
+          },
+          {
+            "text": "வந்து",
+            "start": 39.72,
+            "end": 40.5,
+            "probability": 0.828
+          }
+        ]
+      },
+      {
+        "start": 41.14,
+        "end": 53.02,
+        "text": "ஒன் சிக்ஸ்டி நைன்டி ஃபைவ் எஸ்பி டூ தொண்ணூத்தி அஞ்சு சுகர் வந்து இருநூத்தி பத்து பல்ஸ் வந்து நூத்தி ரெண்டு இல்ல இல்ல சாரி",
+        "avg_logprob": -0.026,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.19,
+        "words": [
+          {
+            "text": "ஒன்",
+            "start": 41.14,
+            "end": 41.6,
+            "probability": 1.0
+          },
+          {
+            "text": "சிக்ஸ்டி",
+            "start": 41.6,
+            "end": 42.06,
+            "probability": 0.993
+          },
+          {
+            "text": "நைன்டி",
+            "start": 42.06,
+            "end": 42.7,
+            "probability": 0.965
+          },
+          {
+            "text": "ஃபைவ்",
+            "start": 42.7,
+            "end": 43.58,
+            "probability": 0.997
+          },
+          {
+            "text": "எஸ்பி",
+            "start": 43.58,
+            "end": 44.08,
+            "probability": 0.919
+          },
+          {
+            "text": "டூ",
+            "start": 44.08,
+            "end": 44.5,
+            "probability": 0.872
+          },
+          {
+            "text": "தொண்ணூத்தி",
+            "start": 44.5,
+            "end": 45.06,
+            "probability": 0.996
+          },
+          {
+            "text": "அஞ்சு",
+            "start": 45.06,
+            "end": 46.34,
+            "probability": 0.995
+          },
+          {
+            "text": "சுகர்",
+            "start": 46.34,
+            "end": 46.92,
+            "probability": 0.987
+          },
+          {
+            "text": "வந்து",
+            "start": 46.92,
+            "end": 48.06,
+            "probability": 1.0
+          },
+          {
+            "text": "இருநூத்தி",
+            "start": 48.06,
+            "end": 48.58,
+            "probability": 0.979
+          },
+          {
+            "text": "பத்து",
+            "start": 48.58,
+            "end": 49.8,
+            "probability": 1.0
+          },
+          {
+            "text": "பல்ஸ்",
+            "start": 49.8,
+            "end": 50.3,
+            "probability": 0.99
+          },
+          {
+            "text": "வந்து",
+            "start": 50.3,
+            "end": 51.08,
+            "probability": 1.0
+          },
+          {
+            "text": "நூத்தி",
+            "start": 51.08,
+            "end": 51.42,
+            "probability": 0.997
+          },
+          {
+            "text": "ரெண்டு",
+            "start": 51.42,
+            "end": 52.1,
+            "probability": 0.999
+          },
+          {
+            "text": "இல்ல",
+            "start": 52.1,
+            "end": 52.42,
+            "probability": 0.997
+          },
+          {
+            "text": "இல்ல",
+            "start": 52.42,
+            "end": 52.62,
+            "probability": 0.858
+          },
+          {
+            "text": "சாரி",
+            "start": 52.62,
+            "end": 53.02,
+            "probability": 0.893
+          }
+        ]
+      },
+      {
+        "start": 53.3,
+        "end": 61.28,
+        "text": "நூத்தி எட்டு அவருக்கு இப்போ பேண்டேஜ் போட்டாச்சு பதினஞ்சு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துடுவோம",
+        "avg_logprob": -0.018,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.94,
+        "words": [
+          {
+            "text": "நூத்தி",
+            "start": 53.3,
+            "end": 53.98,
+            "probability": 0.997
+          },
+          {
+            "text": "எட்டு",
+            "start": 53.98,
+            "end": 55.44,
+            "probability": 1.0
+          },
+          {
+            "text": "அவருக்கு",
+            "start": 55.44,
+            "end": 55.88,
+            "probability": 1.0
+          },
+          {
+            "text": "இப்போ",
+            "start": 55.88,
+            "end": 56.18,
+            "probability": 0.944
+          },
+          {
+            "text": "பேண்டேஜ்",
+            "start": 56.18,
+            "end": 56.62,
+            "probability": 0.993
+          },
+          {
+            "text": "போட்டாச்சு",
+            "start": 56.62,
+            "end": 58.5,
+            "probability": 0.994
+          },
+          {
+            "text": "பதினஞ்சு",
+            "start": 58.5,
+            "end": 59.44,
+            "probability": 0.955
+          },
+          {
+            "text": "நிமிஷத்துல",
+            "start": 59.44,
+            "end": 60.0,
+            "probability": 0.999
+          },
+          {
+            "text": "ஹாஸ்பிடலுக்கு",
+            "start": 60.0,
+            "end": 60.66,
+            "probability": 0.999
+          },
+          {
+            "text": "வந்துடுவோம",
+            "start": 60.66,
+            "end": 61.28,
+            "probability": 0.957
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [],
+    "warnings": [],
+    "audio_duration_sec": 62.53,
+    "preprocess_ms": 386,
+    "asr_ms": 85378,
+    "real_time_factor": 1.37,
+    "model": "itsskofficial/livewhisper-ta-medium",
+    "compute_type": "float16",
+    "device": "mps",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": 52,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "patient.sex": {
+      "value": "male",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_pressure": {
+      "value": "160/95",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "vitals.pulse": {
+      "value": 108,
+      "status": "uncertain",
+      "corrected_from": [
+        102
+      ],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Corrected while speaking. Please confirm."
+    },
+    "vitals.respiratory_rate": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.spo2": {
+      "value": 95,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_glucose": {
+      "value": 210,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.gcs": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": 15,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "symptom_onset": {
+      "value": "30 minutes ago",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "chief_complaint": {
+      "value": "fell down",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "vitals.consciousness": {
+      "value": "talking",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "symptoms": {
+      "value": [
+        "vomit",
+        "fall down",
+        "broken bone: right"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "medical_history": {
+      "value": [
+        "diabetic"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "allergies": {
+      "value": [
+        "none"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "interventions": {
+      "value": [
+        "bandage"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    }
+  },
+  "needs_review": [
+    "patient.age",
+    "patient.sex",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.spo2",
+    "vitals.blood_glucose",
+    "eta_minutes",
+    "symptom_onset",
+    "chief_complaint",
+    "vitals.consciousness",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "interventions"
+  ],
+  "missing_fields": [
+    "vitals.respiratory_rate"
+  ],
+  "notes": [
+    "He is diabetic",
+    "He is now under bandage"
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "52 years [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "male [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "30 minutes ago [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "15 minutes [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "fell down [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "vomit, fall down, broken bone: right [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "diabetic [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "none known [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "160/95 mmHg [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "108 per minute [PLEASE CONFIRM] (corrected from 102 per minute)",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "not stated",
+            "status": "missing"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "95% [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "210 mg/dL [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "talking [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "bandage [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: 52 years [PLEASE CONFIRM]\n  Sex: male [PLEASE CONFIRM]\n\nT: Time\n  Started: 30 minutes ago [PLEASE CONFIRM]\n  Arriving in: 15 minutes [PLEASE CONFIRM]\n\nM: Mechanism or complaint\n  Main problem: fell down [PLEASE CONFIRM]\n\nI: Injuries and relevant information\n  Symptoms: vomit, fall down, broken bone: right [PLEASE CONFIRM]\n  History: diabetic [PLEASE CONFIRM]\n  Allergies: none known [PLEASE CONFIRM]\n\nS: Signs\n  Blood pressure: 160/95 mmHg [PLEASE CONFIRM]\n  Pulse: 108 per minute [PLEASE CONFIRM] (corrected from 102 per minute)\n  Breathing rate: not stated\n  SpO2: 95% [PLEASE CONFIRM]\n  Blood glucose: 210 mg/dL [PLEASE CONFIRM]\n  Consciousness: talking [PLEASE CONFIRM]\n\nT: Treatment\n  Given: bandage [PLEASE CONFIRM]"
+  },
+  "timings": {
+    "preprocess_ms": 386,
+    "asr_ms": 95472,
+    "llm_ms": 5619,
+    "validation_ms": 25,
+    "report_ms": 0,
+    "total_ms": 101657,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper itsskofficial/livewhisper-ta-medium",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2284,
+  "confirmed_at": null,
+  "case_id": null
+}

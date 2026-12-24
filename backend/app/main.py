@@ -24,7 +24,7 @@ import httpx
 from pydantic import BaseModel, Field
 
 from app import ai_status, sms_gateway
-from app.asr import ASRError, local_asr_available, local_asr_status, local_asr_wav_only, transcribe_audio
+from app.asr import ASRError, NO_AUDIO_MARKER, local_asr_available, local_asr_status, local_asr_wav_only, transcribe_audio
 from app.config import get_settings
 from app import conversation as convo
 from app.copilot import attender_language, llm_available
@@ -45,6 +45,8 @@ from app.db import (
     set_suggestion_status,
 )
 from app.extract import ExtractionError, warm_up_local_llm
+from app.local_ai_api import router as local_ai_router
+from app.services.asr_service import local_pipeline_ready
 from app.pipeline import (
     EmptyHandoverError,
     apply_vitals_patch,
@@ -254,6 +256,7 @@ async def require_signed_in_portal(request: Request, call_next):
         request.method == "OPTIONS"
         or not path.startswith("/api/")
         or path.startswith("/api/sms/webhook")
+        or path == "/api/health"  # says only which local AI parts are ready
     ):
         return await call_next(request)
 
@@ -274,6 +277,9 @@ async def require_signed_in_portal(request: Request, call_next):
     return await call_next(request)
 
 
+app.include_router(local_ai_router)
+
+
 @app.get("/health")
 def health() -> dict[str, Any]:
     s = get_settings()
@@ -291,6 +297,8 @@ def health() -> dict[str, Any]:
         "local_llm": s.local_llm_configured,
         "local_llm_model": s.ollama_model if s.local_llm_configured else None,
         "keyless_fallback": s.keyless_fallback or s.mock_ai_fallback,
+        # When cloud AI fails, new recordings go through this computer's own pipeline and are reviewed first
+        "local_pipeline": local_pipeline_ready(),
         "ai": ai_status.snapshot(),
     }
 
@@ -388,13 +396,20 @@ async def create_handover(
     audio_bytes = await audio.read()
     if not audio_bytes:
         raise HTTPException(status_code=400, detail="Empty audio upload")
+    # A phone that sent only words, no audio, has nothing for the local pipeline to listen to
+    has_audio = not audio_bytes.startswith(NO_AUDIO_MARKER)
     try:
         case = await process_new_handover(
             audio_bytes,
             audio.filename,
             audio.content_type,
             transcript_hint=transcript_hint,
+            cloud_only=has_audio and local_pipeline_ready(),
         )
+    except ai_status.CloudAIFailedError as exc:
+        # No case was created. The EMT screen sees this prefix and gives the same recording to
+        # /api/handover/process, where the paramedic reviews it before it can be sent.
+        raise HTTPException(status_code=503, detail=f"LOCAL_REVIEW_NEEDED: cloud AI failed ({str(exc)[:300]})") from exc
     except EmptyHandoverError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     except (ASRError, ExtractionError) as exc:

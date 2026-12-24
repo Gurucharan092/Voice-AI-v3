@@ -1,0 +1,308 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1429,
+  "offline": true,
+  "startedAt": 124560.87999999523,
+  "stoppedAt": 208608.75499999523,
+  "audio_sec": 83.7,
+  "firstAfterStopMs": 4510,
+  "firstWorkMs": 51558,
+  "first": "வணக்கம் எமர்ஜென்சி டிபார்ட்மெண்ட் எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் இருபது நிமிஷம் முன்னாடி ஆஃபீஸில் வேலை செய்யும்போது திடீர்னு வலிப்பு வந்திருக்கு முன்னாடி எப்பிலெப்சி ஹிஸ்ட்ரி இருக்கு ஆனால் ரெகுலராக மாத்திர சாப்பிடமா விட்டுட்டாரு எந்த மருந்துக்கும் அலர்ஜி இல்லை இப்போது மயக்கத்தில் இருந்து கொஞ்சம் முழிச்சிருக்காரு ஆனால் ரொம்ப சோர்வாக இருக்கார் குறள் கொடுத்தா கன்று துறக்குறாரு பல்ஸ் நூற்றி பதினாலு பிபி நூற்றி முப்பத்தி ரெண்டு பை எண்பத்தி ஆறு ஸ்போ டூ தொண்ணூற்றி நாலு பர்சன்ட் சுகர் என்பது ஐவி லைன் போட்டுட்டோம் ஆக்சிஜன் ஸ்டார்ட் பண்ணியிருக்கோம் இன்னும் பதினாலு நிமிஷத்தில் வந்துடுவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        32
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        14
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "132/86"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        114
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        94
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        80
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Guessed, not clearly heard: Unconscious or fainted. Check, then tap \"Looks right\".",
+      "ask": true,
+      "words": [
+        "Seizure",
+        "Unconscious or fainted"
+      ],
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Unconscious or fainted"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "seizure"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Seizure"
+      ],
+      "info": "",
+      "suggested": [
+        "Seizure"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "epilepsy"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Epilepsy"
+      ],
+      "info": "",
+      "suggested": [
+        "Epilepsy"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "awake",
+        "alert"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Alert and talking"
+      ],
+      "info": "",
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "IV line",
+        "oxygen",
+        "iv line"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "IV line",
+        "Oxygen"
+      ],
+      "info": "",
+      "suggested": [
+        "IV line",
+        "Oxygen"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "patient.age",
+      "question": "நோயாளிக்கு வயசு என்ன?",
+      "heard": "ரெண்டு வயசு",
+      "result": {
+        "heard": "ரெண்டு வயசு",
+        "options": [
+          2
+        ],
+        "note": "Unusual value. Please check it was heard right.",
+        "ask": true
+      },
+      "ms": 8633
+    },
+    {
+      "name": "patient.sex",
+      "question": "ஆணா பெண்ணா?",
+      "heard": "ஆன் படின்ட்",
+      "result": {
+        "heard": "ஆன் படின்ட்"
+      },
+      "ms": 9425
+    },
+    {
+      "name": "chief_complaint",
+      "question": "முக்கிய பிரச்சனை என்ன?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "chief_complaint",
+      "question": "முக்கிய பிரச்சனை என்ன?",
+      "heard": "திடீர்ன்னு வலிப்பு வந்திருக்கு",
+      "result": {
+        "heard": "திடீர்ன்னு வலிப்பு வந்திருக்கு"
+      },
+      "filled": [
+        "Unconscious or fainted"
+      ],
+      "ms": 11572
+    },
+    {
+      "name": "patient.age",
+      "question": "நோயாளிக்கு வயசு என்ன?",
+      "heard": "முப்பத்தி ரெண்டு",
+      "result": {
+        "heard": "முப்பத்தி ரெண்டு",
+        "options": [
+          32
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        32
+      ],
+      "ms": 51648
+    }
+  ],
+  "voice": "Tamil India (ta_IN), offline",
+  "second": "வணக்கம் எமெர்ஜென்சி டிபார்ட்மெண்ட் எமெர்ஜென்சி அம்புலன்ஸ் ல இருந்து பேசறோம் ஒரு முப்பத்தி ரெண்டு வயசு ஆண் படின்ட் கூட்டிட்டு வரோம் இருபது நிமிஷம் முன்னாடி ஆஃபிஸ்ல வேலை செய்யும்போது திடீர்ன்னு வலிப்பு வந்திருக்கு முன்னாடி எபிலெப்சி ஹிஸ்ட்ரி இருக்கு ஆனா ரெகுலரா மாத்திரை சாப்பிட மா விட்டுட்டாரு எந்த மருந்துக்கும் அலர்ஜி இல்லை இப்போ மயக்கத்துல இருந்து கொஞ்சம் முழிச்சு இருக்காரு ஆனா ரொம்ப சோர்வா இருக்காரு குரல் கொடுத்தா கண்ணு துறக்குறாரு புல்ஸ் நூற்றி பதினாலு ப்ப நூற்றி முப்பத்தி ரெண்டு பி எண்பத்தி ஆறு ஸ்போ டூ தொண்ணூற்றி நாலு பர்சன்ட் சுகர் என்பது ஐவி லைன் போட்டுட்டோம் ஆக்ஸிஜன் ஸ்டார்ட் பண்ணியிருக்கோம் இன்னும் பதினாலு நிமிஷத்தில் வந்துருவோம்",
+  "secondMs": 97055,
+  "readBack": [],
+  "confirmed": "tap",
+  "decided": {
+    "chief_complaint": [
+      "Unconscious or fainted"
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "eta_minutes": [
+      14
+    ],
+    "symptoms": [
+      "Seizure"
+    ],
+    "medical_history": [
+      "Epilepsy"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "132/86"
+    ],
+    "vitals.pulse": [
+      114
+    ],
+    "vitals.spo2": [
+      94
+    ],
+    "vitals.blood_glucose": [
+      88
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "IV line",
+      "Oxygen"
+    ],
+    "patient.age": [
+      32
+    ]
+  },
+  "filled_by_voice": [
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.spo2",
+    "vitals.consciousness",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "chief_complaint": "திடீர்ன்னு வலிப்பு வந்திருக்கு",
+    "patient.age": "முப்பத்தி ரெண்டு"
+  }
+}

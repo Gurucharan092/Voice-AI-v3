@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
   CheckCircle2,
@@ -20,6 +21,7 @@ import {
   PIPELINE_TIMEOUT_MS,
   applyPipelineTimeoutFor,
   RequestTimeoutError,
+  serverIsOnThisComputer,
   submitTextHandover,
   uploadEnrouteUpdate,
   uploadFollowupAnswer,
@@ -28,6 +30,7 @@ import {
 } from '../lib/api';
 import { currentSpeechGen, detectRecorderFormat, speakPrompt, speakText, stopSpeaking, unlockAudio } from '../lib/audio';
 import { buildSmsHref, encodeSmsPacket, erSmsNumberConfigured } from '../lib/sms';
+import { passRecording } from '../lib/localHandover';
 import { isWav, maybeWav } from '../lib/wav';
 import { buildDeviceCase, DEVICE_PARSER, devicePacket, isAffirmative, rescoreDeviceCase } from '../lib/edge';
 import { deliver, flushOutbox, outboxItems, queueHandover } from '../lib/edge/outbox';
@@ -73,9 +76,14 @@ function formatElapsed(totalSec: number): string {
   return `${m}:${s.toString().padStart(2, '0')}`;
 }
 
+/** False when the phone sent only its own transcript and recorded no sound (Android). */
+const mediaRecorded = (blob: Blob) => blob.size > NO_AUDIO_MARKER.length;
+
 type SpeechLang = 'en-IN' | 'ta-IN' | 'hi-IN';
 
 export default function EmtPage() {
+  const navigate = useNavigate();
+  const sentCaseId = (useLocation().state as { caseId?: string } | null)?.caseId;
   const [activeCase, setActiveCase] = useState<CasePayload | null>(null);
   const [health, setHealth] = useState<HealthStatus | null>(null);
   // Remembered: the paramedic picks the language they speak once, not on every shift
@@ -215,6 +223,18 @@ export default function EmtPage() {
       // Ignore transient refresh failure
     }
   }, []);
+
+  // Back from the local review screen: carry on with the case that was just sent (chat, bay ready)
+  useEffect(() => {
+    if (!sentCaseId) return;
+    fetchCase(sentCaseId)
+      .then((c) => {
+        setActiveCase(c);
+        setPendingFollowup(null);
+        setStatusNote(`Sent to the hospital as ${c.id}`);
+      })
+      .catch(() => setStatusNote(`${sentCaseId} was sent, but could not be opened here. The hospital has it.`));
+  }, [sentCaseId]);
 
   const wsConnected = useCaseSocket<{ case_id?: string; bay_number?: string; case?: CasePayload }>(
     activeCase && activeCase.llm_provider !== DEVICE_PARSER ? `/ws/emt/${activeCase.id}` : null,
@@ -360,6 +380,16 @@ export default function EmtPage() {
     [triggerOfflineSms, confirmOnDevice, speakReadback, sendDeviceCase],
   );
 
+  /** Cloud AI failed: the server's own pipeline reads the same recording and the paramedic reviews it. */
+  const reviewLocally = useCallback(
+    (recording: Blob, ext: string, reason: string) => {
+      stopSpeaking();
+      passRecording({ audio: recording, name: `handover.${ext}`, reason });
+      navigate('/handover');
+    },
+    [navigate],
+  );
+
   const submitAudioBlob = useCallback(
     async (recording: Blob, recordingExt: string, intent: RecordIntent, transcriptHint: string) => {
       let blob = recording;
@@ -368,6 +398,14 @@ export default function EmtPage() {
       const followup = pendingFollowupRef.current;
 
       if (!navigator.onLine) {
+        // No internet, but a server on this same computer can still be reached
+        const server = intent === 'initial' && mediaRecorded(recording) && serverIsOnThisComputer()
+          ? await fetchHealth().catch(() => null)
+          : null;
+        if (server?.local_pipeline) {
+          reviewLocally(recording, recordingExt, 'There is no internet');
+          return;
+        }
         await runOnDevice(intent, transcriptHint, 'No data connection');
         return;
       }
@@ -444,6 +482,8 @@ export default function EmtPage() {
           } else {
             await runOnDevice(intent, transcriptHint, 'Server unreachable');
           }
+        } else if (err instanceof Error && err.message.startsWith('LOCAL_REVIEW_NEEDED')) {
+          reviewLocally(recording, recordingExt, 'Cloud AI is not working');
         } else if (err instanceof Error && err.message.startsWith('DEVICE_TRANSCRIPT_NEEDED')) {
           // Every cloud speech provider failed (bad key, quota, no internet on the server) and this
           // recording had no phone transcript: switch the phone's own speech recognition on.
@@ -461,7 +501,7 @@ export default function EmtPage() {
         }
       }
     },
-    [runOnDevice, refreshCaseState, refreshHealth, speakReadback, speakFollowup],
+    [runOnDevice, reviewLocally, refreshCaseState, refreshHealth, speakReadback, speakFollowup],
   );
 
   const keysWork = Boolean(health?.groq_configured || health?.gemini_configured) && health?.ai?.mode !== 'fallback';
@@ -471,6 +511,8 @@ export default function EmtPage() {
   // Cloud keys down and the server's Whisper cannot decode webm: record straight to WAV uploads
   wavUploadRef.current = Boolean(health?.local_asr_wav_only) && !keysWork;
   const useDeviceSpeech = !serverTranscribes || deviceAsrForced || !isOnline;
+  // New handovers do not need the phone's speech recognition when the server's own pipeline takes over
+  const localPipeline = Boolean(health?.local_pipeline) && (isOnline || serverIsOnThisComputer());
   const isDeviceCase = activeCase?.llm_provider === DEVICE_PARSER;
 
   const startRecording = useCallback(
@@ -482,11 +524,12 @@ export default function EmtPage() {
       // The phone's own speech recognition runs only when the server cannot transcribe: no key, a
       // key that is not working (revoked, out of quota), or no data. While cloud or local Whisper
       // works it stays off (in local-AI mode that also keeps audio on the machine).
-      const SpeechCtor = !useDeviceSpeech
+      const phoneListens = useDeviceSpeech && !(intent === 'initial' && localPipeline);
+      const SpeechCtor = !phoneListens
         ? undefined
         : (window as unknown as { SpeechRecognition?: new () => SpeechRecLike }).SpeechRecognition ||
           (window as unknown as { webkitSpeechRecognition?: new () => SpeechRecLike }).webkitSpeechRecognition;
-      if (useDeviceSpeech && !SpeechCtor) {
+      if (phoneListens && !SpeechCtor) {
         setStatusNote('This browser has no speech recognition (use Chrome or Edge), so type the handover below.');
       }
       // Android: recognition and recording cannot share the microphone, so only recognise
@@ -658,7 +701,7 @@ export default function EmtPage() {
         setStatusNote('Microphone permission denied or unavailable.');
       }
     },
-    [useDeviceSpeech, onDeviceSpeech, speechLang, status, stopTracks, submitAudioBlob],
+    [useDeviceSpeech, localPipeline, onDeviceSpeech, speechLang, status, stopTracks, submitAudioBlob],
   );
 
   /**
@@ -822,6 +865,8 @@ export default function EmtPage() {
   const offlineNow = !isOnline || status === 'offline';
   const keysBroken = Boolean(health) && !usingLocalBrowserMode && !usingLocalAi && (health?.ai?.mode === 'fallback' || deviceAsrForced);
   const showFallback = offlineNow || keysBroken;
+  // With a case open, follow-ups and updates still use the phone's speech, so the older panel is right then
+  const localFallback = !activeCase && localPipeline && (showFallback || Boolean(usingLocalBrowserMode));
   const KEY_STATE_TEXT: Record<string, string> = {
     invalid_key: 'key rejected',
     quota: 'out of quota',
@@ -916,6 +961,17 @@ export default function EmtPage() {
           <SignOutButton />
         </div>
       </header>
+      <a href="/handover" className="mt-3 block rounded-xl border border-amber-400/50 px-3 py-2.5 text-center text-sm font-semibold text-amber-300">
+        Local handover: record, review, confirm, send
+      </a>
+
+      {localFallback && (
+        <div role="status" className="mt-3 rounded-xl bg-orange-500/10 border border-orange-500/50 px-3 py-2 text-sm text-orange-100">
+          <strong>{offlineNow ? 'No internet.' : 'Cloud AI is not working.'}</strong>{' '}
+          {!offlineNow && keyProblems ? `${keyProblems}. ` : ''}
+          Record as usual: local AI reads it, and you check it before it is sent.
+        </div>
+      )}
 
       {usingLocalAi && (
         <div className="mt-3 rounded-xl bg-violet-500/10 border border-violet-500/40 px-3 py-2 text-xs text-violet-200">
@@ -925,7 +981,7 @@ export default function EmtPage() {
         </div>
       )}
 
-      {showFallback && (
+      {showFallback && !localFallback && (
         <div className="mt-3 rounded-xl bg-orange-500/10 border border-orange-500/50 px-3 py-2 text-xs text-orange-100 space-y-2">
           <div>
             <strong>On-device fallback active</strong>{' '}
@@ -981,7 +1037,7 @@ export default function EmtPage() {
         </div>
       )}
 
-      {usingLocalBrowserMode && !offlineNow && (
+      {usingLocalBrowserMode && !offlineNow && !localFallback && (
         <div className="mt-3 rounded-xl bg-sky-500/10 border border-sky-500/40 px-3 py-2 text-xs text-sky-200 space-y-2">
           <div>
             <strong>API key not set</strong> (<code>GROQ_API_KEY</code> / <code>GEMINI_API_KEY</code>): your browser

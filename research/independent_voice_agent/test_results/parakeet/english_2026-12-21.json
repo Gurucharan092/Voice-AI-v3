@@ -1,0 +1,27 @@
+{
+ "en_001_chest": {
+  "text": "Hello emergency. This is the ambulance crerouw with a pre arrival handover. We are bringing in a fifty seven year old man with severe chest pain. It started about forty minutes ago. While he was climbing the stairs at home, the pain is spreading his left arm and jw. He's sweating is a known diabetic with no known drug allergies, is hert and talking to us. Bood pressure is one hundred forty six or eighty four, pulse is one on six, respiratory rate is twenty two, SPO two is ninety three percentage on room hair. Bood glucose is one hundred eighty six. CCG is showing ST elevation. We are given him a three hundred milligrams of aspirin, put in an IV line. We should reach you in about nine minutes",
+  "audio_sec": 55.9,
+  "seconds": 1.5
+ },
+ "en_asthma": {
+  "text": "Hi emergency. We are bringing a woman of thirty four years old. She is havinga She had an asthma attack which started twenty five minutes ago. She is very breathless and she has had asthma since childhood. She allergic to penicillin, BP is one hundred eighty eight, one hundred twenty eight over seenty six, Baching rate is thirty SPO two eighty nine. She is awake and talking. Pulse is one hundred ten. o sorry, it is one eighteen. We have given an nebilizer and oxygen and we will be arriving to the hospital in twelve minutes",
+  "audio_sec": 47.8,
+  "seconds": 1.0
+ },
+ "en_ladder": {
+  "text": "A man sixty one years old, he fell from a ladder fifteen minutes ago. hisis right arm is broken with a cut on his head. He has no allergies. He takes blood pressure tablets. BP is one ty two over ninety four Pulsees ninety six breathing date is eighteen SO two ninety seven. He is in a confused state. We have put a splint on his arm and a bandage on his head. We willll be arriving in seven minutes",
+  "audio_sec": 36.0,
+  "seconds": 0.8
+ },
+ "en_stroke": {
+  "text": "Hello emergency. This is an ambulance gw with a pre arrival handover. We are bring in a sixty eight year old female with a suspected stroke. Symptoms started thirty five minutes ago She has left sided facial droop, slurred speech bsidide weakness. She has a history of hypertension and no known allergies. She has no drug allergies. She is drrousy with GCS of thirteen. Vitals are BP one hundred seventy eight by ninety six pulse eighty eight respiratory rate eighteen. SPO two ninety six percent and blood glucose one hundred one two. We have placed two IV lines and our estimated time of arrival to the hospital is seven minutes",
+  "audio_sec": 53.6,
+  "seconds": 1.1
+ },
+ "en_chest_not_given": {
+  "text": "fifty two year old man with chest pain, BP one hundred fifty over ninety Pulse ninety six oxygen started, aspirin was not given, we will reach the hospital in another ten minutes",
+  "audio_sec": 18.4,
+  "seconds": 0.4
+ }
+}

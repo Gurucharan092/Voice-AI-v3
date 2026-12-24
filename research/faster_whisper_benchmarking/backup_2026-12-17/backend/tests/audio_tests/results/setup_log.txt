@@ -1,0 +1,90 @@
+
+== 1/6 Python packages
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: /Users/gurucharanchandramohan/Desktop/Voice-AI-v2/backend/.venv/bin/python -m pip install --upgrade pip
+
+== 2/6 Project tests
+........................................................................ [ 17%]
+........................................................................ [ 34%]
+........................................................................ [ 51%]
+........................................................................ [ 68%]
+........................................................................ [ 85%]
+..............................................................           [100%]
+422 passed in 4.56s
+
+== 3/6 Speech output (Piper)
+en_US-ljspeech-medium: already downloaded
+en: en_US-ljspeech-medium (ready)
+hi: no voice set up (not available)
+ta: no voice set up (not available)
+first run (loads the voice): 415 ms for 5.87 s of speech -> /Users/gurucharanchandramohan/Desktop/Voice-AI-v2/backend/data/tts/tts-37ff920feeb3.wav
+second run: 146 ms for 5.85 s of speech -> /Users/gurucharanchandramohan/Desktop/Voice-AI-v2/backend/data/tts/tts-3c1976c2350e.wav
+
+== 4/6 Ollama and the language model
+Getting llama3.2:3b. The first time is about 2 GB with no progress shown, so please wait.
+
+== 5/6 Extraction: 12 transcripts through llama3.2:3b
+Model llama3.2:3b, 12 transcripts
+LLM-01    6.0 s  all correct
+LLM-02    4.3 s  all correct
+LLM-03    5.1 s  all correct
+LLM-04    4.3 s  vitals.respiratory_rate: want None, got 94 (left for review); vitals.respiratory_rate: not listed as missing
+LLM-05    4.6 s  all correct
+LLM-06    4.0 s  all correct
+LLM-07    4.5 s  all correct
+LLM-08    5.1 s  all correct
+LLM-09    4.0 s  all correct
+LLM-10    4.7 s  all correct
+LLM-11    4.4 s  all correct
+LLM-12    4.5 s  eta_minutes: not listed as missing
+
+Valid answers:          12/12
+Fields right, model:    88/98
+Fields right, final:    97/98
+Invented values:        model 8, final 1
+Wrong and not flagged:  0
+Corrections, conflicts, missing, text: 30/32
+Median time:            4.5 s
+
+== 6/6 Speech recognition: your recordings (several minutes)
+[2026-12-16 10:18:50.044] [ctranslate2] [thread 1180790] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+Whisper small | CPU INT8 | beam 5 | 4 threads | loaded in 1.2 s
+
+File:       GH_TEST_001.m4a
+Language:   en (61%)
+Time:       7.7 s for 56 s of audio (0.14x real time)
+Transcript: Hello, emergency. This is the ambulance cream with a pre arrival handover. We are bringing in a 57-year-old man with severe chest pain. It started about 40 minutes ago While he was climbing the stairs at home, the pain is spreading to his left arm and jaw. He's sweating a lot He's a known diabetic with no known drug allergies. He's alert and talking to us. Blood pressure is 146 or 84, pulse is 106, respiratory rate is 22, SPO2 is 93% on room hair, blood glucose is 186, CCG is showing ST elevation, we are given him a 300 milligrams of aspirin, put in an IV line, we should reach you in about 9 minutes.
+Check:      with (3s), While (13s), He's (20s), Blood (27s), % (35s)
+Scores:     word error rate 5.0%, numbers 10/10 right
+
+File:       GH_TEST_002.m4a
+Language:   hi (73%)
+Time:       13.8 s for 54 s of audio (0.25x real time)
+Transcript: पेशन्ट एक मैंला है, उमर पच्च्च, पच्च्च साल सास लेई में बहुत तक्लिफ है। ये चालिस मिनित पेले शुरूवा, इंको आस्मा है, किसी दवाई से अलर्जी नहीं है। पेशन्ट खोश में है, दीपी एक सो चालिस भई आसी है। पल्स एक्सो पान्च शास की गती पचीस शुभर एक्सो पचास नेबलोईज़ दे दिया है अवक्सिजन लगाया है अवक्सिजन पर स्पीो तु बनावे पर्संट भुन तेरा मिनेट में पाँंच जाएंगे
+Check:      साल (5s), भुन (47s)
+Scores:     none (no verified transcript yet)
+
+File:       GH_TEST_005.m4a
+Language:   ta (96%)
+Time:       114.0 s for 83 s of audio (1.38x real time)
+Transcript: வணக்கம் அடிப்பி நின்ற ஹதிய வசியக்கர shower அன்பா ஠கள்ihu மூன்று இரவுவாம் இருக்குள் கூட்டிட்டு வரும் அவர்களுடன் கடத்தில் அவர் настолько சாப்டாமல் இருக்கார்கள agile சாப்டாமல் இருந்தாங்கள ஒரு 32 நிமிடமாக மூன்னாடி ரூமாயர், ரூமாயர்ல, நடிப்புள்ளுகம் 46்தான் ஏறந்துப் அய்வி லைன் போட்டு, தேக்ஷ்ட்ரோச் குடுத்துடோம் இன்னும் பதிநார் நிமிஷயத்தில் யார் மேறு செய்துகொண்டு வந்துவோம்.
+Check:      அடிப்பி (1s), நின்ற (1s), ஹதிய (1s), வசியக்கர (2s), shower (2s), அன்பா (2s), ஠கள்ihu (2s), மூன்று (7s), இரவுவாம் (8s), கடத்தில் (14s), அவர் (15s), настолько (16s), agile (19s), நடிப்புள்ளுகம் (68s), யார் (79s), மேறு (79s)
+WARNING:    Whisper was unsure of most words between 0 s and 18 s. Please check that part.
+WARNING:    Speech between 3 s and 7 s was not written down. Please check the recording.
+WARNING:    Speech between 29 s and 32 s was not written down. Please check the recording.
+WARNING:    Speech between 36 s and 49 s was not written down. Please check the recording.
+WARNING:    Speech between 54 s and 60 s was not written down. Please check the recording.
+Scores:     none (no verified transcript yet)
+
+Saved in tests/audio_tests/results/asr
+
+== Summary
+  Python packages: ok
+  Project tests: ok
+  Piper: ok
+  Ollama + llama3.2:3b: ok
+  Extraction check: finished
+  Speech recognition: finished
+
+Saved in backend/tests/audio_tests/results/setup_log.txt

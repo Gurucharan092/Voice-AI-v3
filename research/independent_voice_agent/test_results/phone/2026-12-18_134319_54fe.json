@@ -1,0 +1,8 @@
+{
+  "page": "gpu",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "memory_gb": 8,
+  "cores": 8,
+  "works": false,
+  "error": "WebGPU is in the browser, but it found no usable graphics chip."
+}

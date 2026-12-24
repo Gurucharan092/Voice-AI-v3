@@ -1,0 +1,23 @@
+{
+ "ENG-1": {
+  "audio_sec": 51.6,
+  "ctc": "Hello, Calling from Emergency Ambulance. We are bringing in a fifty one year old male patient. Twenty minutes ago, he developed a severe chest pain and a heavy sweating. He has a history of high blood pressure and diabetes. He has no drug allergies, he is conscious. but visibly anxious. BP is one hundred sixty six over one or two. Pulse is one hundred twelve. sugar is two hundred fifty six. SPO two is ninety one percent. We have given aspirin and started oxygen. We will be arriving to the hospital in twelve minutes",
+  "ctc_sec": 0.8,
+  "tdt": "Hello calling from emergency ambulance. We are bringing in a fifty one year old male patient. Twenty minutes ago he developed a severe chest pain and a heavy sweating. He has a history of high blood pressure and diabetes. He has no drug allergies, he is conscious. but visibly anxious. VP is one hundred sixty six over one or two pulses one hundred twelve, sugar is two hundred fifty six. SPO two is ninety one percent. We have given aspirin and started oxygen. We will be arriving to the hospital in twelve minutes.",
+  "tdt_sec": 0.8
+ },
+ "ENG-2": {
+  "audio_sec": 63.8,
+  "ctc": "Hello Hospital We are bringing in a twenty six year old female patient. Fteen minutes ago she was involved in a bike accident. She has a head injury and is drowsy but opens her eyes when called suspected fracture in her h. term there is no prior medical history and no allergies. BP is one hundred by sorry, BP is one O eight over seventy two pulses one hundred twenty four sugar is one eighteen SPz two is ninety percent neck collar and splint have been applied and the wound is stressed. We will reach the hospital in eight minutes.",
+  "ctc_sec": 0.9,
+  "tdt": "Hello Hospital. We are bringing in twenty six year old female patient. Fifteen minutes ago she was involved in a bike accident. She has a head injury and is drowsy but opens her eyes when called suspected fracture in her. term there is no prior medical history and no allergies BP is one hundred by sorry BP is one One not eight over seventy two pulses one hundred twenty four sugar is one hundred eighteen SPO two is ninety percent neck collar and splint have been applied and the wound is stressed. We will reach the hospital in eight minutes.",
+  "tdt_sec": 0.9
+ },
+ "ENG-3": {
+  "audio_sec": 61.7,
+  "ctc": "Hello emergency Ambulance Speaking. We are bringing in a sixty one sixty nine year old female patient for the past thirty minutes. She had she has been having severe difficulty in breathing and persistent coughing, she has non history of asthma and is allergic to penulin. He is all at though struggling to speak in full sentences. BP is one hundred and forty over. eighty eight puls is one thirty six sugar is one hundred eighty three SPO two is eighty six percent. We have administrated a nabilizer and placed an IV canola. we will be reaching the hospital in fifteen mines. it's",
+  "ctc_sec": 0.9,
+  "tdt": "Hello emergency ambulance speaking We are bringing in a sixty one sixty nine year old female patient for the past thirty minutes she had she has been having severe difficulty in breathing and persistent coughing, she has no history of asthma and is allergic to pencilin he is all at though struggling to speak in full sentences BP is one hundred and forty over eighty eight pulses one thirty six sugar is one hundred and eighty three SPO two is eighty six percent. We have administrated a nabilizer and placed an IV canola we will be reaching the hospital in fifteen minutes. it's",
+  "tdt_sec": 0.9
+ }
+}

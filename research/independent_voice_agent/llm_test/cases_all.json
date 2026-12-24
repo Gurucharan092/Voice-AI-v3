@@ -1,0 +1,779 @@
+{
+ "note": "All-language test for step 4. Right answers are tap-list items, written from what was said; Guru to confirm before results count. Telugu: none yet. 20 Dec: 5 new Hindi cases from Guru's own scripts (hi_new_*). Telugu: 5 cases (te_new_*) from the Telugu speech model, added 20 Dec.",
+ "cases": [
+  {
+   "id": "free_1_asthma",
+   "language": "ta",
+   "source": "Guru's own words on the A55, second listen",
+   "text": "நாங்கள் ஒரு அறுபத்தஞ்சி வயசு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் ஒரு பதினஞ்சு நிமிஷம் முன்னாடி மூச்சு விட ரொம்ப கஷ்டமாக இருக்காங்க இருக்குன்னு கூப்பிட்டு கூப்பிட்டாங்க அது வரைக்கும் நார்மலாக தான் இருந்தாங்க அவங்களுக்கு ஆஸ்மா ஹிஸ்ட்ரி இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ கொஞ்சம் மயக்கமாக இருக்காங்க ஆனால் கூப் கூப்பிட்டா ரெஸ்பான்ட் பண்ணுறாங்க வைட்டில்ஸ் வந்து பிபி நூற்றி நாற்பது பை தொண்ணூறு பல்ஸ் நூற்றி இருபது சாரி நூற்றி இருபத்தஞ்சு எஸ்பிஓ டு எண்பத்தி எட்டு பர்சன்ட் அப்புறம் சுகர் நூற்றி முப்பது நாங்கள் ஆக்சிஜன் மாஸ்க் போட்டிருக்கோம் ஒரு நெபிலைஸர் கொடுத்துருக்கோம் இன்னும் எட்டு நிமிஷத்தில் ஹாஸ்பிட்டல் ரீச் ஆகிடுவோம்",
+   "right": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ],
+    "also": {
+     "symptoms": [
+      "Dizzy or fainting"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "free_2_abdomen",
+   "language": "ta",
+   "source": "Guru's own words on the A55, second listen",
+   "text": "நாங்க ஒரு முப்பத்தி ரெண்டு வயசு பெண் படின்ட் கூட்டிகிட்டு வரோம் ஒரு நாற்பது நிமிஷம் முன்னாடி சடனாக வயிறு ரொம்ப வலிக்குதுன்னு சொன்னாங்க அப்புறம் ரெண்டு வாட்டி வாமிட்டிங் எடுத்துட்டு அங்கே அவங்களுக்கு தைராய்டு ப்ராப்ளம் மட்டும் இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ நல்லா சுயநலவோடு பேசிகிட்டு இருக்காங்க ஆனால் வழியாக வழியில் இருக்காங்க வலி இருக்குன்னு சொன்னா சொல்கிறாங்க வாய்டில்ஸ் வந்து பிபி நூற்றி இருபது பை எண்பது பல்ஸ் தொண்ணூற்றி நாலு ஸாரி நூற்றி ஒன்று ஸ்போ டூ தொண்ணூத்தி எட்டு பெர்சென்ட் இருக்கு அப்புறம் சுகர் நூத்தி எழுபது நாங்க ஒரு இவ லீன் போட்டிருக்கோம் பெயிண்ட் காக இன்ஜெக்ஷன் கொடுத்துருக்கோம் இன்னும் பன்னெண்டு நிமிஷத்தில் அங்கே ரீச் ஆகிடுவோம்",
+   "right": {
+    "chief_complaint": [
+     "Abdominal pain"
+    ],
+    "symptoms": [
+     "Vomiting",
+     "Abdominal pain"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV line",
+     "Painkiller (tablet or injection)"
+    ],
+    "also": {
+     "symptoms": [
+      "Pain"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "script_car",
+   "language": "ta",
+   "source": "GH_TEST_014, his mother, heard on the A55",
+   "text": "இருபத்தி நாலு வயசான பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடெண்ட் ஆயிடுச்சு இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முடிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவருக்கு எந்த அலர்ஜியும் இல்லை பிபி எண்பத்தி எட்டு பை ஐம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூற்றி பதினெட்டு சாரி நூற்றி இருபத்தி எட்டு ரெஸ்பிரிட் ரேட் மு முப்பது எஸ்பிஓ டூ தொண்ணூற்றி மூணு பர்சன்ட் சுகர் நூற்றி ஒன்று பேண்டேஜ் போட்டிருக்காங்க பெயிண்ட் கிலர் கொடுக்கல இன்னும் ஏழு நிமிஷத்துக்குள் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+   "right": {
+    "chief_complaint": [
+     "Road accident"
+    ],
+    "symptoms": [
+     "Broken bone",
+     "Bleeding"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Bleeding"
+     ],
+     "symptoms": [
+      "Pain"
+     ]
+    },
+    "not_given": [
+     "Painkiller (tablet or injection)"
+    ]
+   }
+  },
+  {
+   "id": "script_stroke",
+   "language": "ta",
+   "source": "GH_TEST_012, Guru",
+   "text": "ஹெல்லோ ஆம்புலன்ஸ்ல இருந்து பேசுறோம் அறுபத்தி ஏழு வயசு ஒரு மைல படின்ட் அம்பது நிமிஷத்துக்கு முன்னாடி திடீர்னு வலது கை வலது கால் வேக ஆயிடுச்சு பேச்சு குளறுது வாய் ஒரு பக்கமா கோணிருக்கு முழிச்சிட்டு தான் இருக்காரு ஆனா கொஞ்சம் கான்புஸெட் ஆ இருக்காரு அவருக்கு ஹிக் ப்பா இருக்கு சல்பா அலர்ஜி இருக்கு ப்ப வந்து நூத்தி எண்பத்தி ஆறு பி நூத்தி நாலு பல்ஸ் எழுபத்தி எட்டு ஸோரி எண் எண்பத்தி எட்டு ரெஸ்பிரேட்ரி ரேட் வந்து பதினெட்டு எஸ்பிஓ டு நூ தொண்ணூற்றி ஆறு பர்சன்ட் சுகர் நூத்தி முப்பத்தி நாலு இவ் லைன் போட்டாச்சு அஸ்பெரின் குடுக்கல இன்னும் பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+   "right": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Weakness on one side",
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line"
+    ],
+    "also": {
+     "consciousness": [
+      "Alert and talking"
+     ]
+    },
+    "not_given": [
+     "Aspirin"
+    ]
+   }
+  },
+  {
+   "id": "script_bee",
+   "language": "ta",
+   "source": "GH_TEST_013, speaker not confirmed",
+   "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சி நிமிஷத்துக்கு முன்னாடி தேனீ கொத்திடுச்சு முகம் நீங்கிருக்கு மூச்சு விட கஷ்டமாக இருக்கு முழிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு அலர்ஜி இருக்கு ப்பண்ணூத்தி நாலு பி ஐம்பத்தி எட்டு பல்ஸ் நூற்றி முப்பத்தி ரெண்டு ரெஸ்பெரிட்டரி ரேட் இருபத்தி எட்டு எஸ்பிஓ டூ தொண்ணூற்றி நாலு சாரி தொண்ணூற்றி எட்டு பர்சன்ட் சுகர் நூற்றி பன்னெண்டு ஆக்ஸிஜன் போட்டாச்சு சிர் இவ லைன் போடல இன்னும் முப்பது நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+   "right": {
+    "chief_complaint": [
+     "Allergic reaction"
+    ],
+    "symptoms": [
+     "Swelling",
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Breathing difficulty"
+     ]
+    },
+    "not_given": [
+     "IV line"
+    ]
+   }
+  },
+  {
+   "id": "ta_005_low_sugar",
+   "language": "ta",
+   "source": "GH_TEST_005 (Tamil script), phone model IndicConformer",
+   "text": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் ஒரு பேஷண்ட் ஹேண்ட் ஓவர் கொடுக்கணும் நாற்பத்தி மூணு வயசு ஃபீமெயில் பேஷண்ட் க்கு கூட்டிகிட்டு வரோம் அவங்க டயபெட்டிக் இன்சிடென்ட் போட்டுட்டும் சாப்பிடாம இருக்காங்க சாப்பிடாம இருந்தாங்க ஒரு முப்பத்தி ரெண்டு நிமிஷமாக முன்னாடி ரொம்ப செட்டிங் ஆகி செட்டிங்காக இருந்துச்சு மயக்கமாக வந்து உக்காந்தா உட்காந்துட்டாங்க அவங்களுக்கு பென்சிலின் அலர்ஜி இருக்கு பென்சிலின் அலர்ஜி இருக்கு இப்போ கொஞ்சம் கன்ஃப்யூஸ்டாக இருக்காங்க ஆனால் பேசுகிறாங்க பிபி நூற்றி நாலு பைபத்தி ஆறு பல்ஸ் நூற்றி ரெண்டு ரெஸ்பிரேட்டரி ரேட் பத்தொம்பது எஸ்பிஓ டூ தொண்ணூற்றி நாலு பர்சன்ட் ரூமேர் ரூமேரில் ப்ளட் குளுக்கோஸ் நாற்பத்தி ஆறு தான் இருந்துச்சு ஐவிலைன் போட்டு டெஸ்ட்ரோஸ் கொடுத்துட்டோம் இன்னும் பதினாறு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+   "right": {
+    "chief_complaint": [
+     "Low or high sugar"
+    ],
+    "symptoms": [
+     "Sweating",
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line",
+     "Glucose or dextrose"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Unconscious or fainted"
+     ],
+     "consciousness": [
+      "Alert and talking"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "ta_006_bike",
+   "language": "ta",
+   "source": "GH_TEST_006 (Tamil script), phone model IndicConformer",
+   "text": "டுவெண்ட்டி எயிட் இயர்ஸ் ஓல்டு ஒரு மேன் பைக் ஆக்சிடென்ட் ஆகிடுச்சி டுவெண்ட்டி இருபது நிமிஷம் முன்னாடி லெஃப்ட் லேக் வந்து உடஞ்சிடுச்சி அவர் ரொம்ப வழியில் இருக்கார் அவர் முடிச்சின்னு தான் இருக்கார் பே கொஞ்சம் பேசுகிறாரு அவருக்கு எந்த ட்ரக் எலர்ஜிஸும் இல்லை பிபி வந்து நூற்றி பதினெட்டு பை எழுபத்தி நாலு பல்ஸ் நூற்றி இருபத்தி நாலு ரெஸ்பிரேட்ரி ரேட் வந்து இருபத்தி ஆறு எஸ்பிஓ டூ வந்து தொண்ணூற்றி ஏழு பெயிண்ட் கீலர் கொடுத்துட்டோம் ஒரு ஸ்ப்ளிண்ட்டு காலில் ஒரு ஸ்ப்ளிண்ட் வச்சுருக்கோம் எட்டு நிமிஷத்தில் வந்துடுவோம் ஹாஸ்பிட்டலுக்கு",
+   "right": {
+    "chief_complaint": [
+     "Road accident"
+    ],
+    "symptoms": [
+     "Broken bone",
+     "Pain"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Painkiller (tablet or injection)",
+     "Splint"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "ta_010_fall",
+   "language": "ta",
+   "source": "GH_TEST_010 (Tamil script), phone model IndicConformer",
+   "text": "ஃபிஃப்டி டூ இயர்ஸ் ஓல்டு ஒரு மேன் வந்து படிக்கட்டுலேருந்து விழுந்துட்டார் முப்பது நிமிஷத்துக்கு முன்னாடி அவரோட ரைட் ஆம் வந்து உடஞ்சிருக்கு அவர் வாமிட்டும் எடுத்திருக்காரு அவர் வந்து டயபெட்டிக் அவருக்கு எந்த ட்ரக் எலர்ஜிஸும் கிடையாது அவர் இப்போ வந்து முழிச்சின்னு தான் இருக்கார் பேசிட்டு தான் இருக்கார் அவரோட வைட்டில்ஸ் வந்து பிபி ஒன் சிக்ஸ்டி பை நைன்ட்டி ஃபை எஸ்பிஓ டூ தொண்ணூற்றி அஞ்சு ஷுகர் வந்து இரநூத்தி பத்து பல்ஸ் வந்து நூற்றி ரெண்டு ஓ இல்லை இல்லை சாரி நூற்றி எட்டு அவருக்கு இப்போ பேண்டேஜ் போட்டாச்சு பதினஞ்சு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+   "right": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Broken bone",
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "hi_002_asthma",
+   "language": "hi",
+   "source": "GH_TEST_002 (Hindi script), phone model IndicConformer, 12 s cuts",
+   "text": "पेशेंट एक महिलाएँ हैं उम्र पी पचास साल साँस लेने में बहुत तकलीफ है मिनट पहले शुरू हुआ इनको आस्मा है किसी दवाई से अलर्जी नहीं है पटिंट होश में है दप एक सौ चालीस बई अस्सी है पल्स एक सौ पाँच सास ले सास की गतिी पच्चीस शुगर एक सौ पचास नेबलाइजर दे दिया है ऑक्सीजन लगाया है ऑक्सीजन पर स पी ओ टू बनावे पर्सेंट हम तेरह मिनट में पहुँच जाएंगे",
+   "right": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "hi_011_fall",
+   "language": "hi",
+   "source": "GH_TEST_011 (Hindi script), phone model IndicConformer",
+   "text": "हम एक बावन साल का मेल को ला रहे हैं ला रहे हैं जो करीब तीस मिनट पहले सीढ़ियों से गिर गए गए थे उनका राइट आम टूट गया है है और उन्हें उल्टी बी हुई है उन्हें डायबिटीज़ है और कोई ड्रग एलर्जीज़ नहीं हैं वो वॉश में हैं और बात कर रहे हैं वहाइटल्स बी पी एक सौ सात बाई पिचानवे है पल्स बनावे सॉरी सॉरी अतानवे एस पी ओ टू पिचानवे परसेंट और शुगर दो सौ दस है हमने हाथ पर बैंडेज ब बध दिया है बाँ हमने हाथ पर बैंडेज बाँध दिया है हम लगभग पंद्रह मिनट में हॉस्पिटल पहुँच जाएंगे",
+   "right": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Broken bone",
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "en_001_chest",
+   "language": "en",
+   "source": "GH_TEST_001 (English), Faster-Whisper small (no English phone model yet)",
+   "text": "Hello, emergency. This is the ambulance cream with a pre arrival handover. We are bringing in a 57-year-old man with severe chest pain. It started about 40 minutes ago While he was climbing the stairs at home, the pain is spreading to his left arm and jaw. He's sweating a lot He's a known diabetic with no known drug allergies. He's alert and talking to us. Blood pressure is 146 or 84, pulse is 106, respiratory rate is 22, SPO2 is 93% on room hair, blood glucose is 186, CCG is showing ST elevation, we are given him a 300 milligrams of aspirin, put in an IV line, we should reach you in about 9 minutes.",
+   "right": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [
+     "Chest pain",
+     "Sweating"
+    ],
+    "medical_history": [
+     "Diabetes"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Aspirin",
+     "IV line"
+    ],
+    "also": {
+     "symptoms": [
+      "Pain"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "en_asthma",
+   "language": "en",
+   "source": "English asthma handover (live app, 16 Dec), Faster-Whisper small",
+   "text": "Hi, emergency We are bringing a woman of 34 years old. She is having an asthma. She had an asthma attack Which started 25 minutes ago. She is very breathless and She has had a asthma since childhood. She is allergic to penicillin BP is 188 128 over 76 Breeding rate is 30 SPO to 89 she is awake and talking pulse is 110 oh sorry it is 118 we have given a nebulizer and oxygen and we will be arriving to the hospital in 12 minutes.",
+   "right": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Nebuliser",
+     "Oxygen"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "en_ladder",
+   "language": "en",
+   "source": "English fall handover (live app, 16 Dec), Faster-Whisper small",
+   "text": "A man 61 years old, he fell from a ladder 15 minutes ago, his right arm is broken with a cut on his head, he has no allergies, he takes blood pressure tablets, BP is 152 over 94, pulse is 96, breathing rate is 18, SPO 297, he is in a confused state. We have put a splint on his arm and a bandage on his head we will be arriving in 7 minutes.",
+   "right": {
+    "chief_complaint": [
+     "Fall"
+    ],
+    "symptoms": [
+     "Broken bone"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "Splint",
+     "Bandage"
+    ],
+    "also": {
+     "symptoms": [
+      "Bleeding"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "en_stroke",
+   "language": "en",
+   "source": "English stroke handover (live app, 16 Dec), Faster-Whisper small",
+   "text": "Hello emergency. This is an ambulance crew with a pre-arrival handover. We are bringing in a 68-year-old female With a suspected stroke Symptoms started 35 minutes ago. She has a She has left-sided facial droop slurred speech and left-sided weakness She has a history of hypertension and no known allergies She has no drug allergies. She is drowsy with GCS of 13, vitals are BP178 by 96, pulse 88, respiratory rate 18, SP02, 96% and blood glucose 112. We have paced two IV lines and our estimated time of arrival to the hospital is 7 minutes.",
+   "right": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Weakness on one side",
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "High BP"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+     "IV line"
+    ],
+    "also": {
+     "consciousness": [
+      "Confused"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "en_chest_not_given",
+   "language": "en",
+   "source": "English short handover (live app, 17 Dec), Faster-Whisper small",
+   "text": "52 year old man with chest pain, BP 150 over 90, pulse 96, oxygen started, aspirin was not given, we will reach the hospital in another 10 minutes.",
+   "right": {
+    "chief_complaint": [
+     "Chest pain"
+    ],
+    "symptoms": [
+     "Chest pain"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": [
+     "Oxygen"
+    ],
+    "also": {
+     "symptoms": [
+      "Pain"
+     ]
+    },
+    "not_given": [
+     "Aspirin"
+    ]
+   }
+  },
+  {
+   "id": "hi_new_1",
+   "language": "hi",
+   "source": "HI-1 (Guru's Hindi script, 20 Dec), phone model IndicConformer, 12 s cuts",
+   "text": "हलो इमरजेंसी ये एमबुलेंस क्रू की तरफ से प्री अरेवल हैंडओवर है हम एक अठासी साल के मेल को ला रहे हैं जिन्हें करीब बीस मिनट पहले घर प जटके आए थे अभी वो ड्राउज और कॉन्फूसे स्टते है अम ठीक से रेसपॉनस नहीं कर रहे हैं उन्हेंपलप्सी की हिस्ट्री है और कोई एलर्जट भी नहीं है व्हाइटल्स है कि ब्प एक सौ पैतीस ब पचसी पल्स एक सौ चौदह एस पी ओ टू चरानवे परर्सेंट एर फ और शुगर एक सौ पांच हमने इव लाइन लगाने की कोशिश की अः ल लेकिन नहीं लगा पाए हम दस मिनट पे हॉस्पिटल पहुंचाएंगे",
+   "right": {
+    "chief_complaint": [
+     "Seizure"
+    ],
+    "symptoms": [
+     "Seizure"
+    ],
+    "medical_history": [
+     "Epilepsy"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [],
+    "also": {
+     "consciousness": [
+      "Drowsy, wakes to voice"
+     ]
+    },
+    "not_given": [
+     "IV line"
+    ]
+   }
+  },
+  {
+   "id": "hi_new_2",
+   "language": "hi",
+   "source": "HI-2 (Guru's Hindi script, 20 Dec), phone model IndicConformer, 12 s cuts",
+   "text": "हैलो इमरजेंसी ये एंबुलेंस क्रू से प्री अराइवल हैंडओवर है हम एक पैंतीस साल की फ़ीमेल को ला रहे हैं जिनको दोनों हाथों और चेहरे पर पच्चाईस मिनट पहले गरम तेल गिरने से बर्नस हुई है उन्हें डायबिटीज नहीं है पर उन्हें पेनिसिलिनन से एलर्जी है और है व है हमने जले हुए हिस्से पर साफ़ ड्रेसिंग की है हम बारह मिनट में पहुँच रहे हैं म",
+   "right": {
+    "chief_complaint": [
+     "Burns"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [],
+    "interventions": [
+     "Bandage"
+    ],
+    "also": {
+     "symptoms": [
+      "Pain"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "hi_new_3",
+   "language": "hi",
+   "source": "HI-3 (Guru's Hindi script, 20 Dec), phone model IndicConformer, 20 s cuts",
+   "text": "हलो इमरजेंसी ये आम्बुलेंस क्रु की तरफ़ से प्री अ रेल हैंडोर है हम एक उन्नीस साल की मेल को ला रहे हैं जो पंद्रह मिनट पहले अपने रूम में बैस मिले पास में नींद की गोलिया की काली बटल थी वो बिल्कुल रेस्फ़र नहीं कर रहे हैं व्हाइटल्स बी पी पिचनवे बाई सात पल्स बासत रेस्पिरेट्री रेट दस एसपी होट नब्बे परसेंट ऑक्सीजन मास्क पर और शुगर आतासी हमने उनका आयरवे क्लयर रखा है और ऑक्सीजन दे रहे हैं हम आठ मिनट में पहुंच रहे हैं और",
+   "right": {
+    "chief_complaint": [
+     "Poisoning or overdose"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [
+     "No response at all"
+    ],
+    "interventions": [
+     "Oxygen"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Unconscious or fainted"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "hi_new_4",
+   "language": "hi",
+   "source": "HI-4 (Guru's Hindi script, 20 Dec), phone model IndicConformer, 20 s cuts",
+   "text": "हलो इमरजेंसी ये एम्बुलेंस क्रि से पी अरेवरड औरर है हम एक इकसठ साल का मेयर कोॉल आ रहे हैं जिन्हें तीस मिनट पहले दो बार कून की उल्टी हुई और चक्कर आ रहे हैं व वॉश में हैं और बात कर रहे हैं उन्हें लिवर प्रॉब्लम की हिस्ट्री है और कोई अलर्जी नहीं है वहाइटल्स बी पी अतानवे बाई चौसठ है पल्स एक सौ बारह सॉरी एक सौ अठारह है ब्लीडिंग की वजह से हमने आसप्रीन नहीं दिया है सिर्फ इव फ्लूइड शुरू किय है हम चौदह मिनट में पहुंच रहे हैं है",
+   "right": {
+    "chief_complaint": [
+     "Bleeding"
+    ],
+    "symptoms": [
+     "Vomiting",
+     "Bleeding",
+     "Dizzy or fainting"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV fluids"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Vomiting"
+     ]
+    },
+    "not_given": [
+     "Aspirin"
+    ]
+   }
+  },
+  {
+   "id": "hi_new_5",
+   "language": "hi",
+   "source": "HI-5 (Guru's Hindi script, 20 Dec), phone model IndicConformer, 12 s cuts",
+   "text": "नमस्कार सभी को ये एम्बुलेंस क्यू की तरफ से प्रीअराबल हैंड ओवर है हम एक चौवालिस साल के मेल को ला रहे है जो धूप में काम करते हुए बीस मिनट पहले अचानक गिर पड़े उनके स्किन बहुत गर्म और सूखी है और वो थोड़े कॉन्फूसे लग रहे हैं उन्हें सल्फर ड्रग् से एलर्जी है व्हाइटल्स इस प्रकार है बी पी एक सौ दो बटा अड़सठ पल्स है हमने उनका बॉडी टेम्पेरचरे कम करने के लिए ठंडे पानी की पट्टियां रखी है और इवी फ्लुएट चालू किए हैं हम ग्यारह मिनट में पहुंच रहे हैं",
+   "right": {
+    "chief_complaint": [
+     "Unconscious or fainted"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV fluids"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Fall"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "te_new_1",
+   "language": "te",
+   "source": "TE-1 (Telugu speaker, 20 Dec), Telugu speech model IndicConformer te, 20 s cuts",
+   "text": "హలో ఎమర్జెన్సీ ఇది అంబులెన్స్ క్రూ నుంచి ప్రీ అరాయివల్ హ్యాండఓవర్ మేము ఒక ఇరవై ఎనిమిది సంవత్సరాల మేల్ పేషెంట్ని తీసుకొస్తున్నాము ఇరవై నిమిషాలల క్రితం ఇంట్లో ఫిట్స్ వచ్చాయి ఇప్పుడు అతడు డ్రౌజీగా కన్ఫ్యూజ్డ్ గా ఉన్నాడు సరి్గా రెస్పాండ్ అవ్వట్లేదు అతనికి ఎపిలెప్సీ హిస్టరీ ఉంది అలర్జీ ఏమీ లేదు వైటిల్స్ బిపి నూట ముప్పై ఐదు బై ఎనభై ఐదు పల్స్ నూట పద్నాలుగు ఎస్పిఓటు తొంభై నాలుగు పర్సెంట్ రూమ్ యాడ్లో షుగర్ నూట ఐదు మేము ఐవి లైన్ వేయడానికి ట్రై చేస్తాం కానీ కుదరలేదు మేము పది నిమిషాల్లో రీచ్ అవుదాం",
+   "right": {
+    "chief_complaint": [
+     "Seizure"
+    ],
+    "symptoms": [
+     "Seizure"
+    ],
+    "medical_history": [
+     "Epilepsy"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [],
+    "also": {
+     "consciousness": [
+      "Drowsy, wakes to voice"
+     ]
+    },
+    "not_given": [
+     "IV line"
+    ]
+   }
+  },
+  {
+   "id": "te_new_2",
+   "language": "te",
+   "source": "TE-2 (Telugu speaker, 20 Dec), Telugu speech model IndicConformer te, 20 s cuts",
+   "text": "ఎమర్జెన్సీ ఇది అంబులెన్స్ క్రూ నుంచి ప్రీ అరేవల్ హ్యాండఓవర్ మేము ఒక ముప్పై అయఐదు సంవత్సరాల ఫీమయిల్ పేషెని తీసుకున్నాము ఇరవై ఐదు నిమిషాల క్రితం వేడి నూనె పడి రెండు చేతులు ఇంక ముఖం కాలినాయి ఆమె అలర్ట్గా ఉంది మాట్లాడుతుంది కానీ నొప్పిగా ఉంది ఆమెకి డయాబెటీస్ లేదు కానీ పెన్సిల్న్ అలర్జీ ఉంది వైటల్స్ బీపీి నూట ఇరవై ఎనిమిది బై ఎనభై పల్స్ నూట ఎనిమిది ఎస్పీిఓటు తొంభై ఎనిమిది పర్సెంట్ షుగర్ నూట ముప్పై కాలిన చోట నీట్గా డ్రెస్సింగ్ చేసాం మేము పన్నెండు నిమిషాల్లో రీచ్ అవుతాం",
+   "right": {
+    "chief_complaint": [
+     "Burns"
+    ],
+    "symptoms": [
+     "Pain"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "Penicillin"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ],
+    "also": {},
+    "not_given": []
+   }
+  },
+  {
+   "id": "te_new_3",
+   "language": "te",
+   "source": "TE-3 (Telugu speaker, 20 Dec), Telugu speech model IndicConformer te, 20 s cuts",
+   "text": "హెలవ ఎమర్జెన్సీ ఇది అంబులెన్స్ గ్రూ నుంచి ప్రీ అరైవల్ హ్యాండఓవర్ మేము ఒక పంతొమ్మిది సంవత్సరాల మేల్ పేషెంట్ని తీసుకున్నాము పదిహేను నిమిషాల క్రితం రూమ్లో స్పృహ లేకుండా దొరికాడు పక్కన స్లీపింగ్ ట్యాబ్లెట్ స్ట్రిప్స్ ఉన్నాయి అతడు అసలు రెస్పాండ్ అవట్టలేదు వైటల్స్ బిపీి తొంభై ఏడు బై అరవై పల్స్ అరవై రెండు రెస్పరేటరీ రేటు పది ఎస్పిఓ టు తొంభై పర్సెంట్ ఆక్సిజన్ మాస్క్ టూ షుగర్ ఎనభై ఎనిమిది మేము ఎయిర్వే క్లియర్ చేసి ఆక్సిజన్ ఇస్తున్నాం మేము ఎనిమిది నిమిషాలలో రీచ్ అవుతాం",
+   "right": {
+    "chief_complaint": [
+     "Poisoning or overdose"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [
+     "No response at all"
+    ],
+    "interventions": [
+     "Oxygen"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Unconscious or fainted"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "te_new_4",
+   "language": "te",
+   "source": "TE-4 (Telugu speaker, 20 Dec), Telugu speech model IndicConformer te, 20 s cuts",
+   "text": "హలో మర్జెన్సీ ఇది అంబులెన్స్ గ్రూ నుంచి ప్రియా రైవల్ హ్యాండ్ఓవర్ మేము ఒక నలభై నాలుగు సంవత్సరాల మేర్ పేషెట్ని తీసుకున్నాము ఎండలో పని చేస్తూ ఇరవై నిమిషాల క్రితం సడన్గా కిందపడ్డాడు అతనికి బాడీ చాలా వేడిగా డ్రైగా ఉంది కొంచెం కన్ఫ్యూజడ్గా ఉన్నాడు అతనికి సల్ఫర్ డ్రగ్స్ అలర్జీ ఉంది వైటల్స్ బీపీి నూట రెండు బై అరవై ఎనిమిది పల్స్ నూట ఇరవై నాలుగు ఎస్పఓట తొంభై ఆరు పర్సన్ షుగర్ తొంభై రెండు బాడీ కూల్ చేయడానికి తడి క్లాత్ వేసి ఐవీ ఫ్లూయడ్ స్టార్ట్ చేసాం మేము పదకొండు నిమిషాల్లో రీచ్ అవుతాం",
+   "right": {
+    "chief_complaint": [
+     "Unconscious or fainted"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV fluids"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Fall"
+     ]
+    },
+    "not_given": []
+   }
+  },
+  {
+   "id": "te_new_5",
+   "language": "te",
+   "source": "TE-5 (Telugu speaker, 20 Dec), Telugu speech model IndicConformer te, 20 s cuts",
+   "text": "హలో ఎమర్జెన్సీ ఇది అంబులెన్స్ క్రూ నుంచి ప్రీ అరైవల్ హ్యాండఓవర్ మేము ఒక అరవై ఒక సంవత్సరాల మెయిల్ పేషెంట్ని తీసుకొస్తున్నాం ముప్పై నిమిషాల క్రితం రెండుసార్లు రక్తంవాంతి అయింది తల తిరుగుతుంది అతడు స్పృహలో ఉండి మాట్లాడుతున్నాడు అతనికి లివర్ ప్రాబ్లం హిస్టరీ ఉంది అలర్జీ ఏమీ లేదు వైటల్స్ బీపీ తొంభై ఎనిమిది బై అరవై నాలుగు పల్స్ నూట పన్నెండు సారీ నూట పద్దెనిమిది ఎస్పీఓటు తొంభై ఐదు పర్సెంట్ రూమ్ ఎయిర్లో షుగర్ నూట నలభై బ్లీడింగ్ వల్ల యాస్పిరిన్ ఇవ్వలేదు కేవలం ఐవీ ఫ్లూయిడ్ స్టార్ట్ చేశం మేము పద్నాలుగు నిమిషాలలో రీచ్ అవుతం",
+   "right": {
+    "chief_complaint": [
+     "Bleeding"
+    ],
+    "symptoms": [
+     "Vomiting",
+     "Bleeding",
+     "Dizzy or fainting"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV fluids"
+    ],
+    "also": {
+     "chief_complaint": [
+      "Vomiting"
+     ]
+    },
+    "not_given": [
+     "Aspirin"
+    ]
+   }
+  }
+ ]
+}

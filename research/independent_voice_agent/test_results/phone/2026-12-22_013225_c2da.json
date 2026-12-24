@@ -1,0 +1,335 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1392,
+  "offline": false,
+  "startedAt": 23477.435000002384,
+  "stoppedAt": 69777.9299999997,
+  "audio_sec": 46,
+  "firstAfterStopMs": 2864,
+  "firstWorkMs": 28541,
+  "first": "வணக்கம் ஹாஸ்பிடல் ட்வென்டி நீன் வயசு பெண் படின்ட் அ கூட்டிட்டு வர்றோம் டென் மினிட்ஸில் முன்னாடி மாடியில் இருந்து விழுந்துட்டார் தலை சுத்திது ஸ்போ டூ நீநேடி போர் பெர்சென்ட் சுகர் டூ நீநேடீன் முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது பல்ஸ் சிக்ஸ்டி நீன் ஆர்ட் ப்ராப்ளம் ஹிஸ்ட்ரி இருக்கு கன்ஃப்யூஷனாக பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு வலி மருந்து கொடுத்தாச்சு வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டல் வந்துருவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        29
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        10,
+        12
+      ],
+      "note": "Heard in different ways. Choose the right one.",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        69
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        94
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Fall"
+      ],
+      "info": "",
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "abdominal pain"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Abdominal pain"
+      ],
+      "info": "",
+      "suggested": [
+        "Abdominal pain",
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "asthma",
+        "heart disease"
+      ],
+      "note": "Said as NOT present: Previous stroke. Tap it only if it is present.",
+      "ask": true,
+      "denied": [
+        "stroke"
+      ],
+      "heardLabels": [
+        "Asthma",
+        "Heart disease"
+      ],
+      "info": "Said as not present: Previous stroke.",
+      "suggested": [
+        "Asthma",
+        "Heart disease",
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Confused"
+      ],
+      "info": "",
+      "suggested": [
+        "Confused"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "painkiller"
+      ],
+      "note": "Guessed, not clearly heard: Glucose or dextrose. Check, then tap \"Looks right\".",
+      "ask": true,
+      "heardLabels": [
+        "Painkiller (tablet or injection)"
+      ],
+      "info": "",
+      "suggested": [
+        "Painkiller (tablet or injection)",
+        "Glucose or dextrose"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "எட்டு நிமிஷத்துல",
+      "result": {
+        "heard": "எட்டு நிமிஷத்துல",
+        "options": [
+          8
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        8
+      ],
+      "ms": 9209
+    },
+    {
+      "name": "medical_history",
+      "question": "முன்னாடி ஏதாவது நோய் இருக்கா? சுகர், பிபி, ஆஸ்துமா மாதிரி?",
+      "heard": "ஹம்",
+      "result": {},
+      "ms": 18826
+    },
+    {
+      "name": "allergies",
+      "question": "ஏதாவது அலர்ஜி இருக்கா?",
+      "heard": "அலர்ஜி எதுவும் இல்லை",
+      "result": {
+        "heard": "அலர்ஜி எதுவும் இல்லை"
+      },
+      "filled": [
+        "None known"
+      ],
+      "ms": 10952
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "நூற்றி அறுபத்தி நாலு பை தொன்னூத்தி எட்டு",
+      "result": {
+        "heard": "நூற்றி அறுபத்தி நாலு பை தொன்னூத்தி எட்டு",
+        "options": [
+          "164/98"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "164/98"
+      ],
+      "ms": 12315
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "இருநூத்தி பத்தொன்பது",
+      "result": {
+        "heard": "இருநூத்தி பத்தொன்பது",
+        "options": [
+          219
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        219
+      ],
+      "ms": 9276
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "வலி மருந்து குடுத்தாச்சு",
+      "result": {
+        "heard": "வலி மருந்து குடுத்தாச்சு",
+        "given": [
+          "painkiller"
+        ],
+        "not_given": []
+      },
+      "filled": [
+        "Painkiller (tablet or injection)"
+      ],
+      "ms": 8884
+    },
+    {
+      "name": "medical_history",
+      "question": "முன்னாடி ஏதாவது நோய் இருக்கா? சுகர், பிபி, ஆஸ்துமா மாதிரி?",
+      "heard": "ஹார்ட் ப்ரோப்ளம் ஹிஸ்டரி இருக்கு அப்புறமா ஆஸ்மாவும் இருந்துச்சு",
+      "result": {},
+      "filled": [
+        "Asthma",
+        "Heart disease",
+        "High BP",
+        "Kidney disease"
+      ],
+      "ms": 30939
+    }
+  ],
+  "voice": "Tamil India (ta_IN), offline",
+  "second": "வணக்கம் ஹாஸ்பிடல் ட்வென்டி நீன் வயசு பெண் படின்ட் ட கூட்டிட்டு வரோம் தென் மினிட்ஸ்ல முன்னாடி மாடியில இருந்து விழுந்துட்டாரு தலை சுத்திது ஸ்போ டூ நீநேடி போர் பெர்சென்ட் சுகர் டூ நீநேடீன் முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது பல் சிக்ஸ்டி நைன் ஹார்ட் ப்ராப்ளம் ஹிஸ்ட்ரி இருக்கு கன்ஃப்யூஷனாக பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு வலி மருந்து கொடுத்தாச்சு வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டல் வந்துருவோம்",
+  "secondMs": 103361,
+  "decided": {
+    "eta_minutes": [
+      12
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "164/98"
+    ],
+    "vitals.blood_glucose": [
+      219
+    ],
+    "interventions": [
+      "Painkiller (tablet or injection)"
+    ],
+    "patient.age": [
+      29
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "symptoms": [
+      "Abdominal pain",
+      "Headache"
+    ],
+    "vitals.pulse": [
+      69
+    ],
+    "vitals.spo2": [
+      94
+    ],
+    "vitals.consciousness": [
+      "Confused"
+    ],
+    "medical_history": [
+      "Asthma",
+      "Heart disease"
+    ],
+    "symptom_onset": [
+      10
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "chief_complaint",
+    "symptoms",
+    "vitals.pulse",
+    "vitals.spo2",
+    "vitals.consciousness"
+  ],
+  "filled_by_answer": {
+    "allergies": "அலர்ஜி எதுவும் இல்லை",
+    "vitals.blood_pressure": "நூற்றி அறுபத்தி நாலு பை தொன்னூத்தி எட்டு",
+    "vitals.blood_glucose": "இருநூத்தி பத்தொன்பது",
+    "interventions": "வலி மருந்து குடுத்தாச்சு"
+  }
+}

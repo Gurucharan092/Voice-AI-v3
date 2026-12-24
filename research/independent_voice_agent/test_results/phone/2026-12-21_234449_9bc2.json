@@ -1,0 +1,171 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "te",
+  "threads": 1,
+  "twoSecondsMs": 2188,
+  "offline": false,
+  "startedAt": 543557.3150000051,
+  "stoppedAt": 590110.2600000054,
+  "audio_sec": 46.2,
+  "firstAfterStopMs": 12084,
+  "firstWorkMs": 46208,
+  "first": "ంచి మాట్లాడుతున్నం మేము ఒక ముప్పై మూడు సంవత్సరాలు ఫీమల్ పేషెట్ని తీసుకుంటన్న ముప్పై నిమిషాల క్రితం వాంతలు అయ్యాయి మక్క వాచపోయ ఉంది తలనొప్పి ఉంది ప్లస్ నూట నలభై ఐదుకిపోయిండాయి బీప నూత ఇరవైయా్బై ఐదు షుగర్ మూడు వందల ఎనిమిది ఎస్పయూటు ఎనభై ఆరు పర్సెంట్ ఉండ నెబలైజర్ ఇచ్చసాం అంటే ఎస్ప్రీన్ ఇచ్చాం పన్ కలర్ ఇంకే ఇవ్వలేదు ఐదు నిమిషాల్లో రీచ్ాదుతాం",
+  "fields": {
+    "patient.age": {
+      "options": [
+        33
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        30
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "eta_minutes": {
+      "options": [
+        5
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        86
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        308
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Vomiting",
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [],
+      "note": "Heard \"కలర్ ఇంకే ఇవ్వలేదు\": something was NOT given. Please check the treatments.",
+      "ask": true,
+      "suggested": [
+        "Nebuliser"
+      ]
+    }
+  },
+  "notes": [
+    "The number 140 was spoken but is not used in any field. Please check.",
+    "The number 20 was spoken but is not used in any field. Please check."
+  ],
+  "second": "గంచి మాట్లాడుతున్నాం మేము ఒక ముప్పై మూడు సంవత్సరాల సీమెల్ పేషె ని తీసుకుంటున్నాం ముప్పై నిమిషాల క్రిత వాంతలు అయ్యాయి ఒక్క వాసిపోయిింది తల నొప్పి ఉంది ప్లస్ నూట నలభై ఐదుకిపోయిండాయి బీప నూత ఇరవై ఎ్బై ఐదు షుగర్ మూడు వందల ఎనిమిది ఎస్పియూ టు ఎనభై ఆరు పర్సెంట్ ఉండ నెబలైజర్ ఇచ్చేసా అంటే అస్ప్రీన్ ఇచ్చాం పన్ కలర్ ఇంకే ఇవ్వలేదు ఐదు నిమిషలో రీచ్ ఆవుతాం",
+  "secondMs": 47151,
+  "decided": {
+    "patient.age": [
+      33
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      30
+    ],
+    "eta_minutes": [
+      5
+    ],
+    "chief_complaint": [],
+    "symptoms": [
+      "Vomiting",
+      "Headache"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "vitals.blood_pressure": [
+      "120/55"
+    ],
+    "vitals.pulse": [
+      145
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      86
+    ],
+    "vitals.blood_glucose": [
+      308
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [],
+    "interventions": [
+      "Nebuliser",
+      "Aspirin"
+    ]
+  }
+}

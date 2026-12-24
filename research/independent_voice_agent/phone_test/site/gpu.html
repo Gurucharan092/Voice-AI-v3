@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<title>Graphics check</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.5 system-ui,sans-serif;margin:0 auto;max-width:34rem;padding:20px 16px}h1{font-size:1.3rem}
+button{font:inherit;min-height:48px;width:100%;border-radius:10px;border:1px solid #0b6b4f;background:#0b6b4f;color:#fff;font-weight:600;margin-top:16px}
+#out{font-size:1.1rem}pre{white-space:pre-wrap;font-size:.8rem;opacity:.75}</style></head><body>
+<h1>Can this phone run an AI model on its graphics chip?</h1>
+<p id="out" role="status">Checking…</p><pre id="more"></pre>
+<button id="send">Send to the Mac</button><p id="sent" role="status"></p>
+<script type="module">
+const $ = (id) => document.getElementById(id), r = { page: 'gpu', phone: navigator.userAgent, memory_gb: navigator.deviceMemory ?? null, cores: navigator.hardwareConcurrency };
+try {
+  if (!navigator.gpu) throw new Error('WebGPU is not available in this browser.');
+  const a = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
+  if (!a) throw new Error('WebGPU is in the browser, but it found no usable graphics chip.');
+  r.adapter = a.info ? { vendor: a.info.vendor, architecture: a.info.architecture, device: a.info.device, description: a.info.description } : null;
+  r.features = [...a.features];
+  r.limits = Object.fromEntries(['maxBufferSize', 'maxStorageBufferBindingSize', 'maxComputeWorkgroupStorageSize', 'maxComputeInvocationsPerWorkgroup'].map((k) => [k, a.limits[k]]));
+  const d = await a.requestDevice({ requiredLimits: { maxBufferSize: a.limits.maxBufferSize, maxStorageBufferBindingSize: a.limits.maxStorageBufferBindingSize } });
+  // a tiny real calculation, to prove the chip works
+  const m = d.createShaderModule({ code: '@group(0) @binding(0) var<storage, read_write> x: array<f32>; @compute @workgroup_size(64) fn main(@builtin(global_invocation_id) i: vec3u) { x[i.x] = x[i.x] * 2.0; }' });
+  const p = d.createComputePipeline({ layout: 'auto', compute: { module: m, entryPoint: 'main' } });
+  const n = 1024, b = d.createBuffer({ size: n * 4, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC | GPUBufferUsage.COPY_DST }), back = d.createBuffer({ size: n * 4, usage: GPUBufferUsage.MAP_READ | GPUBufferUsage.COPY_DST });
+  d.queue.writeBuffer(b, 0, Float32Array.from({ length: n }, (_, i) => i));
+  const e = d.createCommandEncoder(), s = e.beginComputePass(); s.setPipeline(p); s.setBindGroup(0, d.createBindGroup({ layout: p.getBindGroupLayout(0), entries: [{ binding: 0, resource: { buffer: b } }] })); s.dispatchWorkgroups(n / 64); s.end();
+  e.copyBufferToBuffer(b, 0, back, 0, n * 4); d.queue.submit([e.finish()]); await back.mapAsync(GPUMapMode.READ);
+  r.works = new Float32Array(back.getMappedRange())[1000] === 2000;
+  r.shaderF16 = r.features.includes('shader-f16');
+  $('out').textContent = r.works ? `Yes. The graphics chip works${r.shaderF16 ? '' : ', but without half-precision maths, which may make the model slower'}.` : 'The graphics chip answered, but the test calculation was wrong.';
+} catch (e) { r.works = false; r.error = String(e?.message ?? e); $('out').textContent = `No. ${r.error}`; }
+$('more').textContent = JSON.stringify(r, null, 1);
+$('send').onclick = async () => { try { const x = await fetch('results', { method: 'POST', body: JSON.stringify(r) }); if (!x.ok) throw 0; $('sent').textContent = 'Sent. Tell Claude: done'; } catch { $('sent').textContent = 'Not sent. Is the phone on the same Wi-Fi as the Mac?'; } };
+</script></body></html>

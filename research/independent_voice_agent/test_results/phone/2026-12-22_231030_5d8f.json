@@ -1,0 +1,394 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "te",
+  "threads": 1,
+  "twoSecondsMs": 2188,
+  "offline": true,
+  "startedAt": 35746.40500000119,
+  "stoppedAt": 84087.43499998748,
+  "audio_sec": 47.9,
+  "firstAfterStopMs": 9626,
+  "firstWorkMs": 47971,
+  "first": "హలో ఎమర్జెన్సీ ఇది అంబులెన్స్ నుంచి ప్రీరవల్ హ్యాండ్ ఓవర్ మేము ఒక నలభై నాలుగు సంవత్సరాల మేల్ పేషెంట్ని తీసుకొస్తున్నాము ఎండలో పనిచస్తూ ఇరవై నిమిషాల క్రితం సరంగా కిందపడ్డాడు అతనికి బాడీ చాలా వేడిగా ద్రాయి గా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు అతనికి సల్ఫా డ్రగ్స్ అలర్జీ ఉంది వైటల్స్ బపి నూట రెండు బై అరవై ఎనిమిది పల్స్ నూట ఇరవై నాలుగు ఎ తొంభై ఆరు పర్సెంట్ షుగర్ తొంభై రెండు బాడీ కూల్ చేయడానికి తది క్లాక్ వేసి ఐ్లూయిడ్ స్టార్ట్ చేసాము మేము పదకొండు నిమిషాల్లో రీచ్ అవుతాము",
+  "fields": {
+    "patient.age": {
+      "options": [
+        44
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        11
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        124
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        92
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "Fall"
+      ],
+      "note": "Your answer \"లో పని చేస్త ఇరవై నిమిష క్రితం సడన్గా గదు పడదు\": not understood. Please tap or type it.",
+      "ask": true,
+      "words": [
+        "Fall"
+      ],
+      "heardLabels": [
+        "Fall"
+      ],
+      "info": "",
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Your answer \"చాలా వేడిగా డ్రైగా ఉంది\": maybe Pain. Please check and tap.",
+      "ask": true,
+      "denied": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Pain"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "sulfa"
+      ],
+      "ask": false,
+      "note": "",
+      "heardLabels": [
+        "Sulfa"
+      ],
+      "info": "",
+      "suggested": [
+        "Sulfa"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Confused"
+      ],
+      "info": "",
+      "suggested": [
+        "Confused"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "iv line",
+        "fluids"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "IV line",
+        "IV fluids"
+      ],
+      "info": "",
+      "suggested": [
+        "IV line",
+        "IV fluids"
+      ]
+    }
+  },
+  "notes": [
+    "The number 102 was spoken but is not used in any field. Please check.",
+    "The number 68 was spoken but is not used in any field. Please check.",
+    "The number 96 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "chief_complaint",
+      "question": "ముఖ్యమైన సమస్య ఏమిటి?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "chief_complaint",
+      "question": "ముఖ్యమైన సమస్య ఏమిటి?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 17618
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "skipped": true
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "బీపీ ఎంత?",
+      "skipped": true
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "ఎస్పీఓ టు ఎంత?",
+      "skipped": true
+    },
+    {
+      "name": "interventions",
+      "question": "ఏ ట్రీట్మెంట్ ఇచ్చారు?",
+      "skipped": true
+    },
+    {
+      "name": "chief_complaint",
+      "question": "ముఖ్యమైన సమస్య ఏమిటి?",
+      "skipped": true
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "skipped": true
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "బీపీ ఎంత?",
+      "skipped": true
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "ఎస్పీఓ టు ఎంత?",
+      "skipped": true
+    },
+    {
+      "name": "interventions",
+      "question": "ఏ ట్రీట్మెంట్ ఇచ్చారు?",
+      "skipped": true
+    },
+    {
+      "name": "chief_complaint",
+      "question": "ముఖ్యమైన సమస్య ఏమిటి?",
+      "heard": "లో పని చేస్త ఇరవై నిమిష క్రితం సడన్గా గదు పడదు",
+      "result": {
+        "heard": "లో పని చేస్త ఇరవై నిమిష క్రితం సడన్గా గదు పడదు"
+      },
+      "ms": 21657
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "heard": "బాడీ చాలా వెడిగా డ్రైగా ఉంది కొంచెం కన్ఫ్యూజ్డ్ గా ఉన్నడు",
+      "result": {
+        "heard": "బాడీ చాలా వెడిగా డ్రైగా ఉంది కొంచెం కన్ఫ్యూజ్డ్ గా ఉన్నడు",
+        "yes": [],
+        "no": []
+      },
+      "ms": 20201
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "బీపీ ఎంత?",
+      "heard": "నూట రెండు బై అరవై ఎనిమిది",
+      "result": {
+        "heard": "నూట రెండు బై అరవై ఎనిమిది",
+        "options": [
+          "102/68"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "102/68"
+      ],
+      "ms": 12368
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "ఎస్పీఓ టు ఎంత?",
+      "heard": "తొంభై ఆరు పర్సెంట్",
+      "result": {
+        "heard": "తొంభై ఆరు పర్సెంట్",
+        "options": [
+          96
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        96
+      ],
+      "ms": 11515
+    },
+    {
+      "name": "chief_complaint",
+      "question": "ముఖ్యమైన సమస్య ఏమిటి?",
+      "heard": "పనిచేస్తూ ఇరవై నిమిషాల క్రితం సడన్గా కిందపడ్డాడు",
+      "result": {
+        "heard": "పనిచేస్తూ ఇరవై నిమిషాల క్రితం సడన్గా కిందపడ్డాడు"
+      },
+      "filled": [
+        "Fall"
+      ],
+      "ms": 13149
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "heard": "బాడీ చాలా వేడిగా డ్రై గా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు",
+      "result": {
+        "heard": "బాడీ చాలా వేడిగా డ్రై గా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు",
+        "yes": [],
+        "no": []
+      },
+      "ms": 25162
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "heard": "బాడీ చాలా వేడిగా డ్రైగా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు",
+      "result": {
+        "heard": "బాడీ చాలా వేడిగా డ్రైగా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు",
+        "yes": [],
+        "no": []
+      },
+      "ms": 19042
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "heard": "చాలా వేడిగా డ్రైగా ఉంది",
+      "result": {
+        "heard": "చాలా వేడిగా డ్రైగా ఉంది",
+        "yes": [],
+        "no": []
+      },
+      "ms": 10689
+    }
+  ],
+  "voice": "Telugu India (te_IN), offline",
+  "second": "హలో ఎమర్జెన్సీ ఇది అంబులెన్స్ నుంచి ప్రీవల్ హ్యాండ్ఓవర్ మేము ఒక నలభై నాలుగు సంవత్సరాల మేల్ పేషెంట్ని తీసుకొస్తున్నం ఎండలో పనిచస్తూ ఇరవై నిమిషాల క్రితం సరగా కిందపడ్డాడు అతనికి బాడీ చాలా వేడిగా ద్రాయిగా ఉంది కొంచెం కన్ఫ్యూజ్ గా ఉన్నాడు అతనికి సల్ఫా డ్రగ్స్ అలర్జీ ఉంది వైటల్స్పి నూట రెండుై అరవై ఎనిమిది పల్స్ నూట ఇరవై నాలుగు ఎి తొంభై ఆరు పర్సెంట్ షుగర్ తొంభై రెండు బాడీ కూల్ చేయడానికి తది క్లాక్ వేసి ఐవి ఫ్లూయిడ్ స్టార్ట్ చేసాము మేము పదకొండు నిమిషాల్లో రీచ్ అవుతామ",
+  "secondMs": 102451,
+  "readBack": [],
+  "confirmed": "tap",
+  "decided": {
+    "patient.age": [
+      44
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "eta_minutes": [
+      11
+    ],
+    "allergies": [
+      "Sulfa"
+    ],
+    "vitals.pulse": [
+      124
+    ],
+    "vitals.blood_glucose": [
+      92
+    ],
+    "vitals.consciousness": [
+      "Confused"
+    ],
+    "interventions": [
+      "IV line",
+      "IV fluids"
+    ],
+    "vitals.blood_pressure": [
+      "102/68"
+    ],
+    "vitals.spo2": [
+      96
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "symptoms": [
+      "Pain"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "allergies",
+    "vitals.pulse",
+    "vitals.blood_glucose",
+    "vitals.consciousness",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "vitals.blood_pressure": "నూట రెండు బై అరవై ఎనిమిది",
+    "vitals.spo2": "తొంభై ఆరు పర్సెంట్",
+    "chief_complaint": "పనిచేస్తూ ఇరవై నిమిషాల క్రితం సడన్గా కిందపడ్డాడు"
+  }
+}

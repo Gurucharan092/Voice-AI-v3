@@ -1,0 +1,833 @@
+{
+  "id": "HD-1AD90A3DAB",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-16T14:18:31.972952+00:00",
+  "updated_at": "2026-12-16T14:18:31.972952+00:00",
+  "transcript": {
+    "file_name": "GH_TEST_008.m4a",
+    "text": "A man 61 years old, fell from a ladder 15 minutes ago, right arm is broken with a cut in his head, no known allergies, he takes blood pressure tablets, his BP is 152 over 94, his pulse is 96, breathing rate is 18, SPO2 is 97, he is in a confused state. I have put a splint on his arm and a bandage on his head. We will be arriving in the hospital in another seven minutes",
+    "language": "en",
+    "language_probability": 0.599,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 0.24,
+        "end": 27.56,
+        "text": "A man 61 years old, fell from a ladder 15 minutes ago, right arm is broken with a cut in his head, no known allergies, he takes blood pressure tablets, his BP is 152 over 94, his pulse is 96, breathing rate is 18, SPO2 is 97, he is in a confused state.",
+        "avg_logprob": -0.28,
+        "no_speech_prob": 0.77,
+        "compression_ratio": 1.38,
+        "words": [
+          {
+            "text": "A",
+            "start": 0.24,
+            "end": 0.74,
+            "probability": 0.075
+          },
+          {
+            "text": "man",
+            "start": 0.74,
+            "end": 1.02,
+            "probability": 0.898
+          },
+          {
+            "text": "61",
+            "start": 1.02,
+            "end": 1.66,
+            "probability": 0.676
+          },
+          {
+            "text": "years",
+            "start": 1.66,
+            "end": 1.98,
+            "probability": 0.92
+          },
+          {
+            "text": "old,",
+            "start": 1.98,
+            "end": 2.42,
+            "probability": 0.985
+          },
+          {
+            "text": "fell",
+            "start": 3.46,
+            "end": 3.84,
+            "probability": 0.958
+          },
+          {
+            "text": "from",
+            "start": 3.84,
+            "end": 4.1,
+            "probability": 0.979
+          },
+          {
+            "text": "a",
+            "start": 4.1,
+            "end": 4.48,
+            "probability": 0.924
+          },
+          {
+            "text": "ladder",
+            "start": 4.48,
+            "end": 4.96,
+            "probability": 0.887
+          },
+          {
+            "text": "15",
+            "start": 4.96,
+            "end": 5.36,
+            "probability": 0.947
+          },
+          {
+            "text": "minutes",
+            "start": 5.36,
+            "end": 5.66,
+            "probability": 0.853
+          },
+          {
+            "text": "ago,",
+            "start": 5.66,
+            "end": 6.06,
+            "probability": 0.99
+          },
+          {
+            "text": "right",
+            "start": 6.48,
+            "end": 6.76,
+            "probability": 0.843
+          },
+          {
+            "text": "arm",
+            "start": 6.76,
+            "end": 7.0,
+            "probability": 0.985
+          },
+          {
+            "text": "is",
+            "start": 7.0,
+            "end": 7.14,
+            "probability": 0.935
+          },
+          {
+            "text": "broken",
+            "start": 7.14,
+            "end": 7.54,
+            "probability": 0.987
+          },
+          {
+            "text": "with",
+            "start": 7.54,
+            "end": 8.26,
+            "probability": 0.654
+          },
+          {
+            "text": "a",
+            "start": 8.26,
+            "end": 8.38,
+            "probability": 0.879
+          },
+          {
+            "text": "cut",
+            "start": 8.38,
+            "end": 8.56,
+            "probability": 0.926
+          },
+          {
+            "text": "in",
+            "start": 8.56,
+            "end": 8.74,
+            "probability": 0.979
+          },
+          {
+            "text": "his",
+            "start": 8.74,
+            "end": 8.9,
+            "probability": 0.993
+          },
+          {
+            "text": "head,",
+            "start": 8.9,
+            "end": 9.28,
+            "probability": 0.992
+          },
+          {
+            "text": "no",
+            "start": 10.66,
+            "end": 11.32,
+            "probability": 0.895
+          },
+          {
+            "text": "known",
+            "start": 11.32,
+            "end": 11.62,
+            "probability": 0.99
+          },
+          {
+            "text": "allergies,",
+            "start": 11.62,
+            "end": 12.32,
+            "probability": 0.754
+          },
+          {
+            "text": "he",
+            "start": 13.3,
+            "end": 13.78,
+            "probability": 0.915
+          },
+          {
+            "text": "takes",
+            "start": 13.78,
+            "end": 14.14,
+            "probability": 0.968
+          },
+          {
+            "text": "blood",
+            "start": 14.14,
+            "end": 14.4,
+            "probability": 0.934
+          },
+          {
+            "text": "pressure",
+            "start": 14.4,
+            "end": 14.74,
+            "probability": 0.992
+          },
+          {
+            "text": "tablets,",
+            "start": 14.74,
+            "end": 15.24,
+            "probability": 0.963
+          },
+          {
+            "text": "his",
+            "start": 16.1,
+            "end": 16.38,
+            "probability": 0.678
+          },
+          {
+            "text": "BP",
+            "start": 16.38,
+            "end": 16.7,
+            "probability": 0.981
+          },
+          {
+            "text": "is",
+            "start": 16.7,
+            "end": 17.12,
+            "probability": 0.991
+          },
+          {
+            "text": "152",
+            "start": 17.12,
+            "end": 18.34,
+            "probability": 0.939
+          },
+          {
+            "text": "over",
+            "start": 18.34,
+            "end": 18.6,
+            "probability": 0.201
+          },
+          {
+            "text": "94,",
+            "start": 18.6,
+            "end": 19.2,
+            "probability": 0.99
+          },
+          {
+            "text": "his",
+            "start": 19.8,
+            "end": 19.96,
+            "probability": 0.859
+          },
+          {
+            "text": "pulse",
+            "start": 19.96,
+            "end": 20.24,
+            "probability": 0.994
+          },
+          {
+            "text": "is",
+            "start": 20.24,
+            "end": 20.48,
+            "probability": 0.972
+          },
+          {
+            "text": "96,",
+            "start": 20.48,
+            "end": 21.08,
+            "probability": 0.992
+          },
+          {
+            "text": "breathing",
+            "start": 21.64,
+            "end": 21.84,
+            "probability": 0.971
+          },
+          {
+            "text": "rate",
+            "start": 21.84,
+            "end": 22.2,
+            "probability": 0.991
+          },
+          {
+            "text": "is",
+            "start": 22.2,
+            "end": 22.48,
+            "probability": 0.984
+          },
+          {
+            "text": "18,",
+            "start": 22.48,
+            "end": 22.86,
+            "probability": 0.99
+          },
+          {
+            "text": "SPO2",
+            "start": 24.08,
+            "end": 24.72,
+            "probability": 0.656
+          },
+          {
+            "text": "is",
+            "start": 24.72,
+            "end": 24.88,
+            "probability": 0.969
+          },
+          {
+            "text": "97,",
+            "start": 24.88,
+            "end": 25.5,
+            "probability": 0.992
+          },
+          {
+            "text": "he",
+            "start": 25.82,
+            "end": 26.02,
+            "probability": 0.973
+          },
+          {
+            "text": "is",
+            "start": 26.02,
+            "end": 26.24,
+            "probability": 0.959
+          },
+          {
+            "text": "in",
+            "start": 26.24,
+            "end": 26.52,
+            "probability": 0.993
+          },
+          {
+            "text": "a",
+            "start": 26.52,
+            "end": 26.66,
+            "probability": 0.956
+          },
+          {
+            "text": "confused",
+            "start": 26.66,
+            "end": 27.0,
+            "probability": 0.998
+          },
+          {
+            "text": "state.",
+            "start": 27.0,
+            "end": 27.56,
+            "probability": 0.999
+          }
+        ]
+      },
+      {
+        "start": 28.36,
+        "end": 35.14,
+        "text": "I have put a splint on his arm and a bandage on his head. We will be arriving in the hospital in another seven minutes",
+        "avg_logprob": -0.23,
+        "no_speech_prob": 0.284,
+        "compression_ratio": 1.26,
+        "words": [
+          {
+            "text": "I",
+            "start": 28.36,
+            "end": 28.8,
+            "probability": 0.601
+          },
+          {
+            "text": "have",
+            "start": 28.8,
+            "end": 28.96,
+            "probability": 0.945
+          },
+          {
+            "text": "put",
+            "start": 28.96,
+            "end": 29.2,
+            "probability": 0.947
+          },
+          {
+            "text": "a",
+            "start": 29.2,
+            "end": 29.44,
+            "probability": 0.99
+          },
+          {
+            "text": "splint",
+            "start": 29.44,
+            "end": 30.14,
+            "probability": 0.947
+          },
+          {
+            "text": "on",
+            "start": 30.14,
+            "end": 30.3,
+            "probability": 0.976
+          },
+          {
+            "text": "his",
+            "start": 30.3,
+            "end": 30.5,
+            "probability": 0.99
+          },
+          {
+            "text": "arm",
+            "start": 30.5,
+            "end": 30.72,
+            "probability": 0.965
+          },
+          {
+            "text": "and",
+            "start": 30.72,
+            "end": 31.2,
+            "probability": 0.954
+          },
+          {
+            "text": "a",
+            "start": 31.2,
+            "end": 31.32,
+            "probability": 0.932
+          },
+          {
+            "text": "bandage",
+            "start": 31.32,
+            "end": 31.7,
+            "probability": 0.967
+          },
+          {
+            "text": "on",
+            "start": 31.7,
+            "end": 31.86,
+            "probability": 0.995
+          },
+          {
+            "text": "his",
+            "start": 31.86,
+            "end": 32.04,
+            "probability": 0.993
+          },
+          {
+            "text": "head.",
+            "start": 32.04,
+            "end": 32.26,
+            "probability": 0.996
+          },
+          {
+            "text": "We",
+            "start": 32.64,
+            "end": 32.78,
+            "probability": 0.738
+          },
+          {
+            "text": "will",
+            "start": 32.78,
+            "end": 32.92,
+            "probability": 0.845
+          },
+          {
+            "text": "be",
+            "start": 32.92,
+            "end": 33.02,
+            "probability": 0.997
+          },
+          {
+            "text": "arriving",
+            "start": 33.02,
+            "end": 33.34,
+            "probability": 0.993
+          },
+          {
+            "text": "in",
+            "start": 33.34,
+            "end": 33.56,
+            "probability": 0.959
+          },
+          {
+            "text": "the",
+            "start": 33.56,
+            "end": 33.64,
+            "probability": 0.599
+          },
+          {
+            "text": "hospital",
+            "start": 33.64,
+            "end": 33.98,
+            "probability": 0.986
+          },
+          {
+            "text": "in",
+            "start": 33.98,
+            "end": 34.26,
+            "probability": 0.936
+          },
+          {
+            "text": "another",
+            "start": 34.26,
+            "end": 34.46,
+            "probability": 0.989
+          },
+          {
+            "text": "seven",
+            "start": 34.46,
+            "end": 34.8,
+            "probability": 0.318
+          },
+          {
+            "text": "minutes",
+            "start": 34.8,
+            "end": 35.14,
+            "probability": 0.995
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [
+      {
+        "text": "A",
+        "start": 0.24,
+        "end": 0.74,
+        "probability": 0.075
+      },
+      {
+        "text": "over",
+        "start": 18.34,
+        "end": 18.6,
+        "probability": 0.201
+      },
+      {
+        "text": "seven",
+        "start": 34.46,
+        "end": 34.8,
+        "probability": 0.318
+      }
+    ],
+    "warnings": [],
+    "audio_duration_sec": 36.52,
+    "preprocess_ms": 99,
+    "asr_ms": 6280,
+    "real_time_factor": 0.17,
+    "model": "small",
+    "compute_type": "int8",
+    "device": "cpu",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": 61,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "patient.sex": {
+      "value": "male",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.blood_pressure": {
+      "value": "152/94",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.pulse": {
+      "value": 96,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.respiratory_rate": {
+      "value": 18,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.spo2": {
+      "value": 97,
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.blood_glucose": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": 7,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Whisper was unsure of this number. Please confirm."
+    },
+    "symptom_onset": {
+      "value": "about 15 minutes ago",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "chief_complaint": {
+      "value": "fell from ladder",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.consciousness": {
+      "value": "confused",
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptoms": {
+      "value": [
+        "broken arm",
+        "cut on head"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "medical_history": {
+      "value": [
+        "takes blood pressure tablets"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "allergies": {
+      "value": [
+        "none"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "interventions": {
+      "value": [
+        "splint on arm",
+        "bandage on head"
+      ],
+      "status": "extracted",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    }
+  },
+  "needs_review": [
+    "eta_minutes"
+  ],
+  "missing_fields": [
+    "vitals.blood_glucose"
+  ],
+  "notes": [
+    "no known allergies",
+    "takes blood pressure tablets"
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "61 years",
+            "status": "extracted"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "male",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "about 15 minutes ago",
+            "status": "extracted"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "7 minutes [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "fell from ladder",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "broken arm, cut on head",
+            "status": "extracted"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "takes blood pressure tablets",
+            "status": "extracted"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "none known",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "152/94 mmHg",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "96 per minute",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "18 per minute",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "97%",
+            "status": "extracted"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "not stated",
+            "status": "missing"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "confused",
+            "status": "extracted"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "splint on arm, bandage on head",
+            "status": "extracted"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: 61 years\n  Sex: male\n\nT: Time\n  Started: about 15 minutes ago\n  Arriving in: 7 minutes [PLEASE CONFIRM]\n\nM: Mechanism or complaint\n  Main problem: fell from ladder\n\nI: Injuries and relevant information\n  Symptoms: broken arm, cut on head\n  History: takes blood pressure tablets\n  Allergies: none known\n\nS: Signs\n  Blood pressure: 152/94 mmHg\n  Pulse: 96 per minute\n  Breathing rate: 18 per minute\n  SpO2: 97%\n  Blood glucose: not stated\n  Consciousness: confused\n\nT: Treatment\n  Given: splint on arm, bandage on head"
+  },
+  "timings": {
+    "preprocess_ms": 99,
+    "asr_ms": 6280,
+    "llm_ms": 4986,
+    "validation_ms": 20,
+    "report_ms": 0,
+    "total_ms": 11470,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper small",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2746,
+  "confirmed_at": null,
+  "case_id": null
+}

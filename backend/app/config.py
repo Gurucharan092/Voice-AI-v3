@@ -71,6 +71,38 @@ class Settings(BaseSettings):
     # Supabase. "auto" = on only while Supabase auth is not configured; "on" / "off" force it.
     demo_mode: str = "auto"
 
+    # The main model (English, and language detection) runs on the CPU.
+    local_whisper_device: str = "cpu"
+    # Models for Hindi and Tamil, chosen with scripts/compare_asr.py. Empty = LOCAL_WHISPER_MODEL. If one
+    # cannot be loaded, the main model is used and the paramedic is told.
+    local_whisper_model_hi: str = "large-v3-turbo"
+    local_whisper_model_ta: str = "itsskofficial/livewhisper-ta-medium"
+    # These are too slow on the CPU. "auto" = the Mac's GPU on Apple Silicon (experimental in CTranslate2;
+    # measured 2 to 2.7 times faster here with nearly the same text), otherwise the CPU.
+    local_whisper_device_hi_ta: str = "auto"
+    # Hindi and Tamil are fed to Whisper in pieces of at most this many seconds, cut at pauses (0 = whole
+    # recording). A model that gets stuck repeating a word then loses one piece, not the rest. English is
+    # better whole: in pieces, "blood pressure" on GH_TEST_001 became "bread pressure".
+    local_whisper_piece_seconds: float = 12.0
+    # Hindi and Tamil: the main model also writes the recording in English. The two versions check each other.
+    local_second_listen: bool = True
+    # --- Independent local AI services (app/services). Speech uses LOCAL_WHISPER_MODEL above. ---
+    # Ollama on this computer only. The live app still uses OLLAMA_* until the services are connected.
+    local_llm_url: str = "http://127.0.0.1:11434"
+    local_llm_model: str = "llama3.2:3b"
+    local_llm_timeout_sec: float = 120.0
+    # When Groq and Gemini fail on a new handover, the same recording goes through the local pipeline and the
+    # paramedic reviews it before it is sent. Used only where Faster-Whisper and its model are on the server.
+    local_pipeline_fallback: bool = True
+    # How long Ollama keeps the model in memory after a request ("0" frees it at once)
+    local_llm_keep_alive: str = "5m"
+    # Piper voices: <piper_voice_dir>/<voice>.onnx and .onnx.json. Empty = language not supported.
+    piper_voice_dir: str = "./models/piper"
+    piper_voice_en: str = "en_US-ljspeech-medium"
+    piper_voice_hi: str = ""
+    piper_voice_ta: str = ""
+    tts_output_dir: str = "./data/tts"
+
     @property
     def supabase_configured(self) -> bool:
         url = self.supabase_url.strip()

@@ -20,6 +20,12 @@ import httpx
 from app.config import get_settings
 
 PROVIDERS = ("groq", "gemini")
+
+
+class CloudAIFailedError(RuntimeError):
+    """Every cloud provider failed and this computer's own pipeline is ready to take the recording."""
+
+
 # A failure older than this no longer marks the provider down (a quota resets, a network blip ends)
 STALE_AFTER_SEC = 300.0
 PROBE_TIMEOUT_SEC = 5.0

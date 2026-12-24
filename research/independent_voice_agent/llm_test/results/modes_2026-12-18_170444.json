@@ -1,0 +1,797 @@
+{
+ "model": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+ "totals": {
+  "lists": {
+   "wanted": 35,
+   "missed": 8,
+   "invented": 4,
+   "not given listed": 0,
+   "seconds": 19.050038625995512
+  },
+  "proof": {
+   "wanted": 35,
+   "missed": 16,
+   "invented": 3,
+   "not given listed": 0,
+   "seconds": 41.3756839580019
+  }
+ },
+ "answers": [
+  {
+   "mode": "lists",
+   "case": "free_1_asthma",
+   "seconds": 7.6,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Breathing difficulty",
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty",
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "consciousness: Drowsy, wakes to voice"
+    ],
+    "invented": [
+     "consciousness: Confused"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "free_2_abdomen",
+   "seconds": 3.3,
+   "answer": {
+    "chief_complaint": [
+     "Abdominal pain",
+     "Vomiting"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Pain",
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "IV line",
+     "Painkiller (tablet or injection)",
+     "Glucose or dextrose"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Abdominal pain",
+     "Vomiting"
+    ],
+    "symptoms": [
+     "Pain",
+     "Vomiting"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV line",
+     "Painkiller (tablet or injection)",
+     "Glucose or dextrose"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Abdominal pain"
+    ],
+    "invented": [
+     "chief_complaint: Vomiting",
+     "interventions: Glucose or dextrose"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_car",
+   "seconds": 2.7,
+   "answer": {
+    "chief_complaint": [
+     "Road accident",
+     "Bleeding"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Road accident",
+     "Bleeding"
+    ],
+    "symptoms": [
+     "Bleeding"
+    ],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Broken bone"
+    ],
+    "invented": [
+     "medical_history: None known"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_stroke",
+   "seconds": 2.8,
+   "answer": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "symptoms": [
+     "Slurred speech"
+    ],
+    "medical_history": [
+     "Sulfa"
+    ],
+    "allergies": [
+     "Sulfa"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Slurred speech"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "Sulfa"
+    ],
+    "consciousness": [
+     "Confused"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [
+     "(not a list item, dropped) Sulfa"
+    ],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Weakness on one side",
+     "medical_history: High BP"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "lists",
+   "case": "script_bee",
+   "seconds": 2.5,
+   "answer": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "Allergic reaction"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Breathing difficulty"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+     "(not a list item, dropped) Allergic reaction"
+    ],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Allergic reaction",
+     "symptoms: Swelling",
+     "allergies: Penicillin"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "proof",
+   "case": "free_1_asthma",
+   "seconds": 9.6,
+   "answer": {
+    "chief_complaint": [
+     {
+      "item": "Breathing difficulty",
+      "words": "மூச்சு விட ரொம்ப கஷ்டமாக இருக்காங்க",
+      "meaning": "Breathing very difficult"
+     }
+    ],
+    "symptoms": [
+     {
+      "item": "Chest pain",
+      "words": "Chest pain",
+      "meaning": "Chest pain"
+     },
+     {
+      "item": "Dizzy or fainting",
+      "words": "மயக்கமாக இருக்காங்க",
+      "meaning": "is unconscious/fainted"
+     }
+    ],
+    "medical_history": [
+     {
+      "item": "Asthma",
+      "words": "ஆஸ்மா ஹிஸ்ட்ரி இருக்கு",
+      "meaning": "Asthma history exists"
+     }
+    ],
+    "allergies": [
+     {
+      "item": "None known",
+      "words": "வேறு எந்த அலர்ஜியும் இல்லை",
+      "meaning": "No other allergies"
+     }
+    ],
+    "consciousness": [
+     {
+      "item": "Confused",
+      "words": "கொஞ்சம் மயக்கமாக இருக்காங்க",
+      "meaning": "is a bit unconscious"
+     }
+    ],
+    "interventions": [
+     {
+      "item": "Oxygen",
+      "words": "நாங்கள் ஆக்சிஜன் மாஸ்க் போட்டிருக்கோம்",
+      "meaning": "We have put on oxygen mask"
+     },
+     {
+      "item": "Nebuliser",
+      "words": "ஒரு நெபிலைஸர் கொடுத்துருக்கோம்",
+      "meaning": "We have given a nebuliser"
+     }
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [
+     "Dizzy or fainting"
+    ],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen",
+     "Nebuliser"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [
+     "dropped, words not in transcript: Chest pain <- 'Chest pain'"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [
+     "changed Confused -> Alert and talking (is a bit unconscious)"
+    ],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Breathing difficulty",
+     "consciousness: Drowsy, wakes to voice"
+    ],
+    "invented": [
+     "consciousness: Alert and talking"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "proof",
+   "case": "free_2_abdomen",
+   "seconds": 7.6,
+   "answer": {
+    "chief_complaint": [
+     {
+      "item": "Abdominal pain",
+      "words": "வயிறு ரொம்ப வலிக்குதுன்னு சொன்னாங்க",
+      "meaning": "said the stomach is very painful"
+     },
+     {
+      "item": "Vomiting",
+      "words": "வாமிட்டிங் எடுத்துட்டு",
+      "meaning": "took vomiting"
+     }
+    ],
+    "symptoms": [
+     {
+      "item": "Pain",
+      "words": "வலி இருக்குன்னு சொன்னா",
+      "meaning": "said there is pain"
+     }
+    ],
+    "medical_history": [
+     {
+      "item": "Thyroid",
+      "words": "தைராய்டு ப்ராப்ளம் மட்டும் இருக்கு",
+      "meaning": "only thyroid problem exists"
+     }
+    ],
+    "allergies": [
+     {
+      "item": "None known",
+      "words": "வேறு எந்த அலர்ஜியும் இல்லை",
+      "meaning": "no other allergies"
+     }
+    ],
+    "consciousness": [
+     {
+      "item": "Alert and talking",
+      "words": "நல்லா சுயநலவோடு பேசிகிட்டு இருக்காங்க",
+      "meaning": "is talking consciously"
+     }
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Abdominal pain"
+    ],
+    "symptoms": [
+     "Pain"
+    ],
+    "medical_history": [
+     "Thyroid"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": []
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Abdominal pain",
+     "symptoms: Vomiting",
+     "interventions: IV line",
+     "interventions: Painkiller (tablet or injection)"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "proof",
+   "case": "script_car",
+   "seconds": 7.8,
+   "answer": {
+    "chief_complaint": [
+     {
+      "item": "Road accident",
+      "words": "ஒரு கார் ஆக்சிடெண்ட் ஆயிடுச்சு",
+      "meaning": "A car accident happened"
+     }
+    ],
+    "symptoms": [
+     {
+      "item": "Bleeding",
+      "words": "ரத்தம் நிறைய வருது",
+      "meaning": "A lot of blood is coming"
+     }
+    ],
+    "medical_history": [
+     {
+      "item": "None known",
+      "words": "அவருக்கு எந்த அலர்ஜியும் இல்லை",
+      "meaning": "He has no allergies"
+     }
+    ],
+    "allergies": [
+     {
+      "item": "None known",
+      "words": "அவருக்கு எந்த அலர்ஜியும் இல்லை",
+      "meaning": "He has no allergies"
+     }
+    ],
+    "consciousness": [
+     {
+      "item": "Alert and talking",
+      "words": "பேசுகிறாங்க",
+      "meaning": "They are talking"
+     }
+    ],
+    "interventions": [
+     {
+      "item": "Bandage",
+      "words": "பேண்டேஜ் போட்டிருக்காங்க",
+      "meaning": "A bandage has been put"
+     }
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Road accident"
+    ],
+    "symptoms": [],
+    "medical_history": [
+     "None known"
+    ],
+    "allergies": [
+     "None known"
+    ],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Bandage"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [
+     "dropped, meaning does not fit: Bleeding (A lot of blood is coming)"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "symptoms: Bleeding",
+     "symptoms: Broken bone"
+    ],
+    "invented": [
+     "medical_history: None known"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "proof",
+   "case": "script_stroke",
+   "seconds": 9.5,
+   "answer": {
+    "chief_complaint": [
+     {
+      "item": "Stroke signs",
+      "words": "வலது கை வலது கால் வேக ஆயிடுச்சு பேச்சு குளறுது வாய் ஒரு பக்கமா கோணிருக்கு",
+      "meaning": "Right hand right leg became fast, speech is slurred, mouth is turned to one side"
+     }
+    ],
+    "symptoms": [
+     {
+      "item": "Slurred speech",
+      "words": "பேச்சு குளறுது",
+      "meaning": "Speech is slurred"
+     },
+     {
+      "item": "Headache",
+      "words": "ஹிக் ப்பா இருக்கு",
+      "meaning": "Has headache"
+     }
+    ],
+    "medical_history": [
+     {
+      "item": "Allergic reaction",
+      "words": "சல்பா அலர்ஜி இருக்கு",
+      "meaning": "Has sulfa allergy"
+     }
+    ],
+    "consciousness": [
+     {
+      "item": "Alert and talking",
+      "words": "முழிச்சிட்டு தான் இருக்காரு ஆனா கொஞ்சம் கான்புஸெட் ஆ இருக்காரு",
+      "meaning": "Is awake but a little confused"
+     }
+    ],
+    "interventions": [
+     {
+      "item": "Oxygen",
+      "words": "ரெஸ்பிரேட்ரி ரேட் வந்து 18 எஸ்பிஓ டு நூ 96 பர்சன்ட்",
+      "meaning": "Respiratory rate is 18 SpO2 to 96 percent"
+     },
+     {
+      "item": "IV line",
+      "words": "இவ் லைன் போட்டாச்சு",
+      "meaning": "IV line was put"
+     }
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Stroke signs"
+    ],
+    "symptoms": [
+     "Slurred speech",
+     "Headache"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "IV line"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [],
+    "medical_history": [
+     "dropped, meaning does not fit: Allergic reaction (Has sulfa allergy)"
+    ],
+    "allergies": [],
+    "consciousness": [],
+    "interventions": [
+     "dropped, meaning does not fit: Oxygen (Respiratory rate is 18 SpO2 to 96 percent)"
+    ]
+   },
+   "score": {
+    "missed": [
+     "symptoms: Weakness on one side",
+     "medical_history: High BP",
+     "allergies: Sulfa",
+     "consciousness: Confused"
+    ],
+    "invented": [
+     "symptoms: Headache"
+    ],
+    "not given listed": []
+   }
+  },
+  {
+   "mode": "proof",
+   "case": "script_bee",
+   "seconds": 6.9,
+   "answer": {
+    "chief_complaint": [
+     {
+      "item": "Breathing difficulty",
+      "words": "மூச்சு விட கஷ்டமாக இருக்கு",
+      "meaning": "Breathing is difficult"
+     }
+    ],
+    "symptoms": [
+     {
+      "item": "Chest pain",
+      "words": "முகம் நீங்கிருக்கு",
+      "meaning": "Face is red"
+     }
+    ],
+    "medical_history": [
+     {
+      "item": "Asthma",
+      "words": "ஆஸ்மா இருக்கு",
+      "meaning": "Asthma is there"
+     }
+    ],
+    "allergies": [
+     {
+      "item": "Allergic reaction",
+      "words": "அலர்ஜி இருக்கு",
+      "meaning": "Allergy is there"
+     }
+    ],
+    "consciousness": [
+     {
+      "item": "Alert and talking",
+      "words": "முழிச்சிட்டு தான் இருக்காங்க பேசுறாங்க",
+      "meaning": "They are awake and talking"
+     }
+    ],
+    "interventions": [
+     {
+      "item": "Oxygen",
+      "words": "ஆக்ஸிஜன் போட்டாச்சு",
+      "meaning": "Oxygen was given"
+     }
+    ]
+   },
+   "ticks": {
+    "chief_complaint": [
+     "Breathing difficulty"
+    ],
+    "symptoms": [],
+    "medical_history": [
+     "Asthma"
+    ],
+    "allergies": [],
+    "consciousness": [
+     "Alert and talking"
+    ],
+    "interventions": [
+     "Oxygen"
+    ]
+   },
+   "other": {
+    "chief_complaint": [],
+    "symptoms": [
+     "dropped, meaning does not fit: Chest pain (Face is red)"
+    ],
+    "medical_history": [],
+    "allergies": [
+     "dropped, meaning does not fit: Allergic reaction (Allergy is there)"
+    ],
+    "consciousness": [],
+    "interventions": []
+   },
+   "score": {
+    "missed": [
+     "chief_complaint: Allergic reaction",
+     "symptoms: Breathing difficulty",
+     "symptoms: Swelling",
+     "allergies: Penicillin"
+    ],
+    "invented": [],
+    "not given listed": []
+   }
+  }
+ ]
+}

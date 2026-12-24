@@ -1,0 +1,131 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 1690154.960000001,
+  "stoppedAt": 1709703.1799999997,
+  "audio_sec": 19.1,
+  "firstAfterStopMs": 5210,
+  "firstWorkMs": 11961,
+  "first": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸ்ல இருந்து பேசறோம் அறுபத்தி ஒம்பது வயசு பெண் பேஷண்டை கூட்டிட்டு வரோம் பத்து நிமிஷம் முன்னாடி திடீர்னு மாய்க்கம் போட்டு போட்டாங்க காய் காய்ச்சல் இருக்கு எஸ்பிஓ டூ நைன்ட்டி ஃபைவ் பெர்சன்ட் போறேன்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        69
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        95
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Unconscious or fainted"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "fainting or dizziness",
+        "fever"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Dizzy or fainting",
+        "Fever"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    }
+  },
+  "notes": [
+    "The number 295 was spoken but is not used in any field. Please check."
+  ],
+  "second": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் அறுபத்தி ஒம்பது வயசு பெண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் பத்து நிமிஷம் முன்னாடி திடீர்னு மாய்க்கம் போட்டு போட்டாங்க காய் காய்ச்சல் இருக்கு எஸ்பிஓ டு நைன்ட்டி ஃபைவ் பர்சன்ட்",
+  "secondMs": 12414,
+  "decided": {}
+}

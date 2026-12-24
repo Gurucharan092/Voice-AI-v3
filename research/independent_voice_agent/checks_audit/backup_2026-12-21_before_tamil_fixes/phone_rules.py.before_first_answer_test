@@ -1,0 +1,153 @@
+"""From what the phone heard to the fields on the screen. Every value is a question to the paramedic, never a decision."""
+import json
+import re
+
+from app.utils.fact_check import check_extraction
+from spellings import normalise
+
+NUMBERS = ("patient.age", "symptom_onset", "eta_minutes", "vitals.blood_pressure", "vitals.pulse", "vitals.respiratory_rate", "vitals.spo2",
+           "vitals.blood_glucose", "vitals.temperature", "vitals.gcs")
+WORDS = ("patient.sex", "chief_complaint", "symptoms", "medical_history", "allergies", "vitals.consciousness", "interventions")
+NEEDED = ("patient.age", "patient.sex", "chief_complaint", "vitals.blood_pressure", "vitals.pulse", "vitals.spo2", "eta_minutes", "allergies",
+          "symptoms", "vitals.consciousness", "interventions")
+MORE = ((r"இர\s*நூ(?=[தற])", "இருநூ"), (r"குளுகோஸ்", "குளுக்கோஸ்"), (r"(?:நைன்ட்டி)", "நைன்டி"), (r"ட்வெண்ட்டி|டுவெண்ட்டி|டுவெண்டி|ட்வென்டி", "டுவென்ட்டி"),
+        (r"உடஞ்", "உடைஞ்"), (r"(ர|இர)த்தம்\s+(நிறைய|ரொம்ப)\s+", r"\2 \1த்தம் "), (r"முளி(?=ச்)", "முழி"))
+
+
+_NUMBER = r"(?:ஒன்|நூ|இரு|முப்|நாற்|நாப்|ஐம்|அம்ப|அறு|எழு|எண்|தொண்)"
+BEFORE = ((rf"ப்ப(?=\s+(?:வந்து\s+)?{_NUMBER})", "பிபி"), (r"(?:ஸ்போட்|ஸ்போ(?:\s+டூ?)?)(?:\s+நூ)?(?=\s+தொண்)", "எஸ்பிஓ டூ"), (r"(?<=டி )ஃபை(?=\s)", "ஃபைவ்"), (r"அம்\s+(?=[ஐஅ]ம்ப)", ""), (r"வய(?:சா|தா)ன(?=\s)", "வயசு"))
+
+
+def prepare(text, language):
+    # A word begun and said again: "மு முப்பது"
+    text = re.sub(r"(?<!\S)(\S{1,3})\s+(?=\1\S)", "", text)
+    if language != "ta":
+        return text
+    for pattern, word in BEFORE:
+        text = re.sub(rf"(?<!\S){pattern}", word, text) if not pattern.startswith("(?<") else re.sub(pattern, word, text)
+    text = normalise(text)
+    for pattern, word in MORE:
+        text = re.sub(pattern, word, text)
+    return text
+
+
+def _number(value):
+    m = re.match(r"(\d+) (minutes?|hours?) ago", str(value))
+    return int(m.group(1)) * (60 if m.group(2).startswith("hour") else 1) if m else value
+
+
+def _flat(r):
+    out = []
+    for x in [r.value, *(r.alternatives if r.alternatives_heard else [])]:
+        out += [str(i) for i in (x if isinstance(x, list) else [x]) if i not in (None, "")]
+    return list(dict.fromkeys(out))
+
+
+def read(texts, language):
+    """`texts`: one or two listens of the same speech. Returns {field: {options, ask, note}} and notes."""
+    reads = [check_extraction({}, prepare(t, language)) for t in texts if t.strip()]
+    fields, notes = {}, []
+    for name in NUMBERS:
+        heard = [[_number(x) for x in ([r[name].value] if r[name].value is not None else r[name].alternatives if r[name].alternatives_heard else [])] for _, r in reads]
+        options = list(dict.fromkeys(x for h in heard for x in h))
+        back = list(dict.fromkeys(_number(x) for _, r in reads for x in r[name].corrected_from if _number(x) not in options))
+        mentioned = any(r[name].status.value == "uncertain" for _, r in reads)
+        # A number the checks only guessed from a misheard word ("पच्चाईस" may mean 25) is always a question
+        guessed = next((r[name].reason for _, r in reads if r[name].value is None and r[name].alternatives and r[name].status.value == "uncertain" and r[name].reason), "")
+        note = ""
+        if guessed:
+            note = guessed
+        elif len(options) > 1:
+            note = "Heard in different ways. Choose the right one."
+        elif options and not all(heard):
+            note = "Heard in only one of two listens. Please check."
+        elif not options and mentioned:
+            note = "This was mentioned, but the number was not understood. Please enter it."
+        elif back:
+            note = f"Corrected while speaking, from {', '.join(map(str, back))}."
+        fields[name] = {"options": options, "note": note, "ask": bool(guessed) or len(options) > 1 or (bool(options) and not all(heard)) or (not options and mentioned)}
+    for name in WORDS:
+        options = list(dict.fromkeys(x for _, r in reads for x in _flat(r[name])))
+        options = [x for x in options if not any(x != y and x in y for y in options)]  # "bike accident" already says "accident"
+        reason = next((r[name].reason for _, r in reads if r[name].reason and not _flat(r[name])), "") or ""
+        if name == "interventions":
+            reason = next((r[name].reason for _, r in reads if r[name].reason and "not" in r[name].reason.lower() and "given" in r[name].reason), "") or ""
+        if name == "allergies" and "none" in options and len(options) > 1:
+            reason = "Both an allergy and no allergies were heard. Please listen again."
+        fields[name] = {"options": options, "note": reason, "ask": bool(reason) or (name in ("patient.sex", "vitals.consciousness") and len(options) > 1)}
+    for data, _ in reads:
+        for u in data.uncertainties:
+            if ("NOT given" in u or u.startswith("The number")) and not re.match(r"[a-z_.]+: ", u):
+                notes.append(u)
+    used = {d for f in fields.values() for x in f["options"] for d in re.findall(r"\d+", str(x))}
+    notes = [n for n in dict.fromkeys(notes) if not (n.startswith("The number") and n.split()[2] in used)]
+    if not fields["allergies"]["options"]:  # any allergy, not only those the checks know: the word as it was heard
+        said = [m.group(1) or m.group(2) or m.group(3) for t in texts for m in re.finditer(
+            r"(\S+)\s+(?:அலர்ஜி|அலெர்ஜி|எலர்ஜி)\s+இருக்|(?<!\S)(\S+)\s+(?:से\s+)?(?:एलर्जी|अलर्जी)\s+(?:है|हैं)(?!\S)|(?<!\S)(\S+)\s+(?:డ్రగ్స్?\s+)?(?:అలర్జీ|అలెర్జీ)\s+ఉంది", t)]
+        said = [x for x in said if x and x not in ("இருக்கு", "எந்த", "ஒரு", "ட்ரக்", "ட்ருக்", "है", "में", "को", "कोई", "ड्रग", "ఏ", "ఏమీ", "కానీ", "డ్రగ్", "డ్రగ్స్")]
+        if said:
+            fields["allergies"] = {"options": list(dict.fromkeys(said)), "ask": True, "note": "Written as it was heard. Please check the name."}
+    for name in NEEDED:  # an empty one is never passed over in silence
+        if not fields[name]["options"] and not fields[name]["note"]:
+            fields[name].update(ask=True, note="Not heard. Type it, or tap \"Not said\".")
+    seen, short = set(), []
+    for n in notes:  # both listens heard "painkiller ... NOT given"
+        about = n.rsplit('": ', 1)[-1]
+        if about not in seen or "NOT given" not in n:
+            short.append(n)
+        seen.add(about)
+    return {"fields": fields, "notes": short}
+
+
+def read_json(texts, language):
+    return json.dumps(read(json.loads(texts), language), ensure_ascii=False)
+
+
+# --- Spoken answers to the phone's questions (one detail at a time) ---
+# The answer is read with the same checks as a handover, by putting the detail's name around it:
+# "நூத்தி நாப்பது பை தொண்ணூறு" asked for BP is read as "BP நூத்தி நாப்பது பை தொண்ணூறு".
+ASKED_AS = {"patient.age": "{} years old", "vitals.blood_pressure": "BP {}", "vitals.pulse": "pulse {}", "vitals.respiratory_rate": "respiratory rate {}",
+            "vitals.spo2": "SpO2 {}", "vitals.blood_glucose": "sugar {}", "vitals.temperature": "temperature {}", "vitals.gcs": "GCS {}",
+            "eta_minutes": "reaching the hospital in {} minutes", "symptom_onset": "{} minutes ago"}
+# "Not checked", "don't know", "skip": the detail stays empty, and the paramedic sees that on the screen
+SKIP = re.compile(r"\b(?:skip|next|not\s+(?:checked|done|taken|measured|known)|don'?t\s+know|no\s+idea|unknown)\b"
+                  r"|पता\s*नहीं|नहीं\s*(?:लिया|देखा|चेक)|मालूम\s*नहीं|தெரியல|தெரியாது|எடுக்கல|பாக்கல|செக்\s*பண்ணல|తెలియదు|తెలీదు|చూడలేదు|చెక్\s*చేయలేదు", re.I)
+
+
+MINUTES = re.compile(r"\s*(?:\bminutes?\b|\bmins?\b|நிமி\S*|मिनट\S*|मिनिट\S*|నిమిష\S*)", re.I)
+HOURS = re.compile(r"\s*(?:\bhours?\b|\bhrs?\b|மணி(?:\s*நேர\S*)?|घंट\S*|గంట\S*)", re.I)
+
+
+def answer(name, text, language):
+    """What a spoken answer says about one detail. Numbers come back like `read`; treatments as given / not given."""
+    from app.utils.not_given import TREATMENTS, _state
+    text = text.strip()
+    if not text:
+        return {"heard": "", "options": [], "ask": True, "note": "Nothing was heard."}
+    if SKIP.search(text):
+        return {"heard": text, "skip": True}
+    if name in ASKED_AS:
+        said, asked = text, ASKED_AS[name]
+        if name == "eta_minutes":  # "பத்து நிமிஷம்": the template already says minutes
+            said = MINUTES.sub(" ", text)
+        elif name == "symptom_onset" and (MINUTES.search(text) or HOURS.search(text)):
+            said = MINUTES.sub(" minutes", HOURS.sub(" hours", text))
+            asked = "{} ago"
+        f = read([asked.format(said)], language)["fields"][name]
+        if not f["options"]:
+            f.update(ask=True, note="Not understood. Please type it.")
+        return {"heard": text, **f}
+    if name == "interventions":
+        given, not_given = [], []
+        for key, (_, said) in TREATMENTS.items():
+            state = _state(said, text)[0]
+            if state in ("yes", "both"):
+                given.append(key.lower())
+            if state in ("no", "both"):
+                not_given.append(key.lower())
+        return {"heard": text, "given": given, "not_given": not_given}
+    return {"heard": text}  # the other lists are read on the phone with the list picker
+
+
+def answer_json(name, text, language):
+    return json.dumps(answer(name, text, language), ensure_ascii=False)

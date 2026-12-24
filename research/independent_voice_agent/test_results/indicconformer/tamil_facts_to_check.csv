@@ -1,0 +1,33 @@
+recording,fact,clear_today,clear_new_12s
+GH_TEST_005,female,no,yes
+GH_TEST_005,diabetic,no,yes
+GH_TEST_005,took insulin,yes,no
+GH_TEST_005,had not eaten,yes,yes
+GH_TEST_005,sweating,no,no
+GH_TEST_005,faint,no,yes
+GH_TEST_005,penicillin allergy,yes,yes
+GH_TEST_005,confused,yes,yes
+GH_TEST_005,talking,yes,yes
+GH_TEST_005,IV line,yes,yes
+GH_TEST_005,dextrose,no,yes
+GH_TEST_006,man,yes,yes
+GH_TEST_006,bike,yes,yes
+GH_TEST_006,accident,no,yes
+GH_TEST_006,left leg,no,yes
+GH_TEST_006,broken,yes,yes
+GH_TEST_006,pain,yes,yes
+GH_TEST_006,awake,no,yes
+GH_TEST_006,talking,yes,yes
+GH_TEST_006,no drug allergies,no,yes
+GH_TEST_006,painkiller,no,yes
+GH_TEST_006,splint,yes,yes
+GH_TEST_010,man,yes,yes
+GH_TEST_010,fell from stairs,yes,yes
+GH_TEST_010,right arm,no,yes
+GH_TEST_010,broken,yes,yes
+GH_TEST_010,vomited,yes,yes
+GH_TEST_010,diabetic,no,yes
+GH_TEST_010,no drug allergies,no,yes
+GH_TEST_010,awake,no,yes
+GH_TEST_010,talking,yes,yes
+GH_TEST_010,bandage,yes,yes

@@ -1,0 +1,570 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1764,
+  "offline": true,
+  "startedAt": 30387.27499999851,
+  "stoppedAt": 95343.70999999344,
+  "audio_sec": 64.5,
+  "firstAfterStopMs": 5178,
+  "firstWorkMs": 47689,
+  "first": "हलो इमरजेंसी एमबुलेंस से बोल रहे हैं हम एक उनचालीस साल के पुरुष को ला रहे हैं फिफ्टीन मिनट्स पहले घर में गिर गए घिर गए और दायन पैर में तेज़ दर्द है उन्हें पहले से शुगर और बी पी की दवा तो है ब है तो प है एस पी ओ टू नाइंटी सिक्स परसेंटेज है शुगर वन सेवेंटी नाइन है स् ल है दे दिया है हम ट्वेलव मिनट में हॉस्पिटल पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [],
+      "note": "Your answer \"मरीज उनचालीस साल की है\": Not understood. Please type it.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Your answer \"ब्प एक सौ छियालस बाई तिरासी है\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "Your answer \"ओन नॉट आइट\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        96
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        179
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Fall"
+      ],
+      "info": "",
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Your answer \"त पैर में तेज दर्द है\": maybe Chest pain, Broken bone, Weakness on one side, Abdominal pain, Pain, Headache. Please check and tap.",
+      "ask": true,
+      "denied": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Chest pain",
+        "Broken bone",
+        "Weakness on one side",
+        "Abdominal pain",
+        "Pain",
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "takes blood pressure medicine",
+        "diabetes",
+        "high blood pressure"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "High BP",
+        "Diabetes"
+      ],
+      "info": "",
+      "suggested": [
+        "High BP",
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "पेनिसिलिन"
+      ],
+      "ask": true,
+      "note": "Your answer \"ह\": not understood. Please tap or type it.",
+      "heardLabels": [
+        "पेनिसिलिन"
+      ],
+      "info": "",
+      "suggested": [
+        "पेनिसिलिन",
+        "Penicillin"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Guessed, not clearly heard: Alert and talking. Check, then tap \"Looks right\".",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "painkiller"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Painkiller (tablet or injection)"
+      ],
+      "info": "",
+      "suggested": [
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "patient.age",
+      "question": "मरीज़ की उम्र क्या है?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 13774
+    },
+    {
+      "name": "patient.age",
+      "question": "मरीज़ की उम्र क्या है?",
+      "heard": "उनचालीस",
+      "result": {
+        "heard": "उनचालीस",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 7173
+    },
+    {
+      "name": "eta_minutes",
+      "question": "कितने मिनट में अस्पताल पहुँचेंगे?",
+      "heard": "बारह मिनट में पहुँंच जाएंगे",
+      "result": {
+        "heard": "बारह मिनट में पहुँंच जाएंगे",
+        "options": [
+          12
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        12
+      ],
+      "ms": 16693
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह",
+        "yes": [],
+        "no": []
+      },
+      "ms": 13316
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "पैर में स्प्लिंट लगा दिया है और दर्द की दवा दे दिया है",
+      "result": {
+        "heard": "पैर में स्प्लिंट लगा दिया है और दर्द की दवा दे दिया है"
+      },
+      "ms": 17997
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "पीप न फोर्ट सिक्स बा आटी थ्री",
+      "result": {
+        "heard": "पीप न फोर्ट सिक्स बा आटी थ्री",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10816
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "पल्स ओन हंडरेड एंड आइट",
+      "result": {
+        "heard": "पल्स ओन हंडरेड एंड आइट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 13165
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "मरीज हो हो होश में है और जवाब भी दे रहे हैं",
+      "result": {
+        "heard": "मरीज हो हो होश में है और जवाब भी दे रहे हैं"
+      },
+      "filled": [
+        "Alert and talking"
+      ],
+      "ms": 21530
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "हमने पैर में स्प्लिंट लगा दिया और दर्द की दवा दे दिया",
+      "result": {
+        "heard": "हमने पैर में स्प्लिंट लगा दिया और दर्द की दवा दे दिया",
+        "given": [
+          "painkiller",
+          "splint"
+        ],
+        "not_given": []
+      },
+      "filled": [
+        "Painkiller (tablet or injection)",
+        "Splint"
+      ],
+      "ms": 21688
+    },
+    {
+      "name": "patient.age",
+      "question": "मरीज़ की उम्र क्या है?",
+      "heard": "मरीज उनचालीस साल की है",
+      "result": {
+        "heard": "मरीज उनचालीस साल की है",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 48701
+    },
+    {
+      "name": "patient.age",
+      "question": "मरीज़ की उम्र क्या है?",
+      "heard": "थर्टी नाइन ईयर ओल्ड",
+      "result": {
+        "heard": "थर्टी नाइन ईयर ओल्ड",
+        "options": [
+          39
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        39
+      ],
+      "ms": 6966
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह",
+        "yes": [],
+        "no": []
+      },
+      "ms": 13214
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह"
+      },
+      "ms": 13472
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "बी पी ओन फोर्टी सिक्स बाई आइटी थ्री",
+      "result": {
+        "heard": "बी पी ओन फोर्टी सिक्स बाई आइटी थ्री",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11651
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "ओन नॉट आइट",
+      "result": {
+        "heard": "ओन नॉट आइट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10935
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "नाइनेटी सिक्स पर्सेंट",
+      "result": {
+        "heard": "नाइनेटी सिक्स पर्सेंट",
+        "options": [
+          96
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        96
+      ],
+      "ms": 11535
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "शुगर कितनी है?",
+      "heard": "ओन सेवंटी नाइन",
+      "result": {
+        "heard": "ओन सेवंटी नाइन",
+        "options": [
+          179
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        179
+      ],
+      "ms": 12868
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "पहले घर में गिर गए और दायन पैर में तेज दर्द है",
+      "result": {
+        "heard": "पहले घर में गिर गए और दायन पैर में तेज दर्द है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 20351
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "उनको उन्हें ब्प और शुगर के दवा ले रहे है",
+      "result": {
+        "heard": "उनको उन्हें ब्प और शुगर के दवा ले रहे है"
+      },
+      "ms": 21868
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ब्प एक सौ छियालस बाई तिरासी है",
+      "result": {
+        "heard": "ब्प एक सौ छियालस बाई तिरासी है",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 18995
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "पल्स एक सौ आठ है",
+      "result": {
+        "heard": "पल्स एक सौ आठ है",
+        "options": [
+          108
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        108
+      ],
+      "ms": 8695
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "गायन पैर में तेज दर्द है",
+      "result": {
+        "heard": "गायन पैर में तेज दर्द है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 8989
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह"
+      },
+      "ms": 12557
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "बीपी एक सौ छियालीस बई तिरासी",
+      "result": {
+        "heard": "बीपी एक सौ छियालीस बई तिरासी",
+        "options": [
+          "146/83"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "146/83"
+      ],
+      "ms": 12682
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "त पैर में तेज दर्द है",
+      "result": {
+        "heard": "त पैर में तेज दर्द है",
+        "yes": [],
+        "no": []
+      },
+      "ms": 7406
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "उन्हें पेनिसिलिन का एलर्जी है",
+      "result": {
+        "heard": "उन्हें पेनिसिलिन का एलर्जी है"
+      },
+      "filled": [
+        "Penicillin"
+      ],
+      "ms": 11814
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "हलो इमरजेंसी एम्बुलेंस से बोल रहे हैं हम एक उनचालस साल के पुरुष को ला रहे हैं फिफ्टीन मिनट्स पहले घर में गिर गए गिर गए और दायन पैर उन्हें पहले से शुगर और बीपी की दवा चल रही है पेनिसिलिन से अलर्जी है कॉन्शियस है और पूरी तरह अलर्ट भी है बीपी है शता है स्प््रिंट लगा दिया है और दर्द की दवा दे दिया है हम ट्वेलव मिनट में हॉस्पिटल पहुँच जाएंगे",
+  "secondMs": 189094,
+  "decided": {
+    "eta_minutes": [
+      12
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Painkiller (tablet or injection)",
+      "Splint"
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      15
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "medical_history": [
+      "High BP",
+      "Diabetes"
+    ],
+    "patient.age": [
+      39
+    ],
+    "vitals.spo2": [
+      96
+    ],
+    "vitals.blood_glucose": [
+      179
+    ],
+    "vitals.pulse": [
+      108
+    ],
+    "vitals.blood_pressure": [
+      "146/83"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "symptoms": [
+      "Pain",
+      "Pain in right leg"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.sex",
+    "symptom_onset",
+    "chief_complaint",
+    "medical_history"
+  ],
+  "filled_by_answer": {
+    "eta_minutes": "बारह मिनट में पहुँंच जाएंगे",
+    "vitals.consciousness": "मरीज हो हो होश में है और जवाब भी दे रहे हैं",
+    "interventions": "हमने पैर में स्प्लिंट लगा दिया और दर्द की दवा दे दिया",
+    "patient.age": "थर्टी नाइन ईयर ओल्ड",
+    "vitals.spo2": "नाइनेटी सिक्स पर्सेंट",
+    "vitals.blood_glucose": "ओन सेवंटी नाइन",
+    "vitals.pulse": "पल्स एक सौ आठ है",
+    "vitals.blood_pressure": "बीपी एक सौ छियालीस बई तिरासी",
+    "allergies": "उन्हें पेनिसिलिन का एलर्जी है"
+  }
+}

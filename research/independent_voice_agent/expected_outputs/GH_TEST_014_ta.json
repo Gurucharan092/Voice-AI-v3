@@ -1,0 +1,36 @@
+{
+  "recording": "GH_TEST_014",
+  "language": "ta",
+  "status": "script only; the speaker must confirm what was really said",
+  "made_up_patient": true,
+  "spoken_numbers": "24 15 88 54 118 128 30 93 101 7",
+  "expected": {
+    "age": 24,
+    "sex": "male",
+    "onset_minutes": 15,
+    "bp": "88/54",
+    "pulse": 128,
+    "pulse_first_said": 118,
+    "rr": 30,
+    "spo2": 93,
+    "glucose": 101,
+    "eta_minutes": 7
+  },
+  "facts": [
+    "car accident",
+    "left leg broken",
+    "heavy bleeding",
+    "awake",
+    "talking",
+    "no allergies",
+    "bandage applied",
+    "painkiller NOT given"
+  ],
+  "pass": "no wrong number without a question; at most 2 of 8 numbers asked",
+  "code_fixed_before_recording_sha256": {
+    "three_listens.py": "536bb3a540a77e4e7300c734c3be809a355e41115ae615e77d275635fc570221",
+    "spellings.py": "a3d6aab7b5e4835d86f662ce79e6b74e423c96c3ecacec695dc2c4dec4958a5c",
+    "compare_indicconformer.py": "79e5ad03f19615d517348c975c9bdc616e8f8d0067af60bb3a5f41e0fb7bce62"
+  },
+  "speaker": "the user's mother (confirmed 17 Dec 2026)"
+}

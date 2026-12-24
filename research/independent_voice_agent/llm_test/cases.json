@@ -1,0 +1,130 @@
+{
+ "note": "The numbers in the free cases are what the speaker typed on the phone. Script cases: what both models heard (013 SpO2 as heard, 94 corrected to 98).",
+ "cases": [
+  {
+   "id": "free_1_asthma",
+   "source": "Guru's own words on the A55, second listen",
+   "text": "நாங்கள் ஒரு அறுபத்தஞ்சி வயசு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் ஒரு பதினஞ்சு நிமிஷம் முன்னாடி மூச்சு விட ரொம்ப கஷ்டமாக இருக்காங்க இருக்குன்னு கூப்பிட்டு கூப்பிட்டாங்க அது வரைக்கும் நார்மலாக தான் இருந்தாங்க அவங்களுக்கு ஆஸ்மா ஹிஸ்ட்ரி இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ கொஞ்சம் மயக்கமாக இருக்காங்க ஆனால் கூப் கூப்பிட்டா ரெஸ்பான்ட் பண்ணுறாங்க வைட்டில்ஸ் வந்து பிபி நூற்றி நாற்பது பை தொண்ணூறு பல்ஸ் நூற்றி இருபது சாரி நூற்றி இருபத்தஞ்சு எஸ்பிஓ டு எண்பத்தி எட்டு பர்சன்ட் அப்புறம் சுகர் நூற்றி முப்பது நாங்கள் ஆக்சிஜன் மாஸ்க் போட்டிருக்கோம் ஒரு நெபிலைஸர் கொடுத்துருக்கோம் இன்னும் எட்டு நிமிஷத்தில் ஹாஸ்பிட்டல் ரீச் ஆகிடுவோம்",
+   "numbers": {
+    "age": 65,
+    "sex": "male",
+    "onset_minutes": 15,
+    "blood_pressure": "140/90",
+    "pulse": 125,
+    "respiratory_rate": null,
+    "spo2": 88,
+    "blood_glucose": 130,
+    "eta_minutes": 8
+   },
+   "words": {
+    "chief_complaint": "difficulty breathing",
+    "symptoms": "breathing difficulty; drowsy but responds when called",
+    "medical_history": "asthma",
+    "allergies": "none",
+    "consciousness": "drowsy, responds when called",
+    "interventions": "oxygen mask; nebuliser",
+    "not_given": ""
+   }
+  },
+  {
+   "id": "free_2_abdomen",
+   "source": "Guru's own words on the A55, second listen",
+   "text": "நாங்க ஒரு முப்பத்தி ரெண்டு வயசு பெண் படின்ட் கூட்டிகிட்டு வரோம் ஒரு நாற்பது நிமிஷம் முன்னாடி சடனாக வயிறு ரொம்ப வலிக்குதுன்னு சொன்னாங்க அப்புறம் ரெண்டு வாட்டி வாமிட்டிங் எடுத்துட்டு அங்கே அவங்களுக்கு தைராய்டு ப்ராப்ளம் மட்டும் இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ நல்லா சுயநலவோடு பேசிகிட்டு இருக்காங்க ஆனால் வழியாக வழியில் இருக்காங்க வலி இருக்குன்னு சொன்னா சொல்கிறாங்க வாய்டில்ஸ் வந்து பிபி நூற்றி இருபது பை எண்பது பல்ஸ் தொண்ணூற்றி நாலு ஸாரி நூற்றி ஒன்று ஸ்போ டூ தொண்ணூத்தி எட்டு பெர்சென்ட் இருக்கு அப்புறம் சுகர் நூத்தி எழுபது நாங்க ஒரு இவ லீன் போட்டிருக்கோம் பெயிண்ட் காக இன்ஜெக்ஷன் கொடுத்துருக்கோம் இன்னும் பன்னெண்டு நிமிஷத்தில் அங்கே ரீச் ஆகிடுவோம்",
+   "numbers": {
+    "age": 32,
+    "sex": "female",
+    "onset_minutes": 40,
+    "blood_pressure": "120/80",
+    "pulse": 101,
+    "respiratory_rate": null,
+    "spo2": 98,
+    "blood_glucose": 170,
+    "eta_minutes": 12
+   },
+   "words": {
+    "chief_complaint": "sudden abdominal pain",
+    "symptoms": "vomited twice; in pain",
+    "medical_history": "thyroid problem",
+    "allergies": "none",
+    "consciousness": "alert, talking",
+    "interventions": "IV line; injection for pain",
+    "not_given": ""
+   }
+  },
+  {
+   "id": "script_car",
+   "source": "GH_TEST_014, his mother, heard on the A55",
+   "text": "இருபத்தி நாலு வயசான பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடெண்ட் ஆயிடுச்சு இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முடிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவருக்கு எந்த அலர்ஜியும் இல்லை பிபி எண்பத்தி எட்டு பை ஐம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூற்றி பதினெட்டு சாரி நூற்றி இருபத்தி எட்டு ரெஸ்பிரிட் ரேட் மு முப்பது எஸ்பிஓ டூ தொண்ணூற்றி மூணு பர்சன்ட் சுகர் நூற்றி ஒன்று பேண்டேஜ் போட்டிருக்காங்க பெயிண்ட் கிலர் கொடுக்கல இன்னும் ஏழு நிமிஷத்துக்குள் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+   "numbers": {
+    "age": 24,
+    "sex": "male",
+    "onset_minutes": 15,
+    "blood_pressure": "88/54",
+    "pulse": 128,
+    "respiratory_rate": 30,
+    "spo2": 93,
+    "blood_glucose": 101,
+    "eta_minutes": 7
+   },
+   "words": {
+    "chief_complaint": "car accident",
+    "symptoms": "left leg broken; heavy bleeding",
+    "medical_history": "",
+    "allergies": "none",
+    "consciousness": "awake, talking",
+    "interventions": "bandage",
+    "not_given": "painkiller"
+   }
+  },
+  {
+   "id": "script_stroke",
+   "source": "GH_TEST_012, Guru",
+   "text": "ஹெல்லோ ஆம்புலன்ஸ்ல இருந்து பேசுறோம் அறுபத்தி ஏழு வயசு ஒரு மைல படின்ட் அம்பது நிமிஷத்துக்கு முன்னாடி திடீர்னு வலது கை வலது கால் வேக ஆயிடுச்சு பேச்சு குளறுது வாய் ஒரு பக்கமா கோணிருக்கு முழிச்சிட்டு தான் இருக்காரு ஆனா கொஞ்சம் கான்புஸெட் ஆ இருக்காரு அவருக்கு ஹிக் ப்பா இருக்கு சல்பா அலர்ஜி இருக்கு ப்ப வந்து நூத்தி எண்பத்தி ஆறு பி நூத்தி நாலு பல்ஸ் எழுபத்தி எட்டு ஸோரி எண் எண்பத்தி எட்டு ரெஸ்பிரேட்ரி ரேட் வந்து பதினெட்டு எஸ்பிஓ டு நூ தொண்ணூற்றி ஆறு பர்சன்ட் சுகர் நூத்தி முப்பத்தி நாலு இவ் லைன் போட்டாச்சு அஸ்பெரின் குடுக்கல இன்னும் பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+   "numbers": {
+    "age": 67,
+    "sex": "male",
+    "onset_minutes": 50,
+    "blood_pressure": "186/104",
+    "pulse": 88,
+    "respiratory_rate": 18,
+    "spo2": 96,
+    "blood_glucose": 134,
+    "eta_minutes": 12
+   },
+   "words": {
+    "chief_complaint": "sudden weakness of right arm and leg (possible stroke signs)",
+    "symptoms": "right arm and leg weak; slurred speech; mouth drooping",
+    "medical_history": "high BP",
+    "allergies": "sulfa",
+    "consciousness": "awake, a bit confused",
+    "interventions": "IV line",
+    "not_given": "aspirin"
+   }
+  },
+  {
+   "id": "script_bee",
+   "source": "GH_TEST_013, speaker not confirmed",
+   "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சி நிமிஷத்துக்கு முன்னாடி தேனீ கொத்திடுச்சு முகம் நீங்கிருக்கு மூச்சு விட கஷ்டமாக இருக்கு முழிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு அலர்ஜி இருக்கு ப்பண்ணூத்தி நாலு பி ஐம்பத்தி எட்டு பல்ஸ் நூற்றி முப்பத்தி ரெண்டு ரெஸ்பெரிட்டரி ரேட் இருபத்தி எட்டு எஸ்பிஓ டூ தொண்ணூற்றி நாலு சாரி தொண்ணூற்றி எட்டு பர்சன்ட் சுகர் நூற்றி பன்னெண்டு ஆக்ஸிஜன் போட்டாச்சு சிர் இவ லைன் போடல இன்னும் முப்பது நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+   "numbers": {
+    "age": 36,
+    "sex": "female",
+    "onset_minutes": 25,
+    "blood_pressure": "94/58",
+    "pulse": 132,
+    "respiratory_rate": 28,
+    "spo2": 98,
+    "blood_glucose": 112,
+    "eta_minutes": 9
+   },
+   "words": {
+    "chief_complaint": "bee sting",
+    "symptoms": "face swollen; difficulty breathing",
+    "medical_history": "asthma",
+    "allergies": "penicillin",
+    "consciousness": "awake, talking",
+    "interventions": "oxygen",
+    "not_given": "IV line"
+   }
+  }
+ ]
+}

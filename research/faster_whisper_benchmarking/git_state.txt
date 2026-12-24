@@ -1,0 +1,49 @@
+commit a431c10c4efb22cf7d0a17759d4c9bfa54642982
+branch main
+
+ M .env.example
+ M .gitignore
+ M backend/app/ai_status.py
+ M backend/app/asr.py
+ M backend/app/config.py
+ M backend/app/db.py
+ M backend/app/extract.py
+ M backend/app/main.py
+ M backend/app/pipeline.py
+ M backend/requirements-local.txt
+ M backend/tests/conftest.py
+ M frontend/src/App.tsx
+ M frontend/src/lib/api.ts
+ M frontend/src/pages/Emt.tsx
+?? "Claude outputs/"
+?? backend/app/local_ai_api.py
+?? backend/app/schemas/
+?? backend/app/services/
+?? backend/app/utils/
+?? backend/scripts/check_asr.py
+?? backend/scripts/check_llm.py
+?? backend/scripts/check_pipeline.py
+?? backend/scripts/check_tts.py
+?? backend/scripts/compare_asr.py
+?? backend/scripts/get_voice.py
+?? backend/scripts/setup_local_ai.sh
+?? backend/tests/audio_tests/
+?? backend/tests/fixtures/
+?? backend/tests/llm_cases.json
+?? backend/tests/llm_real_answers.json
+?? backend/tests/pipeline_real_run_1.json
+?? backend/tests/test_cloud_fallback.py
+?? backend/tests/test_fact_check_english.py
+?? backend/tests/test_fact_check_hindi_tamil.py
+?? backend/tests/test_fact_check_tamil.py
+?? backend/tests/test_local_ai_api.py
+?? backend/tests/test_local_pipeline.py
+?? backend/tests/test_number_words.py
+?? backend/tests/test_second_listen.py
+?? backend/tests/test_service_asr.py
+?? backend/tests/test_service_llm.py
+?? backend/tests/test_service_tts.py
+?? docs/LOCAL_AI.md
+?? frontend/src/lib/localHandover.ts
+?? frontend/src/pages/LocalHandover.tsx
+?? start_local.sh

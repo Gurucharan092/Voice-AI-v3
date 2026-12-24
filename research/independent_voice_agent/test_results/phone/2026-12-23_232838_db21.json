@@ -1,0 +1,456 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "en",
+  "threads": 1,
+  "twoSecondsMs": 671,
+  "offline": false,
+  "startedAt": 32421.515000000596,
+  "stoppedAt": 76340.65999999642,
+  "audio_sec": 43.4,
+  "firstAfterStopMs": 523,
+  "firstWorkMs": 9947,
+  "first": "Hello emergency. This is the ambulance crew. We are bringing a seventy year old female. Fifty minutes ago, she had sudden weakness on the right side and slurred speech. History of diabetes and high blood pressure, no kidney disease, allergy to sulfur drugs, She is drowsy and wakes only two voice BP one hundred eighty over one hundred pulse eighty eight. Rpiry rate twenty SPO to ninety five percent sugar one hundred and forty. we have placed an IV line aspirin n given we will reach in eight minutes.",
+  "fields": {
+    "patient.age": {
+      "options": [
+        70,
+        17
+      ],
+      "note": "Your answer \"Clear old female.\": Not understood. Please type it.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        50,
+        15
+      ],
+      "note": "English \"-teen\" and \"-ty\" numbers sound alike (13 and 30). Which one was said?",
+      "ask": true
+    },
+    "eta_minutes": {
+      "options": [
+        8
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "180/100"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        20
+      ],
+      "note": "Your answer \"O twenty Pulse.\": Unusual value. Please check it was heard right.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        95
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        140,
+        114
+      ],
+      "note": "English \"-teen\" and \"-ty\" numbers sound alike (13 and 30). Which one was said?",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "Stroke signs"
+      ],
+      "note": "Only this was named. Is it the main problem?",
+      "ask": true,
+      "words": [
+        "Stroke signs"
+      ],
+      "heardLabels": [
+        "Stroke signs"
+      ],
+      "info": "",
+      "suggested": [
+        "Stroke signs"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "sudden weakness on the right side and slurred speech",
+        "weakness on one side",
+        "slurred speech"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Weakness on one side",
+        "Slurred speech"
+      ],
+      "info": "",
+      "suggested": [
+        "Weakness on one side",
+        "Slurred speech"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "diabetes",
+        "high blood pressure"
+      ],
+      "note": "Said as NOT present: Kidney disease. Tap it only if it is present.",
+      "ask": true,
+      "denied": [
+        "kidney disease"
+      ],
+      "heardLabels": [
+        "Diabetes",
+        "High BP"
+      ],
+      "info": "Said as not present: Kidney disease.",
+      "suggested": [
+        "Diabetes",
+        "High BP"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "An allergy was mentioned but not captured. Please confirm.",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Sulfa",
+        "Aspirin"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "drowsy"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Drowsy, wakes to voice"
+      ],
+      "info": "",
+      "suggested": [
+        "Drowsy, wakes to voice"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "aspirin",
+        "iv line"
+      ],
+      "note": "Your answer \"Treatment given.\": not understood. Please tap or type it.",
+      "ask": true,
+      "heardLabels": [
+        "Aspirin",
+        "IV line"
+      ],
+      "info": "",
+      "suggested": [
+        "Aspirin",
+        "IV line"
+      ]
+    }
+  },
+  "notes": [
+    "The number 20 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "patient.age",
+      "question": "How old is the patient?",
+      "heard": "Sventy eight year old female.",
+      "result": {
+        "heard": "Sventy eight year old female.",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 12376
+    },
+    {
+      "name": "symptom_onset",
+      "question": "How many minutes ago did it start?",
+      "heard": "Fifty minutes ago.",
+      "result": {
+        "heard": "Fifty minutes ago.",
+        "options": [
+          50
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        50
+      ],
+      "ms": 10435
+    },
+    {
+      "name": "chief_complaint",
+      "question": "What is the main problem?",
+      "heard": "A sudden weakness on the right side and slred the speech.",
+      "result": {
+        "heard": "A sudden weakness on the right side and slred the speech.",
+        "words": [
+          "Stroke signs"
+        ],
+        "ask": false
+      },
+      "filled": [
+        "Stroke signs"
+      ],
+      "ms": 10738
+    },
+    {
+      "name": "medical_history",
+      "question": "Any past illness, like diabetes, BP or asthma?",
+      "heard": "History of Diabetes and High blood pressure No kidney disease.",
+      "result": {
+        "heard": "History of Diabetes and High blood pressure No kidney disease.",
+        "yes": [
+          "diabetes",
+          "high blood pressure"
+        ],
+        "no": [
+          "kidney disease"
+        ]
+      },
+      "filled": [
+        "Diabetes",
+        "High BP"
+      ],
+      "ms": 12982
+    },
+    {
+      "name": "allergies",
+      "question": "Any allergies?",
+      "heard": "Sulfur drugs.",
+      "result": {
+        "heard": "Sulfur drugs."
+      },
+      "filled": [
+        "Sulfa"
+      ],
+      "ms": 6661
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "What is the sugar?",
+      "heard": "one hundred and forty.",
+      "result": {
+        "heard": "one hundred and forty.",
+        "options": [
+          140
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        140
+      ],
+      "ms": 10144
+    },
+    {
+      "name": "patient.age",
+      "question": "How old is the patient?",
+      "heard": "Clear old female.",
+      "result": {
+        "heard": "Clear old female.",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 6569
+    },
+    {
+      "name": "patient.age",
+      "question": "How old is the patient?",
+      "heard": "Seventy year old female.",
+      "result": {
+        "heard": "Seventy year old female.",
+        "options": [
+          70
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        70
+      ],
+      "ms": 7903
+    }
+  ],
+  "voice": "English Australia (en_AU), offline",
+  "second": "Hello emergency. This is the ambulance crew. We are bringing a seventy year old female. Fifty minutes ago, she had sudden weakness on the right side and slurred speech. History of diabetes and high blood pressure, no kidney disease, allergy to sulfur drugs, she is drowsy and wakes only two vys BP one hundred eighty over one hundred pulse eighty eight respirat rate twenty SPO to ninety five percent sugar one hundred and forty. we have placed an IV line aspirin nod given. we will reach in eight minutes.",
+  "secondMs": 77469,
+  "readBack": [
+    {
+      "reading": 14,
+      "voice": "English Australia (en_AU), offline",
+      "ms": 165958
+    },
+    {
+      "question": "Is everything correct? Say yes, or say which detail is wrong.",
+      "heard": "Yes.",
+      "reply": {
+        "heard": "Yes.",
+        "yes": true
+      }
+    },
+    {
+      "reading": 14,
+      "voice": "English Australia (en_AU), offline",
+      "ms": 227453
+    },
+    {
+      "question": "Is everything correct? Say yes, or say which detail is wrong.",
+      "heard": "Al",
+      "reply": {
+        "heard": "Al"
+      }
+    },
+    {
+      "question": "Which detail is wrong?",
+      "heard": "O twenty Pulse.",
+      "reply": {
+        "heard": "O twenty Pulse.",
+        "field": "vitals.pulse",
+        "result": {
+          "heard": "O twenty",
+          "options": [
+            20
+          ],
+          "note": "Unusual value. Please check it was heard right.",
+          "ask": true
+        }
+      }
+    },
+    {
+      "reading": 14,
+      "voice": "English Australia (en_AU), offline",
+      "ms": 325005
+    },
+    {
+      "question": "Is everything correct? Say yes, or say which detail is wrong.",
+      "heard": "Statement.",
+      "reply": {
+        "heard": "Statement."
+      }
+    },
+    {
+      "question": "Which detail is wrong?",
+      "heard": "Treatment given.",
+      "reply": {
+        "heard": "Treatment given.",
+        "field": "interventions",
+        "result": {
+          "heard": "given",
+          "given": [],
+          "not_given": []
+        }
+      }
+    },
+    {
+      "tapped": "all correct",
+      "ms": 397474
+    }
+  ],
+  "confirmed": "tap",
+  "decided": {
+    "symptom_onset": [
+      50
+    ],
+    "chief_complaint": [
+      "Stroke signs"
+    ],
+    "medical_history": [
+      "Diabetes",
+      "High BP"
+    ],
+    "allergies": [
+      "Sulfa"
+    ],
+    "vitals.blood_glucose": [
+      140
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "eta_minutes": [
+      8
+    ],
+    "symptoms": [
+      "Weakness on one side",
+      "Slurred speech"
+    ],
+    "vitals.blood_pressure": [
+      "180/100"
+    ],
+    "vitals.pulse": [
+      120
+    ],
+    "vitals.spo2": [
+      95
+    ],
+    "vitals.consciousness": [
+      "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+      "IV line"
+    ],
+    "patient.age": [
+      70
+    ]
+  },
+  "filled_by_voice": [
+    "patient.sex",
+    "eta_minutes",
+    "symptoms",
+    "vitals.blood_pressure",
+    "vitals.spo2",
+    "vitals.consciousness"
+  ],
+  "filled_by_answer": {
+    "symptom_onset": "Fifty minutes ago.",
+    "chief_complaint": "A sudden weakness on the right side and slred the speech.",
+    "medical_history": "History of Diabetes and High blood pressure No kidney disease.",
+    "allergies": "Sulfur drugs.",
+    "vitals.blood_glucose": "one hundred and forty.",
+    "patient.age": "Seventy year old female."
+  }
+}

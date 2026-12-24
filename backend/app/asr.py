@@ -392,8 +392,12 @@ async def transcribe_audio(
     filename: Optional[str] = None,
     content_type: Optional[str] = None,
     transcript_hint: Optional[str] = None,
+    cloud_only: bool = False,
 ) -> ASRResult:
-    """Transcribe ambulance audio via Groq Whisper, Gemini Audio, local faster-whisper, or browser hint."""
+    """Transcribe ambulance audio via Groq Whisper, Gemini Audio, local faster-whisper, or browser hint.
+
+    cloud_only: raise CloudAIFailedError when both cloud providers fail, so the local pipeline can take over.
+    """
     settings = get_settings()
     ext = _infer_extension(filename, content_type)
     safe_name = f"handover{ext}"
@@ -410,7 +414,7 @@ async def transcribe_audio(
     # With the phone's transcript in hand, do not wait for providers already known to be down
     # (each one would cost a full timeout); they are retried once their failure goes stale.
     # Same when this computer's own Whisper can take over.
-    has_fallback = bool(cleaned_hint) or local_asr_available()
+    has_fallback = cloud_only or bool(cleaned_hint) or local_asr_available()
     skip = {p for p in ("groq", "gemini") if has_fallback and ai_status.is_down(p)}
     if skip:
         errors.append(f"skipped (down): {', '.join(sorted(skip))}")
@@ -434,6 +438,9 @@ async def transcribe_audio(
     except Exception as exc:
         ai_status.record_failure("gemini", exc=exc)
         errors.append(f"gemini-audio: {_describe(exc)}")
+
+    if cloud_only:
+        raise ai_status.CloudAIFailedError("; ".join(errors))
 
     # While the model is still loading (first run downloads it) or failed to load, the phone's own
     # transcript is used instead of waiting on it

@@ -1,0 +1,37 @@
+[
+ {
+  "file": "SHORT_hi.wav",
+  "language": "hi",
+  "name": "Speed check (10 s)"
+ },
+ {
+  "file": "SHORT_ta.wav",
+  "language": "ta",
+  "name": "Speed check (10 s)"
+ },
+ {
+  "file": "GH_TEST_012.wav",
+  "language": "ta",
+  "name": "Tamil 1: stroke, your voice (73 s)"
+ },
+ {
+  "file": "GH_TEST_014.wav",
+  "language": "ta",
+  "name": "Tamil 2: car accident, your mother (41 s)"
+ },
+ {
+  "file": "GH_TEST_013.wav",
+  "language": "ta",
+  "name": "Tamil 3: bee sting (69 s)"
+ },
+ {
+  "file": "GH_TEST_002.wav",
+  "language": "hi",
+  "name": "Hindi 1: asthma (54 s)"
+ },
+ {
+  "file": "GH_TEST_011.wav",
+  "language": "hi",
+  "name": "Hindi 2: fall on stairs (82 s)"
+ }
+]

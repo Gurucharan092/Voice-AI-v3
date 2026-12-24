@@ -1,0 +1,202 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1364,
+  "offline": false,
+  "startedAt": 473110.4799999967,
+  "stoppedAt": 546361.5600000024,
+  "audio_sec": 72.8,
+  "firstAfterStopMs": 2822,
+  "firstWorkMs": 43976,
+  "first": "नमस्ते हॉस्पिटल हम एक छब्बीस साल की महिला को ल रहे हैं पंद्रह मिनट पहले बाइक स्लिप होने से सड़क दुर्घटना हुई है सर पर चोट लगी है और बेहोशी जैसी हालत है आवास द देने पर आ कि कोल रही हैं दायन हाथ में फ़्रैक्चर लगा रहे हैं को कोई पुरानी बीमारी नहीं है और अलर्जी भी नहीं है बी पी एक सौ हाथ पर भ्टर पल्स एक सौ चौबीस शुगर एक सौ अ्ठारह ए स्पीओटू नब्बे परसेंट नेक कॉलर और स्प्रिंट लगा दिया है ड्रेसिंग हो चुकी है हम आठ मिनट में पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [
+        26
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        8
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        124
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        90
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        100
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "accident"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Road accident"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "injury: head",
+        "fainted or unconscious",
+        "broken bone: arm"
+      ],
+      "note": "The second listen changed this. Please confirm again.",
+      "ask": true,
+      "suggested": [
+        "injury: head",
+        "Dizzy or fainting",
+        "Broken bone"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "An allergy was mentioned but not captured. Please confirm.",
+      "ask": true,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "not conscious"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Bandage",
+        "Neck collar"
+      ]
+    }
+  },
+  "notes": [
+    "The number 72 was spoken but is not used in any field. Please check."
+  ],
+  "second": "नमस्ते हॉस्पिटल हम एक छब्बीस साल की महिला को ला रहे हैं पंद्रह मिनट पहले बाइक स्लिप होने से सड़क दुर्घटना हुई है सर पर चोट लगी है और बेहोशी जैसी हालत है आवास दी देने पर आखक कोल रही हैं दायन हाथ में फ्रैक्चर लगा रहे हैं को कोई पुरानी बीमारी नहीं है और अलर्जी भी नहीं है बी पी एक सौ हाथ पर बहत्तर पल्स एक सौ चौबीस शुगर एक सौ अ्ठारह स्पीओटू नब्बे परसेंट नेक कॉलर और स्प्रिंट लगा दिया है ड्रेसिंग हो चुकी है हम आठ मिनट में पहुँच जाएंगे",
+  "secondMs": 45770,
+  "decided": {
+    "patient.age": [
+      26
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      15
+    ],
+    "eta_minutes": [
+      8
+    ],
+    "chief_complaint": [
+      "Road accident"
+    ],
+    "medical_history": [
+      "None known"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "108/72"
+    ],
+    "vitals.pulse": [
+      124
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      90
+    ],
+    "vitals.blood_glucose": [
+      118
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+      "Bandage",
+      "Neck collar",
+      "Splint"
+    ],
+    "symptoms": [
+      "injury: head",
+      "Dizzy or fainting",
+      "Broken bone"
+    ]
+  }
+}

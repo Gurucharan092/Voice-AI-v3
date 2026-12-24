@@ -11,6 +11,7 @@ from app import usage
 from app import ai_status
 from app.config import get_settings
 from app.schema import ATMIST, ExtractionFlag, Vitals
+from app.utils.not_given import said_not_given
 
 NUMBER_WORDS = {
     # English
@@ -771,6 +772,7 @@ def _rule_based_fallback_parse(normalized_transcript: str, question_id: Optional
         label
         for label, kws in treatment_terms
         if any(re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", lower) for k in kws)
+        and not said_not_given(kws, lower)  # "we did not give aspirin"
     ]
     # A drug named as an allergy was not given: "allergic to paracetamol" or the answer
     # "paracetamol" to the allergy question must never show up as a treatment.
@@ -909,8 +911,12 @@ async def extract_atmist(
     transcript: str,
     question_id: Optional[str] = None,
     is_update: bool = False,
+    cloud_only: bool = False,
 ) -> ExtractionOutcome:
-    """Extract & validate ATMIST JSON: Groq -> Gemini -> local Ollama -> deterministic rules parser."""
+    """Extract & validate ATMIST JSON: Groq -> Gemini -> local Ollama -> deterministic rules parser.
+
+    cloud_only: raise CloudAIFailedError when both cloud providers fail, so the local pipeline can take over.
+    """
     settings = get_settings()
     normalized = _join_answer_numbers(normalize_transcript(transcript), question_id)
     user_prompt = _build_user_prompt(normalized, question_id=question_id, is_update=is_update)
@@ -968,6 +974,9 @@ async def extract_atmist(
         )
     except Exception as exc:
         errors.append(f"gemini: {_describe(exc)}")
+
+    if cloud_only:
+        raise ai_status.CloudAIFailedError("; ".join(errors))
 
     # Local: Ollama (only when OLLAMA_BASE_URL is set, e.g. docker-compose.local-ai.yml)
     if settings.local_llm_configured:

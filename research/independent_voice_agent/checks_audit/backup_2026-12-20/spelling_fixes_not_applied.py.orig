@@ -1,0 +1,24 @@
+from pathlib import Path
+def edit(f,*prs):
+    p=Path(f); s=p.read_text(encoding='utf-8')
+    for a,b in prs:
+        assert s.count(a)==1,(f,s.count(a),a[:70]); s=s.replace(a,b)
+    p.write_text(s,encoding='utf-8')
+edit('app/utils/number_words.py',
+ ('பன்னெண்டு பன்னிரண்டு"','பன்னெண்டு பன்னிரண்டு பனிரெண்டு பன்னிரெண்டு பனிரண்டு பனெண்டு"'),
+ ('இருநூத்தி எரநூத்தி இருநூற்றி"','இருநூத்தி எரநூத்தி இருநூற்றி இரநூறு இரநூத்தி இரநூற்றி"'),
+ ('''    for w in ("hundred", "sau", "सौ", *TE_TIMES_HUNDRED.split()):''','''    # Run together in speech: இருபத்தி + அஞ்சு = இருபத்தஞ்சு (GH_TEST_013)
+    for tens, prefixes in TA_PREFIX.items():
+        for p in prefixes.split():
+            if p.endswith("த்தி"):
+                stem = p[:-1]
+                for v, ends in {1: "ொண்ணு ொன்னு", 5: "ஞ்சு ஞ்சி", 6: "ாறு", 7: "ேழு", 8: "ெட்டு", 9: "ொம்பது ொன்பது"}.items():
+                    for e in ends.split():
+                        add(stem + e, _WHOLE, tens + v, "ta")
+    for w in ("hundred", "sau", "सौ", *TE_TIMES_HUNDRED.split()):'''))
+edit('app/utils/fact_check.py',
+ (r'(?:ரெஸ்\S*\s*)?ரேட்)"',r'(?:ரெஸ்\S*\s*)?(?<!பல்ஸ் )(?<!பல்ச் )(?<!ஹார்ட் )ரேட்)"'),
+ (r'|பல்ஸ்|பல்ச்|',r'|பல்ஸ்(?:\s*ரேட்)?|பல்ச்(?:\s*ரேட்)?|ஹார்ட்\s*ரேட்|'),
+ (r'(?:nimishathu?la|நிமிஷத்து?ல)"',r'(?:nimi\s+|நிமி\s+)?(?:nimishathu?(?:la|kk?ulla?)|நிமிஷத்து?(?:ல|க்குள்))"'),
+ (r'|ஆக்ஸி\S*\s*(?:கொடு',r'|ஆக்[ஸச]ி\S*\s*(?:கொடு'),
+ (r'अवक्स|ஆக்ஸி"',r'अवक्स|ஆக்[ஸச]ி"'))

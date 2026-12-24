@@ -1,0 +1,366 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1361,
+  "offline": true,
+  "startedAt": 129829.56000000238,
+  "stoppedAt": 198871.58000000566,
+  "audio_sec": 68.6,
+  "firstAfterStopMs": 3159,
+  "firstWorkMs": 41580,
+  "first": "नमस्ते हॉस्पिटल हम एक चौसठ साल की महिला को ला रहे हैं चालीस मिनट पहले नींद की गोलियाँ ज़्यादा का ली उन्हें पहले स्ट्रोक हैं फिर अलर्जी नहीं है सिर्फ चिकोटे काटने पर सिर्फ चिकोटे काटने पर हिलटे हैं शुगर दो सौ सात पल्स सौ पच्चीस एस पी ओ टो अतानवे परर्सेंट बी पी एक सौ सोलह बाईक्या इक्यानवे दर्द का इंजेक्शन दिया है हमने हम नौ मिनट में हॉस्पिटल पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [
+        64
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        40
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        9
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "116/91"
+      ],
+      "note": "Your answer \"ब्प एक सौ सोलह बाई\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        125
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [],
+      "note": "Your answer \"नइन अठानवे पर्सेंट\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        207
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Poisoning or overdose"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Your answer \"ह\": not understood. Please tap or type it.",
+      "ask": true,
+      "denied": [],
+      "heardLabels": [],
+      "info": "",
+      "suggested": []
+    },
+    "medical_history": {
+      "options": [
+        "stroke"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Previous stroke"
+      ],
+      "info": "",
+      "suggested": [
+        "Previous stroke"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "Your answer \"पेन इंजेक्शन दे दिया है\": not understood. Please tap or type it.",
+      "ask": true,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Your answer \"सिर्फ चिकोटी काटने पर हिलते हैं\": maybe Wakes only to a pinch. Please check and tap.",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Wakes only to a pinch"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "painkiller"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Painkiller (tablet or injection)"
+      ],
+      "info": "",
+      "suggested": [
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह",
+        "yes": [],
+        "no": []
+      },
+      "ms": 12721
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ब्प ओन सिक्स्तीन बाय नाइनेटी ओन",
+      "result": {
+        "heard": "ब्प ओन सिक्स्तीन बाय नाइनेटी ओन",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 16208
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "सपो तो नाइनेटी आइट पर्सेंट",
+      "result": {
+        "heard": "सपो तो नाइनेटी आइट पर्सेंट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 14782
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "मरीज रेसपोनस ओनली",
+      "result": {
+        "heard": "मरीज रेसपोनस ओनली"
+      },
+      "ms": 18822
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "ह",
+      "result": {
+        "heard": "ह",
+        "yes": [],
+        "no": []
+      },
+      "ms": 12806
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "पेन इंजेक्शन दे दिया है",
+      "result": {
+        "heard": "पेन इंजेक्शन दे दिया है"
+      },
+      "ms": 10978
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ब्प एक सौ सोलह बाई",
+      "result": {
+        "heard": "ब्प एक सौ सोलह बाई",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11133
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "प टू अतानवे पर्सेंट",
+      "result": {
+        "heard": "प टू अतानवे पर्सेंट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 9946
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "मरीज सिर्फ चिकौटे काटने पर हिलते हैं",
+      "result": {
+        "heard": "मरीज सिर्फ चिकौटे काटने पर हिलते हैं"
+      },
+      "ms": 14115
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "पेन इंजेक्शन दे दिया है",
+      "result": {
+        "heard": "पेन इंजेक्शन दे दिया है"
+      },
+      "ms": 10243
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "नइन अठानवे पर्सेंट",
+      "result": {
+        "heard": "नइन अठानवे पर्सेंट",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10725
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "सिर्फ चिकोटी काटने पर हिलते हैं",
+      "result": {
+        "heard": "सिर्फ चिकोटी काटने पर हिलते हैं"
+      },
+      "ms": 16127
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "अठानवे पर्सेंट",
+      "result": {
+        "heard": "अठानवे पर्सेंट",
+        "options": [
+          98
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        98
+      ],
+      "ms": 6178
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "नमस्ते हॉस्पिटल हम एक चौंसठ साल की महिला को ला रहे हैं चालीस मिनट पहले नींद की गोलियाँ ज़्यादा का ली उन्हें पहले स्ट्रोक हैं फिर अलर्जी है सिर्फ चिकोटे काने पर सिर्फ चिकोटे काटने पर हिलतेे हैं शुगर दो सौ सात पल्स सौ पच्चीस एस पी ऑटो अतानवे परसेंट बी पी एक सौ सोलह बाई इक्यानवे दर्द का इंजेक्शन दिया है हमने हम नौ मिनट में हॉस्पिटल पहुँच जाएंगे",
+  "secondMs": 110536,
+  "decided": {
+    "patient.age": [
+      64
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      40
+    ],
+    "eta_minutes": [
+      9
+    ],
+    "chief_complaint": [
+      "Poisoning or overdose"
+    ],
+    "medical_history": [
+      "Previous stroke"
+    ],
+    "vitals.pulse": [
+      125
+    ],
+    "vitals.blood_glucose": [
+      207
+    ],
+    "interventions": [
+      "Painkiller (tablet or injection)"
+    ],
+    "symptoms": [],
+    "vitals.blood_pressure": [
+      "116/91"
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.consciousness": [
+      "Wakes only to a pinch"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.spo2": [
+      98
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "chief_complaint",
+    "medical_history",
+    "vitals.pulse",
+    "vitals.blood_glucose",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "vitals.spo2": "अठानवे पर्सेंट"
+  }
+}

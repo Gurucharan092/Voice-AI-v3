@@ -1,0 +1,5 @@
+itsskofficial/livewhisper-ta-medium | ta | CPU | 6/9 | 117.8 s
+itsskofficial/livewhisper-ta-medium | ta | GPU (experimental) | 6/9 | 58.3 s
+large-v3-turbo | hi | CPU | 7/9 | 75.5 s
+large-v3-turbo | hi | GPU (experimental) | 7/9 | 27.9 s
+Hub84/faster-whisper-hinglish-prime | hi | GPU (experimental) | 7/9 | 23.8 s

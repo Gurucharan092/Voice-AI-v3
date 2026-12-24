@@ -1,0 +1,497 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1388,
+  "offline": false,
+  "startedAt": 25492.64999999851,
+  "stoppedAt": 85106.125,
+  "audio_sec": 59.2,
+  "firstAfterStopMs": 4820,
+  "firstWorkMs": 36794,
+  "first": "நான் எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் ஐம்பத்தி நாலு வயசு ஒரு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் இருபது நிமிஷம் முன்னாடி ஆஃபீஸில் இருக்கும்போது திடீர்னு நெஞ்சு வலி வந்திருக்கு ரொம்ப வேர்க்குது மூச்சி விட கொஞ்சம் கஷ்டமாக இருக்குன்னு சொன்னாங்க எஸ்பிஓ டூ நைன்டி டூ பர்சன்ட்டு பல்ஸ் ஒன் ஹண்ட்ரட் எயிட்டின் சுகர் டூ ஃபார்ட்டி ஃபைவ் முன்னாடி ஹார்ட் ப்ராப்ளம் ஹிஸ்ட்ரி எதுவும் இல்லை ஆனா ப்ப க்கு மாத்திரை எடுத்திருக்காங்க எடுத்திருக் எடுத்துன்னு இருக்காங்க முழிச்சிட்டு தான் இருக்காங்க ஆனா ரொம்ப பதட்டமா பேசுறாங்க ஆக்ஸிஜன் போட்டிருக்கோம் ஆக்ஸ்பீரியன்ட் கொடுத்தாச்சு இன்னும் எயிட் மினுட்ஸ்ல ஹாஸ்பிடல் வந்துருவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        54
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Your answer \"எட்டு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துருவோம்\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Your answer \"நூத்தி அறுபத்தி நாலு பை எண்பத்திரண்டு\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        100
+      ],
+      "note": "Your answer \"ஒன் ஒன் டூ\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        92
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        35
+      ],
+      "note": "Your answer \"முப்பத்தி அஞ்சு\": Unusual value. Please check it was heard right.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "chest pain"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Chest pain"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "sweating"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Sweating",
+        "Breathing difficulty",
+        "Chest pain"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Heart disease"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "awake"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "oxygen"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Oxygen",
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "நிமிஷத்துல",
+      "result": {
+        "heard": "நிமிஷத்துல",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 39130
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "வந்துருவோம் ஏஐட் மினுட்ஸ்",
+      "result": {
+        "heard": "வந்துருவோம் ஏஐட் மினுட்ஸ்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 9627
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "ப்ப ஒன் சிக்ஸ்டி நீன் பி ஏஐடி சிக்ஸ்",
+      "result": {
+        "heard": "ப்ப ஒன் சிக்ஸ்டி நீன் பி ஏஐடி சிக்ஸ்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 15135
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "பல்ஸ் எவ்வளவு?",
+      "heard": "ஒன் ஒன் டூ",
+      "result": {
+        "heard": "ஒன் ஒன் டூ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 7321
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "போர்டி பைவ்",
+      "result": {
+        "heard": "போர்டி பைவ்",
+        "options": [
+          45
+        ],
+        "note": "Unusual value. Please check it was heard right.",
+        "ask": true
+      },
+      "ms": 8762
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "ஏய்ட் மினுட்ஸ் ல வந்துருவோம்",
+      "result": {
+        "heard": "ஏய்ட் மினுட்ஸ் ல வந்துருவோம்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 9306
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "ஒன் நாத ஏஐட் பி செவண்டி சிக்ஸ்",
+      "result": {
+        "heard": "ஒன் நாத ஏஐட் பி செவண்டி சிக்ஸ்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11742
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "பல்ஸ் எவ்வளவு?",
+      "heard": "அறுபத்தி ஒன்பது",
+      "result": {
+        "heard": "அறுபத்தி ஒன்பது",
+        "options": [
+          69
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        69
+      ],
+      "ms": 13156
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 6960
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 15904
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 6565
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 5831
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "எட்டு நிமிஷத்துல வந்துருவோம் ஹாஸ்பிடல் க்கு",
+      "result": {
+        "heard": "எட்டு நிமிஷத்துல வந்துருவோம் ஹாஸ்பிடல் க்கு",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11477
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 6338
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 5529
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "இன்னும் எட்டு நிமிஷத்துல ஹாஸ்பிடல் வந்துருவோம்",
+      "result": {
+        "heard": "இன்னும் எட்டு நிமிஷத்துல ஹாஸ்பிடல் வந்துருவோம்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 13879
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "ப்பொன் சிக்ஸ்டி நீன் பி செவண்டி சிக்ஸ்",
+      "result": {
+        "heard": "ப்பொன் சிக்ஸ்டி நீன் பி செவண்டி சிக்ஸ்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11706
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 10008
+    },
+    {
+      "name": "eta_minutes",
+      "question": "இன்னும் எத்தனை நிமிஷத்துல ஹாஸ்பிட்டல் வருவீங்க?",
+      "heard": "எட்டு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துருவோம்",
+      "result": {
+        "heard": "எட்டு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துருவோம்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 12726
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 8717
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "முப்பத்தி அஞ்சு",
+      "result": {
+        "heard": "முப்பத்தி அஞ்சு",
+        "options": [
+          35
+        ],
+        "note": "Unusual value. Please check it was heard right.",
+        "ask": true
+      },
+      "ms": 6713
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "நூத்தி அறுபத்தி நாலு பை எண்பத்திரண்டு",
+      "result": {
+        "heard": "நூத்தி அறுபத்தி நாலு பை எண்பத்திரண்டு",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10824
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "சுகர் நூத்தி நாற்பத்தி அஞ்சு",
+      "result": {
+        "heard": "சுகர் நூத்தி நாற்பத்தி அஞ்சு",
+        "options": [
+          145
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        145
+      ],
+      "ms": 11288
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "நூத்தி அறுபத்தி நாலு பை தொண்ணூத்தி எட்டு",
+      "result": {
+        "heard": "நூத்தி அறுபத்தி நாலு பை தொண்ணூத்தி எட்டு",
+        "options": [
+          "164/98"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "164/98"
+      ],
+      "ms": 14880
+    }
+  ],
+  "voice": "Tamil India (ta_IN), offline",
+  "second": "எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் ஐம்பத்தி நாலு வயசு ஒரு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் இருபது நிமிஷம் முன்னாடி ஆஃபீஸில் இருக்கும்போது திடீர்னு நெஞ்சு வலி வந்திருக்கு ரொம்ப வேர்க்குது மூச்சு விட கொஞ்சம் கஷ்டமாக இருக்குன்னு சொன்னாங்க எஸ்பிஓ டு நைன்ட்டி டூ பர்சன்ட்டு பல்ஸ் ஒன் ஹண்ட்ரட் நெய்டின் சுகர் டூ ஃபாட்டி ஃபை முன்னாடி ஹார்ட் ப்ராப்ளம் ஹிஸ்ட்ரி எதுவும் இல்லை ப்பு மாத்திரை எடுத்திருக்காங்க எடுத்திருக் எடுத்துன்னு இருக்காங்க முழிச்சுட்டுதான் இருக்காங்க ஆனா ரொம்ப பதட்டமா பேசுறாங்க ஆக்ஸிஜன் போட்டிருக்கும் ஆக்ஸ்பிரன் கொடுத்தாச்சு இன்னும் எயிட் மினிட்ஸில் ஹாஸ்பிட்டல் வந்துருவோம்",
+  "secondMs": 38222,
+  "decided": {
+    "patient.age": [
+      54
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "chief_complaint": [
+      "Chest pain"
+    ],
+    "symptoms": [
+      "Sweating",
+      "Breathing difficulty",
+      "Chest pain"
+    ],
+    "medical_history": [
+      "Heart disease"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.spo2": [
+      92
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Oxygen",
+      "Painkiller (tablet or injection)"
+    ],
+    "vitals.pulse": [
+      69
+    ],
+    "eta_minutes": [
+      8
+    ],
+    "vitals.blood_glucose": [
+      145
+    ],
+    "vitals.blood_pressure": [
+      "164/98"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "chief_complaint",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "vitals.spo2",
+    "vitals.consciousness",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "vitals.pulse": "அறுபத்தி ஒன்பது",
+    "vitals.blood_glucose": "சுகர் நூத்தி நாற்பத்தி அஞ்சு",
+    "vitals.blood_pressure": "நூத்தி அறுபத்தி நாலு பை தொண்ணூத்தி எட்டு"
+  }
+}

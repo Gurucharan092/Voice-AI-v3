@@ -1,0 +1,26 @@
+{
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": null,
+  "load_ms": 26750,
+  "results": [
+    {
+      "name": "Speed check (10 s)",
+      "language": "ta",
+      "audio_sec": 10,
+      "ms": 7035,
+      "offline": false,
+      "hidden_ms": 0,
+      "details": {
+        "features": 51.29999999998836,
+        "model": 6043,
+        "words": 259.20000000001164,
+        "pieceMs": [
+          6354
+        ],
+        "plainJsMs": 678
+      },
+      "text": "இருபத்தி நாலு வயசு ஆண் பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடென்ட் ஆகிடுச்சி இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது"
+    }
+  ]
+}

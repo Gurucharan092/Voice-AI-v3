@@ -1,0 +1,812 @@
+{
+  "file_name": "GH_TEST_005.m4a",
+  "text": "Hello Emergency, Ambulance ले एरंज़ पेसरों, ओर पेशेंट हैंडवर कुड़ुकुनों, 43 वैस female patient கூட்டிட்டு வரும் அவங்க டையைபேடிக் இன்சிலேண்ட் போட்டிட்டும் சாப்டாமே இருக்காங்க சாப்டாமே இருந்தாங்க ஒரு முப்பத்திருந்து நிமிஸ்மா மும்னாடி ஒரு செட்டிங்காய் எருந்துச்சு நாய்கமா வந்து உங்களுக்கு பென்சிலின் அலர்ஜி இருக்கு பெனிசிலின் அலர்ஜி இருக்கு இப்போம் கொஞ்சுக் கண்பியுஸ்டாய் இருக்காங்க அனா பேசராங்க BP-103 142, 99, पल्स 102, रेस्पिरेट्री रेट अप्तम्पोदु, SPO2 94%, रूम आर रूम आरला பிலட் கலுக்கோஸ் நாப்பத்தியாருதான் இருந்தித்து ஐவிலைன் போட்டு டெக்ஸ் குடுத்துடோம். இன்னும் பதினார் நிம்ஷத்தில் ஓஸ்பிட்டலுக்கு வந்த வருக்கிறேன்.",
+  "language": "ta",
+  "language_probability": 1.0,
+  "language_requested": "ta",
+  "segments": [
+    {
+      "start": 0.28,
+      "end": 9.14,
+      "text": "Hello Emergency, Ambulance ले एरंज़ पेसरों, ओर पेशेंट हैंडवर कुड़ुकुनों, 43 वैस female patient",
+      "avg_logprob": -0.455,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.28,
+      "words": [
+        {
+          "text": "Hello",
+          "start": 0.28,
+          "end": 0.6,
+          "probability": 0.095
+        },
+        {
+          "text": "Emergency,",
+          "start": 0.6,
+          "end": 1.04,
+          "probability": 0.802
+        },
+        {
+          "text": "Ambulance",
+          "start": 1.36,
+          "end": 1.98,
+          "probability": 0.607
+        },
+        {
+          "text": "ले",
+          "start": 1.98,
+          "end": 2.14,
+          "probability": 0.56
+        },
+        {
+          "text": "एरंज़",
+          "start": 2.14,
+          "end": 2.42,
+          "probability": 0.601
+        },
+        {
+          "text": "पेसरों,",
+          "start": 2.42,
+          "end": 3.02,
+          "probability": 0.779
+        },
+        {
+          "text": "ओर",
+          "start": 3.4,
+          "end": 3.58,
+          "probability": 0.624
+        },
+        {
+          "text": "पेशेंट",
+          "start": 3.58,
+          "end": 4.06,
+          "probability": 0.863
+        },
+        {
+          "text": "हैंडवर",
+          "start": 4.06,
+          "end": 4.62,
+          "probability": 0.856
+        },
+        {
+          "text": "कुड़ुकुनों,",
+          "start": 4.62,
+          "end": 5.24,
+          "probability": 0.779
+        },
+        {
+          "text": "43",
+          "start": 5.68,
+          "end": 6.08,
+          "probability": 0.424
+        },
+        {
+          "text": "वैस",
+          "start": 6.08,
+          "end": 7.76,
+          "probability": 0.791
+        },
+        {
+          "text": "female",
+          "start": 7.76,
+          "end": 8.56,
+          "probability": 0.67
+        },
+        {
+          "text": "patient",
+          "start": 8.56,
+          "end": 9.14,
+          "probability": 0.989
+        }
+      ]
+    },
+    {
+      "start": 11.93,
+      "end": 13.29,
+      "text": "கூட்டிட்டு வரும்",
+      "avg_logprob": -0.399,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.28,
+      "words": [
+        {
+          "text": "கூட்டிட்டு",
+          "start": 11.93,
+          "end": 12.55,
+          "probability": 0.816
+        },
+        {
+          "text": "வரும்",
+          "start": 12.55,
+          "end": 13.29,
+          "probability": 0.736
+        }
+      ]
+    },
+    {
+      "start": 13.29,
+      "end": 14.63,
+      "text": "அவங்க டையைபேடிக்",
+      "avg_logprob": -0.399,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.28,
+      "words": [
+        {
+          "text": "அவங்க",
+          "start": 13.29,
+          "end": 13.75,
+          "probability": 0.792
+        },
+        {
+          "text": "டையைபேடிக்",
+          "start": 13.75,
+          "end": 14.63,
+          "probability": 0.599
+        }
+      ]
+    },
+    {
+      "start": 14.63,
+      "end": 16.43,
+      "text": "இன்சிலேண்ட் போட்டிட்டும்",
+      "avg_logprob": -0.399,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.28,
+      "words": [
+        {
+          "text": "இன்சிலேண்ட்",
+          "start": 14.63,
+          "end": 15.41,
+          "probability": 0.614
+        },
+        {
+          "text": "போட்டிட்டும்",
+          "start": 15.41,
+          "end": 16.43,
+          "probability": 0.817
+        }
+      ]
+    },
+    {
+      "start": 16.43,
+      "end": 18.61,
+      "text": "சாப்டாமே இருக்காங்க",
+      "avg_logprob": -0.399,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.28,
+      "words": [
+        {
+          "text": "சாப்டாமே",
+          "start": 16.43,
+          "end": 17.79,
+          "probability": 0.814
+        },
+        {
+          "text": "இருக்காங்க",
+          "start": 17.79,
+          "end": 18.61,
+          "probability": 0.825
+        }
+      ]
+    },
+    {
+      "start": 18.61,
+      "end": 21.05,
+      "text": "சாப்டாமே இருந்தாங்க",
+      "avg_logprob": -0.399,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.28,
+      "words": [
+        {
+          "text": "சாப்டாமே",
+          "start": 18.61,
+          "end": 20.47,
+          "probability": 0.944
+        },
+        {
+          "text": "இருந்தாங்க",
+          "start": 20.47,
+          "end": 21.05,
+          "probability": 0.95
+        }
+      ]
+    },
+    {
+      "start": 22.94,
+      "end": 27.62,
+      "text": "ஒரு முப்பத்திருந்து நிமிஸ்மா மும்னாடி",
+      "avg_logprob": -0.58,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.82,
+      "words": [
+        {
+          "text": "ஒரு",
+          "start": 22.94,
+          "end": 23.98,
+          "probability": 0.733
+        },
+        {
+          "text": "முப்பத்திருந்து",
+          "start": 23.98,
+          "end": 25.26,
+          "probability": 0.79
+        },
+        {
+          "text": "நிமிஸ்மா",
+          "start": 25.26,
+          "end": 26.54,
+          "probability": 0.574
+        },
+        {
+          "text": "மும்னாடி",
+          "start": 26.54,
+          "end": 27.62,
+          "probability": 0.694
+        }
+      ]
+    },
+    {
+      "start": 27.62,
+      "end": 31.46,
+      "text": "ஒரு செட்டிங்காய் எருந்துச்சு",
+      "avg_logprob": -0.58,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.82,
+      "words": [
+        {
+          "text": "ஒரு",
+          "start": 27.62,
+          "end": 28.84,
+          "probability": 0.625
+        },
+        {
+          "text": "செட்டிங்காய்",
+          "start": 28.84,
+          "end": 30.82,
+          "probability": 0.67
+        },
+        {
+          "text": "எருந்துச்சு",
+          "start": 30.82,
+          "end": 31.46,
+          "probability": 0.65
+        }
+      ]
+    },
+    {
+      "start": 33.59,
+      "end": 35.11,
+      "text": "நாய்கமா வந்து",
+      "avg_logprob": -0.789,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 0.86,
+      "words": [
+        {
+          "text": "நாய்கமா",
+          "start": 33.59,
+          "end": 34.39,
+          "probability": 0.477
+        },
+        {
+          "text": "வந்து",
+          "start": 34.39,
+          "end": 35.11,
+          "probability": 0.653
+        }
+      ]
+    },
+    {
+      "start": 35.86,
+      "end": 41.26,
+      "text": "உங்களுக்கு பென்சிலின் அலர்ஜி இருக்கு",
+      "avg_logprob": -0.403,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.26,
+      "words": [
+        {
+          "text": "உங்களுக்கு",
+          "start": 35.86,
+          "end": 38.52,
+          "probability": 0.722
+        },
+        {
+          "text": "பென்சிலின்",
+          "start": 38.52,
+          "end": 39.82,
+          "probability": 0.72
+        },
+        {
+          "text": "அலர்ஜி",
+          "start": 39.82,
+          "end": 40.26,
+          "probability": 0.788
+        },
+        {
+          "text": "இருக்கு",
+          "start": 40.26,
+          "end": 41.26,
+          "probability": 0.865
+        }
+      ]
+    },
+    {
+      "start": 41.26,
+      "end": 42.8,
+      "text": "பெனிசிலின் அலர்ஜி இருக்கு",
+      "avg_logprob": -0.403,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.26,
+      "words": [
+        {
+          "text": "பெனிசிலின்",
+          "start": 41.26,
+          "end": 42.04,
+          "probability": 0.853
+        },
+        {
+          "text": "அலர்ஜி",
+          "start": 42.04,
+          "end": 42.36,
+          "probability": 0.939
+        },
+        {
+          "text": "இருக்கு",
+          "start": 42.36,
+          "end": 42.8,
+          "probability": 0.908
+        }
+      ]
+    },
+    {
+      "start": 43.36,
+      "end": 45.22,
+      "text": "இப்போம் கொஞ்சுக் கண்பியுஸ்டாய் இருக்காங்க",
+      "avg_logprob": -0.403,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.26,
+      "words": [
+        {
+          "text": "இப்போம்",
+          "start": 43.0,
+          "end": 43.7,
+          "probability": 0.757
+        },
+        {
+          "text": "கொஞ்சுக்",
+          "start": 43.7,
+          "end": 44.26,
+          "probability": 0.758
+        },
+        {
+          "text": "கண்பியுஸ்டாய்",
+          "start": 44.26,
+          "end": 44.74,
+          "probability": 0.581
+        },
+        {
+          "text": "இருக்காங்க",
+          "start": 44.74,
+          "end": 45.22,
+          "probability": 0.884
+        }
+      ]
+    },
+    {
+      "start": 45.22,
+      "end": 46.32,
+      "text": "அனா பேசராங்க",
+      "avg_logprob": -0.403,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.26,
+      "words": [
+        {
+          "text": "அனா",
+          "start": 45.22,
+          "end": 45.6,
+          "probability": 0.577
+        },
+        {
+          "text": "பேசராங்க",
+          "start": 45.6,
+          "end": 46.32,
+          "probability": 0.871
+        }
+      ]
+    },
+    {
+      "start": 46.86,
+      "end": 48.04,
+      "text": "BP-103",
+      "avg_logprob": -0.403,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 2.26,
+      "words": [
+        {
+          "text": "BP",
+          "start": 46.54,
+          "end": 47.24,
+          "probability": 0.167
+        },
+        {
+          "text": "-103",
+          "start": 47.24,
+          "end": 48.04,
+          "probability": 0.323
+        }
+      ]
+    },
+    {
+      "start": 47.86,
+      "end": 52.78,
+      "text": "142, 99,",
+      "avg_logprob": -1.193,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 0.5,
+      "words": [
+        {
+          "text": "142,",
+          "start": 47.86,
+          "end": 48.64,
+          "probability": 0.234
+        },
+        {
+          "text": "99,",
+          "start": 49.0,
+          "end": 52.78,
+          "probability": 0.136
+        }
+      ]
+    },
+    {
+      "start": 54.23,
+      "end": 55.69,
+      "text": "पल्स 102,",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "पल्स",
+          "start": 54.23,
+          "end": 54.87,
+          "probability": 0.757
+        },
+        {
+          "text": "102,",
+          "start": 54.87,
+          "end": 55.69,
+          "probability": 0.287
+        }
+      ]
+    },
+    {
+      "start": 56.33,
+      "end": 58.67,
+      "text": "रेस्पिरेट्री रेट अप्तम्पोदु,",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "रेस्पिरेट्री",
+          "start": 56.33,
+          "end": 57.13,
+          "probability": 0.827
+        },
+        {
+          "text": "रेट",
+          "start": 57.13,
+          "end": 57.51,
+          "probability": 0.929
+        },
+        {
+          "text": "अप्तम्पोदु,",
+          "start": 57.51,
+          "end": 58.67,
+          "probability": 0.778
+        }
+      ]
+    },
+    {
+      "start": 59.01,
+      "end": 59.91,
+      "text": "SPO2",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "SPO2",
+          "start": 59.01,
+          "end": 59.91,
+          "probability": 0.71
+        }
+      ]
+    },
+    {
+      "start": 59.91,
+      "end": 62.69,
+      "text": "94%,",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "94%,",
+          "start": 59.91,
+          "end": 62.69,
+          "probability": 0.829
+        }
+      ]
+    },
+    {
+      "start": 62.69,
+      "end": 63.97,
+      "text": "रूम आर",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "रूम",
+          "start": 62.69,
+          "end": 63.71,
+          "probability": 0.931
+        },
+        {
+          "text": "आर",
+          "start": 63.71,
+          "end": 63.97,
+          "probability": 0.544
+        }
+      ]
+    },
+    {
+      "start": 63.97,
+      "end": 66.03,
+      "text": "रूम आरला",
+      "avg_logprob": -0.362,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.47,
+      "words": [
+        {
+          "text": "रूम",
+          "start": 63.97,
+          "end": 65.59,
+          "probability": 0.579
+        },
+        {
+          "text": "आरला",
+          "start": 65.59,
+          "end": 66.03,
+          "probability": 0.881
+        }
+      ]
+    },
+    {
+      "start": 67.74,
+      "end": 71.16,
+      "text": "பிலட் கலுக்கோஸ் நாப்பத்தியாருதான் இருந்தித்து",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.82,
+      "words": [
+        {
+          "text": "பிலட்",
+          "start": 67.74,
+          "end": 68.22,
+          "probability": 0.4
+        },
+        {
+          "text": "கலுக்கோஸ்",
+          "start": 68.22,
+          "end": 68.8,
+          "probability": 0.621
+        },
+        {
+          "text": "நாப்பத்தியாருதான்",
+          "start": 68.8,
+          "end": 70.5,
+          "probability": 0.781
+        },
+        {
+          "text": "இருந்தித்து",
+          "start": 70.5,
+          "end": 71.16,
+          "probability": 0.76
+        }
+      ]
+    },
+    {
+      "start": 71.74,
+      "end": 73.54,
+      "text": "ஐவிலைன் போட்டு",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.82,
+      "words": [
+        {
+          "text": "ஐவிலைன்",
+          "start": 71.74,
+          "end": 72.78,
+          "probability": 0.553
+        },
+        {
+          "text": "போட்டு",
+          "start": 72.78,
+          "end": 73.54,
+          "probability": 0.908
+        }
+      ]
+    },
+    {
+      "start": 73.54,
+      "end": 75.7,
+      "text": "டெக்ஸ் குடுத்துடோம்.",
+      "avg_logprob": -0.507,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.82,
+      "words": [
+        {
+          "text": "டெக்ஸ்",
+          "start": 73.54,
+          "end": 74.86,
+          "probability": 0.691
+        },
+        {
+          "text": "குடுத்துடோம்.",
+          "start": 74.86,
+          "end": 75.7,
+          "probability": 0.738
+        }
+      ]
+    },
+    {
+      "start": 76.44,
+      "end": 80.04,
+      "text": "இன்னும் பதினார் நிம்ஷத்தில் ஓஸ்பிட்டலுக்கு வந்த",
+      "avg_logprob": -0.247,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.55,
+      "words": [
+        {
+          "text": "இன்னும்",
+          "start": 76.44,
+          "end": 77.26,
+          "probability": 0.912
+        },
+        {
+          "text": "பதினார்",
+          "start": 77.26,
+          "end": 77.92,
+          "probability": 0.749
+        },
+        {
+          "text": "நிம்ஷத்தில்",
+          "start": 77.92,
+          "end": 78.9,
+          "probability": 0.78
+        },
+        {
+          "text": "ஓஸ்பிட்டலுக்கு",
+          "start": 78.9,
+          "end": 79.76,
+          "probability": 0.784
+        },
+        {
+          "text": "வந்த",
+          "start": 79.76,
+          "end": 80.04,
+          "probability": 0.978
+        }
+      ]
+    },
+    {
+      "start": 80.04,
+      "end": 80.4,
+      "text": "வருக்கிறேன்.",
+      "avg_logprob": -0.98,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 0.83,
+      "words": [
+        {
+          "text": "வருக்கிறேன்.",
+          "start": 80.04,
+          "end": 80.4,
+          "probability": 0.482
+        }
+      ]
+    }
+  ],
+  "uncertain_words": [
+    {
+      "text": "Hello",
+      "start": 0.28,
+      "end": 0.6,
+      "probability": 0.095
+    },
+    {
+      "text": "43",
+      "start": 5.68,
+      "end": 6.08,
+      "probability": 0.424
+    },
+    {
+      "text": "நாய்கமா",
+      "start": 33.59,
+      "end": 34.39,
+      "probability": 0.477
+    },
+    {
+      "text": "BP",
+      "start": 46.54,
+      "end": 47.24,
+      "probability": 0.167
+    },
+    {
+      "text": "-103",
+      "start": 47.24,
+      "end": 48.04,
+      "probability": 0.323
+    },
+    {
+      "text": "142,",
+      "start": 47.86,
+      "end": 48.64,
+      "probability": 0.234
+    },
+    {
+      "text": "99,",
+      "start": 49.0,
+      "end": 52.78,
+      "probability": 0.136
+    },
+    {
+      "text": "102,",
+      "start": 54.87,
+      "end": 55.69,
+      "probability": 0.287
+    },
+    {
+      "text": "பிலட்",
+      "start": 67.74,
+      "end": 68.22,
+      "probability": 0.4
+    },
+    {
+      "text": "வருக்கிறேன்.",
+      "start": 80.04,
+      "end": 80.4,
+      "probability": 0.482
+    }
+  ],
+  "warnings": [
+    "Whisper was unsure of most words between 44 s and 60 s. Please check that part."
+  ],
+  "audio_duration_sec": 82.69,
+  "preprocess_ms": 123,
+  "asr_ms": 83018,
+  "real_time_factor": 1.0,
+  "model": "large-v3-turbo",
+  "compute_type": "int8",
+  "device": "cpu",
+  "beam_size": 5,
+  "numbers": {
+    "correct": 2,
+    "total": 9,
+    "accuracy": 0.2222,
+    "missing": [
+      "16",
+      "19",
+      "32",
+      "46",
+      "66",
+      "98",
+      "104"
+    ],
+    "extra": [
+      "94",
+      "99",
+      "103",
+      "142"
+    ]
+  }
+}

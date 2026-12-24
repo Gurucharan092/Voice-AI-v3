@@ -1,0 +1,426 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "te",
+  "threads": 1,
+  "twoSecondsMs": 2196,
+  "offline": false,
+  "startedAt": 117561.04999999702,
+  "stoppedAt": 160456.6550000012,
+  "audio_sec": 42.4,
+  "firstAfterStopMs": 10494,
+  "firstWorkMs": 42706,
+  "first": "హలో ఎమర్జెన్సీ అంబులెన్స్ నుంచి మాట్లాడుతున్నా మేము ఒక ఇరవై ఎనిమిది సంవత్సరాల మగ పేషెంట్ ని తీసుకొస్తున్నాం ఇరవై నిమిషాల క్రితం బైక్ యాక్సిడెంట్ అయింది తలకి దెబ్బ తగిలి రక్తం వస్తోంది ఏ పాత జబ్బు లేదు ూటదు ూటస్ తొభరు పర్సెట్షుగ నూ నె కాలర్ బ్యాండేజ్ ఆక్సిజన్ ఇచ్చ ఇంకా పది నిమిషాల్లో హాస్పిటల్ చేరుకుంట",
+  "fields": {
+    "patient.age": {
+      "options": [
+        28
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "130/80"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        104
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        96
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "words": [
+        "Bleeding",
+        "Road accident"
+      ],
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Road accident"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "denied": [
+        "bleeding"
+      ],
+      "heardLabels": [],
+      "info": "Said as not present: Bleeding.",
+      "suggested": []
+    },
+    "medical_history": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Confused"
+      ],
+      "info": "",
+      "suggested": [
+        "Confused"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "oxygen",
+        "bandage",
+        "neck collar"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Oxygen",
+        "Bandage",
+        "Neck collar"
+      ],
+      "info": "",
+      "suggested": [
+        "Oxygen",
+        "Bandage",
+        "Neck collar"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "patient.sex",
+      "question": "పేషెంట్ మగవారా ఆడవారా?",
+      "heard": "మగ",
+      "result": {
+        "heard": "మగ"
+      },
+      "filled": [
+        "male"
+      ],
+      "ms": 9778
+    },
+    {
+      "name": "symptoms",
+      "question": "ఏ లక్షణాలు లేదా గాయాలు ఉన్నాయి?",
+      "heard": "క్రితం బైక్ యాక్సిడెంట్ అయింది తలకిడెబ్బ తగ్గిలి రక్తం వస్తుంది",
+      "result": {
+        "heard": "క్రితం బైక్ యాక్సిడెంట్ అయింది తలకిడెబ్బ తగ్గిలి రక్తం వస్తుంది",
+        "yes": [
+          "bleeding"
+        ],
+        "no": []
+      },
+      "filled": [
+        "Bleeding"
+      ],
+      "ms": 23651
+    },
+    {
+      "name": "allergies",
+      "question": "ఏదైనా అలర్జీ ఉందా?",
+      "heard": "ఏ అలర్జీ ఎలదు",
+      "result": {
+        "heard": "ఏ అలర్జీ ఎలదు"
+      },
+      "ms": 11711
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "బీపీ ఎంత?",
+      "heard": "నూట ముప్పై బై ఎనబ",
+      "result": {
+        "heard": "నూట ముప్పై బై ఎనబ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11304
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "పల్స్ ఎంత?",
+      "heard": "నూట నాలుగు",
+      "result": {
+        "heard": "నూట నాలుగు",
+        "options": [
+          104
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        104
+      ],
+      "ms": 9143
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "ఎస్పీఓ టు ఎంత?",
+      "heard": "తొంభై ఆరు పర్సెంట్",
+      "result": {
+        "heard": "తొంభై ఆరు పర్సెంట్",
+        "options": [
+          96
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        96
+      ],
+      "ms": 10753
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "పేషెంట్ మాట్లాడుతున్నారా, పిలిస్తేనే లేస్తున్నారా, లేక స్పందన లేదా?",
+      "heard": "కొంచెం కన్ఫ్యూజ్ గా ఉన్నడు",
+      "result": {
+        "heard": "కొంచెం కన్ఫ్యూజ్ గా ఉన్నడు",
+        "levels": []
+      },
+      "filled": [
+        "Confused"
+      ],
+      "ms": 15654
+    },
+    {
+      "name": "allergies",
+      "question": "ఏదైనా అలర్జీ ఉందా?",
+      "heard": "ఏ ఎలర్జీ లేదు",
+      "result": {
+        "heard": "ఏ ఎలర్జీ లేదు",
+        "none": true
+      },
+      "filled": [
+        "None known"
+      ],
+      "ms": 42107
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "బీపీ ఎంత?",
+      "heard": "నూట ముప్పై బై ఎనభై",
+      "result": {
+        "heard": "నూట ముప్పై బై ఎనభై",
+        "options": [
+          "130/80"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "130/80"
+      ],
+      "ms": 11588
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "షుగర్ ఎంత?",
+      "heard": "నూట ఇరవై",
+      "result": {
+        "heard": "నూట ఇరవై",
+        "options": [
+          120
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        120
+      ],
+      "ms": 13066
+    }
+  ],
+  "voice": "Telugu India (te_IN), offline",
+  "second": "హలో ఎమర్జెన్సీ అంబులెన్స్ నుంచి మాట్లాడుతున్నా మేము ఒక ఇరవై ఎనిమిది సంవత్సరాల మగ పేషెంట్ ని తీసుకొస్తున్నా ఇరవై నిమిషాల క్రితం బైక్ యాక్సిడెంట్ అయింది తలకి దెబ్బ తగిలి రక్తం వస్తోంది ఏ పాత జబ్బు లేదు ఏ అలర్జీ లేదు కొంచెం కన్ఫ్యూజ్గా ఉన్నాడు బీపి నూట ముప్పై బై ఎనభై పల్స్ నూట నాలుగు ఎస్పిఓ టు తొంభై ఆరు పర్సెంట్ షుగర్ నూట ఇరవై నెక్ కాలర్ బ్యాండేజ్ ఆక్సిజన్ ఇచ్చా ఇంకా పది నిమిషాల్లో హాస్పిటల్ చేరుకుంటా",
+  "secondMs": 140866,
+  "readBack": [
+    {
+      "reading": 14,
+      "voice": "Telugu India (te_IN), offline",
+      "ms": 343321
+    },
+    {
+      "question": "అన్నీ సరిగ్గా ఉన్నాయా? సరైతే అవును అనండి. తప్పుంటే ఏది అని చెప్పండి.",
+      "heard": "పల్స్",
+      "reply": {
+        "heard": "పల్స్",
+        "field": "vitals.pulse",
+        "result": null
+      }
+    },
+    {
+      "question": "పల్స్ ఎంత?",
+      "heard": "నూట ఇరవై",
+      "result": {
+        "heard": "నూట ఇరవై",
+        "options": [
+          120
+        ],
+        "note": "",
+        "ask": false
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Telugu India (te_IN), offline",
+      "ms": 403653
+    },
+    {
+      "question": "ఇప్పుడు అన్నీ సరిగ్గా ఉన్నాయా?",
+      "heard": "సరిగా ఉన్నాయి",
+      "reply": {
+        "heard": "సరిగా ఉన్నాయి",
+        "yes": true
+      }
+    }
+  ],
+  "confirmed": "voice",
+  "decided": {
+    "patient.sex": [
+      "male"
+    ],
+    "symptoms": [
+      "Bleeding"
+    ],
+    "vitals.pulse": [
+      120
+    ],
+    "vitals.spo2": [
+      96
+    ],
+    "vitals.consciousness": [
+      "Confused"
+    ],
+    "patient.age": [
+      28
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "eta_minutes": [
+      10
+    ],
+    "chief_complaint": [
+      "Road accident"
+    ],
+    "medical_history": [
+      "None known"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "interventions": [
+      "Oxygen",
+      "Bandage",
+      "Neck collar"
+    ],
+    "vitals.blood_pressure": [
+      "130/80"
+    ],
+    "vitals.blood_glucose": [
+      120
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "symptom_onset",
+    "eta_minutes",
+    "chief_complaint",
+    "medical_history",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "patient.sex": "మగ",
+    "symptoms": "క్రితం బైక్ యాక్సిడెంట్ అయింది తలకిడెబ్బ తగ్గిలి రక్తం వస్తుంది",
+    "vitals.pulse": "నూట ఇరవై",
+    "vitals.spo2": "తొంభై ఆరు పర్సెంట్",
+    "vitals.consciousness": "కొంచెం కన్ఫ్యూజ్ గా ఉన్నడు",
+    "allergies": "ఏ ఎలర్జీ లేదు",
+    "vitals.blood_pressure": "నూట ముప్పై బై ఎనభై",
+    "vitals.blood_glucose": "నూట ఇరవై"
+  }
+}

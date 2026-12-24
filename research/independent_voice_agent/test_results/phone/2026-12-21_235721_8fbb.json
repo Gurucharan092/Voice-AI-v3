@@ -1,0 +1,171 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "te",
+  "threads": 1,
+  "twoSecondsMs": 2188,
+  "offline": false,
+  "startedAt": 1904805.5450000018,
+  "second": "హలో ఎమర్జెన్సీ అంబులెన్స్ నుంచి మాట్లాడతాను మే ఒక ఎనభై అయఐదు సంవత్సరాల ఫీమర్ పేషెట్ని తీసుకుంటాం ఇరవై ఐదు నిమిష క్రిప్టన్ సడన్గా కళ్లు తిరిగి పడిపోయింది ఇంతక ముందు స్ట్రోక్ హిస్టరీ ఉంది ఐబీపీ మాత్రాలు వేసుకుతాడు కాన్షయస్గా ఉంది షుగర్ నూటయాభై ఒకటి ఎస్పీిటు ఎభ ఎనభై తొమ్మిది పర్సెంట్ బిపీి నూట ఎనభై మూదు ఎనభై మూదు పల్స్ యాభై ఆరు ఐవీ ఫ్్యూజ్ పెత్తాం గ్లూకోజ్డెప్ ఇచ్చాం పేన్ క్యలర్ ఇచ్చాం ఎస్ టు అ గేమ్ ఎన్భై తొమిది పర్సెంట్",
+  "secondMs": 46448,
+  "stoppedAt": 1950610.8300000057,
+  "audio_sec": 45.4,
+  "firstAfterStopMs": 37853,
+  "firstWorkMs": 45247,
+  "first": "హలో ఎమర్జెన్సీ అంబులెన్స్ గంచి మాట్లాడతాను మే ఒ ఎనభదైదు సంవత్సరాల ఫీమర్ పేషెంట్ ని తీసుకుంటాం ఇరవై ఐదు నిమిషల క్రిప్టన్ సడన్ గా కళ్లు తిరిగి పడిపోయింది ఇంతక ముందు స్ట్రోక్ హిస్టరీ ఉంది ఐబీపీ మాత్రాలు వేసుకుతాడు షుగర్ నూతిపై ఒకటి ఎస్పీ ఎనభై తొమ్మిది పర్సెంట్ంది బీపి నూటి ఎనభై మూదు ఎనభై మూదు పల్స్ యాభై ఆరు ఐవీ ఫూజ్ పెత్తాం గ్లూకోజడెప్ ఇచ్చాం మేన్ క్యలర్ ఇచ్చాం ఎస్టు అగన్ ఎన్భై తొమిది పర్సెంట్",
+  "fields": {
+    "patient.age": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        56
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        89
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Unconscious or fainted"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "High BP",
+        "Previous stroke"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Glucose or dextrose"
+      ]
+    }
+  },
+  "notes": [
+    "The number 25 was spoken but is not used in any field. Please check.",
+    "The number 80 was spoken but is not used in any field. Please check.",
+    "The number 180 was spoken but is not used in any field. Please check."
+  ],
+  "decided": {
+    "patient.age": [
+      85
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      25
+    ],
+    "eta_minutes": [],
+    "chief_complaint": [
+      "Unconscious or fainted"
+    ],
+    "symptoms": [],
+    "medical_history": [
+      "High BP",
+      "Previous stroke"
+    ],
+    "allergies": [],
+    "vitals.blood_pressure": [
+      "183/83"
+    ],
+    "vitals.pulse": [
+      56
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      89
+    ],
+    "vitals.blood_glucose": [
+      151
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Conscious"
+    ],
+    "interventions": [
+      "Glucose or dextrose",
+      "IV fluids",
+      "Painkiller (tablet or injection)"
+    ]
+  }
+}

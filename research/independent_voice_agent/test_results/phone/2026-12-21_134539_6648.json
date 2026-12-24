@@ -1,0 +1,191 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1364,
+  "offline": false,
+  "startedAt": 161857.3049999997,
+  "stoppedAt": 217136.81000000238,
+  "audio_sec": 54.9,
+  "firstAfterStopMs": 4114,
+  "firstWorkMs": 33584,
+  "first": "हलो इमरजेंसी से बोल रहे हैं अम इक्यावन साल कप के पुरुष ख रहे हैं बीस मिनट पहले सीने में तेज दर्द और पसीना आना शुरू हुआ है पहले से बी पी और शुगर की दवा चल रहा रही है अलर्जी किसी दवा से नहीं है कॉनशेस है पर घबराहट हो रहे हैं बी पी एक सौ छियासठ बाई एक सौ दो है फल्स एक सौ बारह शुगर दो सौ छप्पन ए पी ओ टू इक्यावन इनवे परर्सेंट क्या एनवे परर्सेंट एस्प्रिन तेदी और है और ऑक्सीजन चल रहा है हम बारह मिनट में पहुँच जाएंगे है",
+  "fields": {
+    "patient.age": {
+      "options": [
+        51
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        20
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "166/102"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        112
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        51
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        256
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "chest pain"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Chest pain"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "sweating"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Sweating",
+        "Chest pain"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [],
+      "note": "An allergy was mentioned but not captured. Please confirm.",
+      "ask": true,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Oxygen"
+      ]
+    }
+  },
+  "notes": [
+    "The number 100 was spoken but is not used in any field. Please check.",
+    "The number 91 was spoken but is not used in any field. Please check."
+  ],
+  "second": "हलो इमरजेंसी से बोल रहे हैं हम एक इक्यावन साल कप के पुरुष को ला रहे हैं बीस मिनट पहले सीने में तेज़ दर्द और पसीना आना शुरू हुआ है पहले से बीपी और शुगर की दवा चल रहा रही है अलर्जी किसी दवा से नहीं है कॉन्शेस है पर घबराहट हो रहे हैं बी पी एक सौ छियासत बाई एक सौ दो है पल्स एक सौ बारह शुगर दो सौ छप्पन स्पी ओ टू इक्यावन इक्यानवे परर्सेंट कनवे परसेंट एस्प्रिन देदी और है और ऑक्सीजन चल रहा है हम बारह मिनट में पहुँच जाएंगे",
+  "secondMs": 34454,
+  "decided": {
+    "patient.age": [
+      51
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      20
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [
+      "Chest pain"
+    ],
+    "symptoms": [
+      "Sweating",
+      "Chest pain"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "166/102"
+    ],
+    "vitals.pulse": [
+      112
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      91
+    ],
+    "vitals.blood_glucose": [
+      256
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "interventions": [
+      "Oxygen",
+      "Aspirin"
+    ],
+    "vitals.consciousness": [
+      "Confused"
+    ],
+    "medical_history": []
+  }
+}

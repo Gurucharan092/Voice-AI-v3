@@ -1,0 +1,188 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1403,
+  "offline": true,
+  "startedAt": 52635.6799999997,
+  "stoppedAt": 133106.20500000007,
+  "audio_sec": 80.1,
+  "firstAfterStopMs": 3707,
+  "firstWorkMs": 49713,
+  "first": "நாங்க ஒரு முப்பத்தி இரண்டு பயஸ் எஃப் பெண் பேஷண்ட் கூட்டிகிட்டு வரோம் ஒரு நாற்பது நிமிஷம் முன்னாடி சடனாக வயிறு ரொம்ப வலிக்குதுன்னு சொன்னாங்க அப்புறம் ரெண்டு வாட்டி வோமிடிங் எடுத்துட்டாங்க அவங்களுக்கு தைராய்டு ப்ராப்ளம் மட்டும் இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போது நல்லா சுயநலவோடு பேசிகிட்டு இருக்காங்க ஆனால் வழியா வழியில இருக்காங்க வலி இருக்குன்னு சொன்னா சொல்கிறாங்க வாய்டில்ஸ் வந்து பிபி நூற்றி இருபது பை எண்பது பல்ஸ் தொண்ணூற்றி நாலு சாரி நூற்றி ஒன்று எஸ்பிஓ டு தொண்ணூற்றி எட்டு பர்சன்ட் இருக்கு அப்புறம் சுகர் நூற்றி எழுபது நாங்கள் ஒரு ஐவி லைன் போட்டிருக்கோம் பெயின்க்காக இன்ஜெக்ஷன் கொடுத்துருக்கோம் இன்னும் பன்னெண்டு நிமிஷத்தில் அங்க ரீச் ஆயிடும்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        32
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        40
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "120/80"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        101
+      ],
+      "note": "Corrected while speaking, from 94.",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        98
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        170
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "symptoms": {
+      "options": [
+        "in pain",
+        "vomiting"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Pain",
+        "Vomiting"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [
+        "IV line"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "IV line"
+      ]
+    }
+  },
+  "notes": [],
+  "second": "நாங்க ஒரு முப்பத்தி ரெண்டு வயசு பெண் படின்ட் கூட்டிகிட்டு வரோம் ஒரு நாற்பது நிமிஷம் முன்னாடி சடனாக வயிறு ரொம்ப வலிக்குதுன்னு சொன்னாங்க அப்புறம் ரெண்டு வாட்டி வாமிட்டிங் எடுத்துட்டு அங்கே அவங்களுக்கு தைராய்டு ப்ராப்ளம் மட்டும் இருக்கு வேறு எந்த அலர்ஜியும் இல்லை இப்போ நல்லா சுயநலவோடு பேசிகிட்டு இருக்காங்க ஆனால் வழியாக வழியில் இருக்காங்க வலி இருக்குன்னு சொன்னா சொல்கிறாங்க வாய்டில்ஸ் வந்து பிபி நூற்றி இருபது பை எண்பது பல்ஸ் தொண்ணூற்றி நாலு ஸாரி நூற்றி ஒன்று ஸ்போ டூ தொண்ணூத்தி எட்டு பெர்சென்ட் இருக்கு அப்புறம் சுகர் நூத்தி எழுபது நாங்க ஒரு இவ லீன் போட்டிருக்கோம் பெயிண்ட் காக இன்ஜெக்ஷன் கொடுத்துருக்கோம் இன்னும் பன்னெண்டு நிமிஷத்தில் அங்கே ரீச் ஆகிடுவோம்",
+  "secondMs": 51042,
+  "decided": {
+    "patient.age": [
+      32
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      40
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [],
+    "medical_history": [
+      "Thyroid problem"
+    ],
+    "vitals.blood_pressure": [
+      "120/80"
+    ],
+    "vitals.pulse": [
+      101
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      98
+    ],
+    "vitals.blood_glucose": [
+      170
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Responds to pain"
+    ],
+    "interventions": [
+      "IV line and pain injection"
+    ],
+    "symptoms": [
+      "Pain",
+      "Vomiting"
+    ],
+    "allergies": [
+      "None known"
+    ]
+  }
+}

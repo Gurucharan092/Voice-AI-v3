@@ -1,0 +1,196 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 450459.3299999982,
+  "stoppedAt": 522302.6950000003,
+  "audio_sec": 71.4,
+  "firstAfterStopMs": 4981,
+  "firstWorkMs": 43761,
+  "first": "வணக்கம் ஹாஸ்பிடல் இருபத்தி ஒன்பது வயசு பெண் படன்ட கூட்டிட்டு வரும் பத்து நிமிஷம் முன்னாடி மாடியில இருந்து விழுந்துட்டாங்க தலையில தலை சுத்திது எஸ்பிஓ டு தொண்ணூத்தி நாலு பர்சன்ட் எந்த அலர்ஜியும் இல்லை சுகர் இருநூத்தி பத்தொன்பது முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது புல்ஸ் அறுபத்தி ஒன்பது ஹார்ட் ப்ரோப்ளம் ஹிஸ்டரி இருக்கு கான்புஷன் ஆ பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு ப்ப நூத்தி அறுபத்தி நாலு பி தொன்னூத்தி எட்டு வலி மருந்து கொடுத்துட்டோம் வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்தில் வந்துருவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        29
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "164/98"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        69
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        94
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        219
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "abdominal pain"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Abdominal pain",
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Asthma",
+        "Heart disease",
+        "Previous stroke"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [],
+  "second": "வணக்கம் ஹாஸ்பிட்டல் இருபத்தி ஒம்பது வயசு பெண் பேஷண்ட்டை கூட்டிட்டு வரோம் பத்து நிமிஷம் முன்னாடி மாடியில் இருந்து விழுந்துட்டாங்க தலையில் தலை சுது ஸ்போ டூ தொண்ணூத்தி நாலு பெர்சென்ட் எந்த அலெர்ஜி யும் இல்லை சுகர் இருநூத்தி பத்தொன்பது முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது புல்ஸ் அறுபத்தி ஒன்பது ஹார்ட் ப்ரோப்ளம் ஹிஸ்டரி இருக்கு கான்புஸ்ன் ஆ ப்ப நூத்தி அறுபத்தி நாலு பி தொண்ணூத்தி எட்டு வலி மருந்து கொடுத்துட்டோம் வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்துல வந்துருவோம்",
+  "secondMs": 45373,
+  "decided": {
+    "patient.age": [
+      29
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      10
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "symptoms": [
+      "Abdominal pain",
+      "Dizzy or fainting"
+    ],
+    "medical_history": [
+      "Asthma",
+      "Heart disease"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "164/98"
+    ],
+    "vitals.pulse": [
+      69
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      94
+    ],
+    "vitals.blood_glucose": [
+      219
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Confused"
+    ],
+    "interventions": [
+      "Painkiller (tablet or injection)"
+    ]
+  }
+}

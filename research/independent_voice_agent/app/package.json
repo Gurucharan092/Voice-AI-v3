@@ -1,0 +1,17 @@
+{
+  "name": "goldenhour-offline-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "GoldenHour offline handover: the tested phone page (phone_test/site) as an Android/iOS app with Capacitor. Everything runs on the phone.",
+  "scripts": {
+    "www": "python3 make_www.py",
+    "sync": "python3 make_www.py && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.0",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1397,
+  "offline": false,
+  "startedAt": 174746.57500000298,
+  "stoppedAt": 240870.7349999994,
+  "audio_sec": 65.7,
+  "firstAfterStopMs": 3688,
+  "firstWorkMs": 40520,
+  "first": "வணக்கம் ஹாஸ்பிடல் ஆம்புலன்ஸ்ல இருந்து பேசுறோம் ஐம்பத்தஞ்சு வயசு ஆண் படின்ட் அ கூட்டிட்டு வரும் நாற்பது நிமிஷம் முன்னாடி திடீர்னு நெஞ்சு வலி வந்துருச்சு ரொம்ப வேர்க்குது அவருக்கு சுகர் நோய் இருக்கு பிபி மாத்திரையும் சாப்பிடுவார் எந்த அலர்ஜியும் இல்லை நல்லா பேசுகிறாரு பிபி நூற்றி ஐம்பது பை தொண்ணூறு பல்ஸ் நூற்றி பத்து எஸ்பிஓ டூ தொண்ணூத்தி நாலு பெர்சென்ட் சுகர் இருநூத்தி பத்து அப்புறம் ஆக்ஸிஜன் ம் கொடுத்தாச்சு இவ லைன் இன்னும் போடணும் இன்னும் பன்னெண்டு நிமிஷத்துல",
+  "fields": {
+    "patient.age": {
+      "options": [
+        55
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        40
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "150/90"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        20
+      ],
+      "note": "Your answer \"இருபது\": Unusual value. Please check it was heard right.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        104
+      ],
+      "note": "Your answer \"நூத்தி நாலு\": Unusual value. Please check it was heard right.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        210
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "chest pain"
+      ],
+      "note": "",
+      "ask": false,
+      "words": [
+        "Chest pain"
+      ],
+      "heardLabels": [
+        "Chest pain"
+      ],
+      "info": "",
+      "suggested": [
+        "Chest pain"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "sweating",
+        "chest pain"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Sweating",
+        "Chest pain"
+      ],
+      "info": "",
+      "suggested": [
+        "Sweating",
+        "Chest pain"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "takes blood pressure medicine",
+        "diabetes",
+        "high blood pressure"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "High BP",
+        "Diabetes"
+      ],
+      "info": "",
+      "suggested": [
+        "High BP",
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "None known"
+      ],
+      "info": "",
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "alert"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Alert and talking"
+      ],
+      "info": "",
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "oxygen",
+        "iv line"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Oxygen",
+        "IV line"
+      ],
+      "info": "",
+      "suggested": [
+        "Oxygen",
+        "IV line"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "நாலு பெர்சென்ட்",
+      "result": {
+        "heard": "நாலு பெர்சென்ட்",
+        "options": [
+          4
+        ],
+        "note": "Unusual value. Please check it was heard right.",
+        "ask": true
+      },
+      "ms": 8918
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "நூத்தி நாலு",
+      "result": {
+        "heard": "நூத்தி நாலு",
+        "options": [
+          104
+        ],
+        "note": "Unusual value. Please check it was heard right.",
+        "ask": true
+      },
+      "ms": 6361
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "",
+      "empty": true
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "நீநேடி போர்",
+      "result": {
+        "heard": "நீநேடி போர்",
+        "options": [
+          94
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        94
+      ],
+      "ms": 7846
+    }
+  ],
+  "second": "வணக்கம் ஹாஸ்பிடல் அம்புலன்ஸ் ல இருந்து பேசுறோம் ஐம்பத்தஞ்சு வயசு ஆண் படின்ட் அ கூட்டிட்டு வர்றோம் நாற்பது நிமிஷம் முன்னாடி திடீர்னு நெஞ்சு வலி வந்துருச்சு ரொம்ப வேர்க்குது அவருக்கு சுகர் நோய் இருக்கு பிபி மாத்திரையும் சாப்பிடுவார் எந்த அலர்ஜியும் இல்லை நல்லா பேசுகிறாரு பிபி நூற்றி ஐம்பது பை தொண்ணூறு பல்ஸ் நூற்றி பத்து தொண்ணூத்தி நாலு பெர்சென்ட் சுகர் இருநூத்தி பத்து அப்புறம் ஆக்ஸிஜன் னும் கொடுத்தாச்சு ஆய்வேலின் இன்னும் போடணும் இன்னும் பன்னெண்டு நிமிஷத்துல வந்துருவோம்",
+  "secondMs": 42489,
+  "voice": "Tamil India (ta_IN), offline",
+  "readBack": [
+    {
+      "reading": 14,
+      "voice": "Tamil India (ta_IN), offline",
+      "ms": 337057
+    },
+    {
+      "question": "எல்லாம் சரியா? சரின்னா சரி சொல்லுங்க. தப்பா இருந்தா, எந்த விவரம்னு சொல்லுங்க.",
+      "heard": "வந்து",
+      "reply": {
+        "heard": "வந்து"
+      }
+    },
+    {
+      "question": "எந்த விவரம் தப்பு?",
+      "heard": "புல்ஸ்",
+      "reply": {
+        "heard": "புல்ஸ்",
+        "field": "vitals.pulse",
+        "result": null
+      }
+    },
+    {
+      "question": "பல்ஸ் எவ்வளவு?",
+      "heard": "இருபது",
+      "reply": {
+        "heard": "இருபது"
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Tamil India (ta_IN), offline",
+      "ms": 404761
+    },
+    {
+      "question": "இப்போ எல்லாம் சரியா?",
+      "heard": "புல்ஸ் தப்பு",
+      "reply": {
+        "heard": "புல்ஸ் தப்பு",
+        "field": "vitals.pulse",
+        "result": null
+      }
+    },
+    {
+      "question": "பல்ஸ் எவ்வளவு?",
+      "heard": "இருபது",
+      "reply": {
+        "heard": "இருபது"
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Tamil India (ta_IN), offline",
+      "ms": 424069
+    },
+    {
+      "question": "இப்போ எல்லாம் சரியா?",
+      "heard": "",
+      "reply": {}
+    },
+    {
+      "reading": 0,
+      "voice": "Tamil India (ta_IN), offline",
+      "ms": 434058
+    },
+    {
+      "question": "இப்போ எல்லாம் சரியா?",
+      "heard": "புல்ஸ் தப்பு",
+      "reply": {
+        "heard": "புல்ஸ் தப்பு",
+        "field": "vitals.pulse",
+        "result": null
+      }
+    },
+    {
+      "question": "பல்ஸ் எவ்வளவு?",
+      "heard": "நூத்தி இருபது",
+      "reply": {
+        "heard": "நூத்தி இருபது"
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Tamil India (ta_IN), offline",
+      "ms": 449258
+    },
+    {
+      "question": "இப்போ எல்லாம் சரியா?",
+      "heard": "சரி",
+      "reply": {
+        "heard": "சரி",
+        "yes": true
+      }
+    }
+  ],
+  "confirmed": "voice",
+  "decided": {
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "patient.age": [
+      55
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      40
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [
+      "Chest pain"
+    ],
+    "symptoms": [
+      "Sweating",
+      "Chest pain"
+    ],
+    "medical_history": [
+      "High BP",
+      "Diabetes"
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "150/90"
+    ],
+    "vitals.pulse": [
+      120
+    ],
+    "vitals.blood_glucose": [
+      210
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Oxygen",
+      "IV line"
+    ],
+    "vitals.spo2": [
+      94
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "chief_complaint",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "vitals.blood_pressure",
+    "vitals.blood_glucose",
+    "vitals.consciousness",
+    "interventions"
+  ],
+  "filled_by_answer": {
+    "vitals.spo2": "நீநேடி போர்",
+    "vitals.pulse": "நூத்தி இருபது"
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1369,
+  "offline": false,
+  "startedAt": 45616.07999999821,
+  "stoppedAt": 99489.42499999702,
+  "audio_sec": 53.4,
+  "firstAfterStopMs": 2805,
+  "firstWorkMs": 32375,
+  "first": "नमस्ते हॉस्पिटल एंबुलेंस से बोल रहे हैं हम एक बासठ साल की महिला को ला रहे हैं तीस मिनट पहले सीढ़ियों से गिर गए बाएँ पैर की हड्डी टूट गई है उन्हें शगर की बीम है अ है पेंसिलिन से अलर्जी है आवाज आता है तो बता है पल्स छियानवे एस पी ओ टू सत्तानवे परसेंट शुगर एक सौ अस्सी दर्द का इंजेक्शन अभी नहीं दिया है ज है हम प मु",
+  "fields": {
+    "patient.age": {
+      "options": [
+        62
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        30
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        15
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Your answer \"एक सौ बासठ\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        96
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        97
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        180
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall down the stairs"
+      ],
+      "note": "",
+      "ask": false,
+      "words": [
+        "Fall"
+      ],
+      "heardLabels": [
+        "Fall"
+      ],
+      "info": "",
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "broken bone: left leg",
+        "fracture"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [],
+      "heardLabels": [
+        "Broken bone"
+      ],
+      "info": "",
+      "suggested": [
+        "Broken bone"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "diabetes"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [
+        "high blood pressure"
+      ],
+      "heardLabels": [
+        "Diabetes"
+      ],
+      "info": "Said as not present: High BP.",
+      "suggested": [
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "penicillin"
+      ],
+      "ask": false,
+      "note": "",
+      "heardLabels": [
+        "Penicillin"
+      ],
+      "info": "",
+      "suggested": [
+        "Penicillin"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Your answer \"ही आम खोलती है\": maybe Drowsy, wakes to voice. Please check and tap.",
+      "ask": true,
+      "heardLabels": [],
+      "info": "",
+      "suggested": [
+        "Drowsy, wakes to voice"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "bandage",
+        "splint"
+      ],
+      "note": "Heard \"इंजेक्शन अभी नहीं दिया\": something was NOT given. Please check the treatments.",
+      "ask": true,
+      "heardLabels": [
+        "Bandage",
+        "Splint"
+      ],
+      "info": "",
+      "suggested": [
+        "Bandage",
+        "Splint",
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [
+    "Heard \"इंजेक्शन अभी नहीं दिया\": something was NOT given. Please check the treatments."
+  ],
+  "answers": [
+    {
+      "name": "eta_minutes",
+      "question": "कितने मिनट में अस्पताल पहुँचेंगे?",
+      "heard": "पंद्रह मिनट में पहुंच जाएंगे",
+      "result": {
+        "heard": "पंद्रह मिनट में पहुंच जाएंगे",
+        "options": [
+          15
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        15
+      ],
+      "ms": 19232
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बाईसत",
+      "result": {
+        "heard": "एक सौ बाईसत",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 9208
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "देने पर आंग खोलती है",
+      "result": {
+        "heard": "देने पर आंग खोलती है",
+        "levels": []
+      },
+      "ms": 13025
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "स्प्लिंट आउ पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है",
+      "result": {
+        "heard": "स्प्लिंट आउ पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है",
+        "given": [
+          "splint",
+          "bandage"
+        ],
+        "not_given": [
+          "painkiller"
+        ]
+      },
+      "filled": [
+        "Splint",
+        "Bandage"
+      ],
+      "ms": 22890
+    },
+    {
+      "name": "vitals.pulse",
+      "question": "पल्स कितनी है?",
+      "heard": "छियानवे",
+      "result": {
+        "heard": "छियानवे",
+        "options": [
+          96
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        96
+      ],
+      "ms": 22226
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "एसपीओ टू कितना है?",
+      "heard": "संतानवे पर्सेंट",
+      "result": {
+        "heard": "संतानवे पर्सेंट",
+        "options": [
+          97
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        97
+      ],
+      "ms": 12017
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बासठ",
+      "result": {
+        "heard": "एक सौ बासठ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 10609
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "ही आम खोलती है",
+      "result": {
+        "heard": "ही आम खोलती है",
+        "levels": []
+      },
+      "ms": 10765
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बायसठ ओ",
+      "result": {
+        "heard": "एक सौ बायसठ ओ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 5909
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "मरीज़ होश में बात कर रहा है, आवाज़ देने पर ही जागता है, या कोई जवाब नहीं?",
+      "heard": "आवाज देने पर ही आंग खोलती है",
+      "result": {
+        "heard": "आवाज देने पर ही आंग खोलती है",
+        "levels": [
+          "drowsy"
+        ]
+      },
+      "filled": [
+        "Drowsy, wakes to voice"
+      ],
+      "ms": 13632
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बैसठ",
+      "result": {
+        "heard": "एक सौ बैसठ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 7477
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "ओ बाई साठ",
+      "result": {
+        "heard": "ओ बाई साठ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 6817
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बासठ",
+      "result": {
+        "heard": "एक सौ बासठ",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 8195
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बाय साठ",
+      "result": {
+        "heard": "एक सौ बाय साठ",
+        "options": [
+          "100/60"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "100/60"
+      ],
+      "ms": 8069
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "नमस्ते हॉस्पिटल एमबुलेंस से बोल रहे हैं हम एक बासठ साल की महिला को ला रहे हैं तीस मिनट पहले सीढ़ियों से गिर गए बाएं पैर उन्हें शुगर की बीमारी है बीपी कीई बीमारी नहीं है पेंसिलिन से अलर्जी है आवाता है तो बता है सतानवे परसेंट शुगर एक सौ अस्सी स्प्लिंट और पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है हम पंद्रह मिनट में पहुँच जाएंगे",
+  "secondMs": 100581,
+  "readBack": [
+    {
+      "reading": 14,
+      "voice": "Hindi India (hi_IN), offline",
+      "ms": 349963
+    },
+    {
+      "question": "क्या सब सही है? सही है तो हाँ बोलिए। गलत है तो बताइए कौन सा।",
+      "heard": "पल्स",
+      "reply": {
+        "heard": "पल्स",
+        "field": "vitals.pulse",
+        "result": null
+      }
+    },
+    {
+      "question": "पल्स कितनी है?",
+      "heard": "एक सौ बीस",
+      "result": {
+        "heard": "एक सौ बीस",
+        "options": [
+          120
+        ],
+        "note": "",
+        "ask": false
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Hindi India (hi_IN), offline",
+      "ms": 404867
+    },
+    {
+      "question": "क्या अब सब सही है?",
+      "heard": "हाँ",
+      "reply": {
+        "heard": "हाँ",
+        "yes": true
+      }
+    }
+  ],
+  "confirmed": "voice",
+  "decided": {
+    "eta_minutes": [
+      15
+    ],
+    "interventions": [
+      "Splint",
+      "Bandage"
+    ],
+    "patient.age": [
+      62
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      30
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "symptoms": [
+      "Broken bone"
+    ],
+    "medical_history": [
+      "Diabetes"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "vitals.blood_glucose": [
+      180
+    ],
+    "vitals.pulse": [
+      120
+    ],
+    "vitals.spo2": [
+      97
+    ],
+    "vitals.consciousness": [
+      "Drowsy, wakes to voice"
+    ],
+    "vitals.blood_pressure": [
+      "100/60"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "chief_complaint",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "vitals.blood_glucose"
+  ],
+  "filled_by_answer": {
+    "eta_minutes": "पंद्रह मिनट में पहुंच जाएंगे",
+    "interventions": "स्प्लिंट आउ पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है",
+    "vitals.pulse": "एक सौ बीस",
+    "vitals.spo2": "संतानवे पर्सेंट",
+    "vitals.consciousness": "आवाज देने पर ही आंग खोलती है",
+    "vitals.blood_pressure": "एक सौ बाय साठ"
+  }
+}

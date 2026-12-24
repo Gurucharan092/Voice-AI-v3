@@ -1,0 +1,192 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1364,
+  "offline": false,
+  "startedAt": 707512.6199999973,
+  "stoppedAt": 764557.2950000018,
+  "audio_sec": 56.6,
+  "firstAfterStopMs": 3018,
+  "firstWorkMs": 34343,
+  "first": "हलो इमरजेंसी एम्बुलेंस से बोल रहे हैं हम म उनहठर साल की महिला को ला रहे हैं तीस मिनट से साँस लेने में बहुत तकलीफ हो रही है और कांसी आ रही है आस्मा की पुरानी हिस्ट्री है पेंसिलिन से अलर्जी है अलर्ट में हलट आने पर बोलने में मुश्किल हलटें पर बोलने में मुश्किल हो रही है बी पी एक सौ चालीस बई अतासी पल्स एक सौ छत्तीस शुगर एक सौ तिरासी ए स्पी ओ टू छियासी परसेंट नेबुलाइज़र दे दिया है और आई बी कनूला लगा दिया है हम पंद्रह मिनट में पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        136
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        86
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        183
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "difficulty breathing"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Breathing difficulty"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Breathing difficulty"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "asthma"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Asthma"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "पेंसिलिन"
+      ],
+      "ask": true,
+      "note": "Written as it was heard. Please check the name.",
+      "suggested": [
+        "पेंसिलिन"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [
+        "nebulizer"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Nebuliser"
+      ]
+    }
+  },
+  "notes": [
+    "The number 30 was spoken but is not used in any field. Please check.",
+    "The number 140 was spoken but is not used in any field. Please check."
+  ],
+  "second": "हलो इमरजेंसी एंबुलेंस से बोल रहे हैं हम मै एक उनहठर साल की महिला को ला रहे हैं तीस मिनट से साँस लेने में बहुत तकलीफ़ हो रही हैं और कांसी आ रही है आस्मा की पुरानी हिस्ट्री है पेंसिलिन से अलर्जी है हलट में हलट आने पर बोलने में मुश्किल हालट हैं पर बोलने में मुश्किल हो रही है बी पी एक सौ चालीस बई अतासी पल्स एक सौ छत्तीस शुगर एक सौ तिरासी स्पीओ टू छियासी परसेंट नेबुलाइज़र दे दिया है और आई बी क नूला लगा दिया है हम पंद्रह मिनट में पहुँच जाएंगे",
+  "secondMs": 36666,
+  "decided": {
+    "patient.age": [
+      69
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      30
+    ],
+    "eta_minutes": [
+      15
+    ],
+    "chief_complaint": [
+      "Breathing difficulty"
+    ],
+    "symptoms": [
+      "Breathing difficulty",
+      "Cough"
+    ],
+    "medical_history": [
+      "Asthma"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "vitals.blood_pressure": [
+      "140/88"
+    ],
+    "vitals.pulse": [
+      136
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      86
+    ],
+    "vitals.blood_glucose": [
+      183
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Alert and difficultly in talking"
+    ],
+    "interventions": [
+      "Nebuliser",
+      "IV line"
+    ]
+  }
+}

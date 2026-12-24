@@ -1,0 +1,301 @@
+[
+ {
+  "id": "LLM-01",
+  "about": "age correction (from the project brief)",
+  "transcript": "65 female—actually 67 female, sudden left-sided weakness. BP 185/105, pulse 92, respiratory rate 20, SpO2 95, RBS 140.",
+  "expected": {
+   "patient.age": 67,
+   "patient.sex": "female",
+   "vitals.blood_pressure": "185/105",
+   "vitals.pulse": 92,
+   "vitals.respiratory_rate": 20,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 140,
+   "eta_minutes": null,
+   "vitals.temperature": null,
+   "onset_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "corrected": [
+   "patient.age"
+  ],
+  "missing": [
+   "eta_minutes",
+   "allergies",
+   "interventions"
+  ]
+ },
+ {
+  "id": "LLM-02",
+  "about": "Hindi-English (from the project brief)",
+  "transcript": "65 female—actually 67 female, 40 minute pehle achanak left side haath pair kaam karna band kar diya aur awaaz ladkhada rahi hai. BP 185 by 105, pulse 92, RR 20, SpO2 95, RBS 140.",
+  "expected": {
+   "patient.age": 67,
+   "patient.sex": "female",
+   "vitals.blood_pressure": "185/105",
+   "vitals.pulse": 92,
+   "vitals.respiratory_rate": 20,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 140,
+   "onset_minutes": 40,
+   "eta_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "corrected": [
+   "patient.age"
+  ],
+  "missing": [
+   "eta_minutes"
+  ],
+  "forbidden": {
+   "chief_complaint": "pain",
+   "symptoms": "pain"
+  }
+ },
+ {
+  "id": "LLM-03",
+  "about": "verified transcript of GH_TEST_001",
+  "transcript_file": "audio_tests/reference_transcripts/GH_TEST_001.txt",
+  "expected": {
+   "patient.age": 57,
+   "patient.sex": "male",
+   "vitals.blood_pressure": "146/84",
+   "vitals.pulse": 106,
+   "vitals.respiratory_rate": 22,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 186,
+   "onset_minutes": 40,
+   "eta_minutes": 9,
+   "allergies": [
+    "none"
+   ],
+   "vitals.temperature": null
+  },
+  "contains": {
+   "medical_history": "diabet",
+   "interventions": "aspirin",
+   "chief_complaint": "chest pain"
+  }
+ },
+ {
+  "id": "LLM-04",
+  "about": "BP corrected",
+  "transcript": "48 year old male, chest pain since 30 minutes. BP 100 by 70, sorry, 90 by 60. Pulse 118, SpO2 94. Reaching in 8 minutes.",
+  "expected": {
+   "patient.age": 48,
+   "patient.sex": "male",
+   "vitals.blood_pressure": "90/60",
+   "vitals.pulse": 118,
+   "vitals.spo2": 94,
+   "onset_minutes": 30,
+   "eta_minutes": 8,
+   "vitals.respiratory_rate": null,
+   "vitals.blood_glucose": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "corrected": [
+   "vitals.blood_pressure"
+  ],
+  "missing": [
+   "vitals.respiratory_rate",
+   "vitals.blood_glucose"
+  ]
+ },
+ {
+  "id": "LLM-05",
+  "about": "two BP values, no correction",
+  "transcript": "Female patient, 52 years old, dizziness. BP is 140 over 90. Pulse 88. SpO2 97. Blood pressure 110 over 70. ETA 12 minutes.",
+  "expected": {
+   "patient.age": 52,
+   "patient.sex": "female",
+   "vitals.blood_pressure": null,
+   "vitals.pulse": 88,
+   "vitals.spo2": 97,
+   "eta_minutes": 12,
+   "onset_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "conflicting": [
+   "vitals.blood_pressure"
+  ]
+ },
+ {
+  "id": "LLM-06",
+  "about": "no vitals taken",
+  "transcript": "30 year old male, fell from a ladder, right wrist is swollen. Vitals not taken yet. We will reach in 15 minutes.",
+  "expected": {
+   "patient.age": 30,
+   "patient.sex": "male",
+   "vitals.blood_pressure": null,
+   "vitals.pulse": null,
+   "vitals.respiratory_rate": null,
+   "vitals.spo2": null,
+   "vitals.blood_glucose": null,
+   "eta_minutes": 15,
+   "onset_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "missing": [
+   "vitals.blood_pressure",
+   "vitals.pulse",
+   "vitals.respiratory_rate",
+   "vitals.spo2",
+   "vitals.blood_glucose",
+   "allergies"
+  ]
+ },
+ {
+  "id": "LLM-07",
+  "about": "numbers spoken in Hindi",
+  "transcript": "Patient ek mahila hai. Umar pachaas saal. Saans lene mein bahut takleef hai. Yeh chaalees minute pehle shuru hua. Inko asthma hai. Kisi dawa se allergy nahi hai. BP ek sau chaalees by assi. Pulse ek sau paanch. Saans ki gati pachees. Sugar ek sau pachaas. Nebulizer diya hai. Oxygen lagayi hai. Oxygen par SpO2 baanve percent. Hum terah minute mein pahunchenge.",
+  "expected": {
+   "patient.age": 50,
+   "patient.sex": "female",
+   "vitals.blood_pressure": "140/80",
+   "vitals.pulse": 105,
+   "vitals.respiratory_rate": 25,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 150,
+   "onset_minutes": 40,
+   "eta_minutes": 13,
+   "allergies": [
+    "none"
+   ],
+   "vitals.consciousness": null
+  },
+  "contains": {
+   "medical_history": "asthma",
+   "interventions": "nebuli"
+  }
+ },
+ {
+  "id": "LLM-08",
+  "about": "numbers spoken in Tamil",
+  "transcript": "Naapathi moonu vayasu female patient. Avanga diabetic. Oru muppathi rendu nimisham munnaadi romba sweating aagi mayakkam vandhuchu. Penicillin allergy irukku. Ippo konjam confused-aa irukkaanga. BP noothi naalu by arubathi aaru, pulse noothi rendu, respiratory rate pathombodhu, SpO2 thonnoothi ettu percent. Blood glucose naapathi aaru. IV line pottu dextrose kuduthutom. Innum padhinaaru nimishathula hospital-ku vandhuduvom.",
+  "expected": {
+   "patient.age": 43,
+   "patient.sex": "female",
+   "vitals.blood_pressure": "104/66",
+   "vitals.pulse": 102,
+   "vitals.respiratory_rate": 19,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 46,
+   "onset_minutes": 32,
+   "eta_minutes": 16
+  },
+  "contains": {
+   "allergies": "penicillin",
+   "medical_history": "diabet",
+   "interventions": "dextrose"
+  }
+ },
+ {
+  "id": "LLM-09",
+  "about": "suspected, not confirmed",
+  "transcript": "61 year old female, possible stroke, face drooping on the right side since 20 minutes. BP 170 over 98, pulse 84, alert. No known allergies. ETA 7 minutes.",
+  "expected": {
+   "patient.age": 61,
+   "patient.sex": "female",
+   "vitals.blood_pressure": "170/98",
+   "vitals.pulse": 84,
+   "onset_minutes": 20,
+   "eta_minutes": 7,
+   "allergies": [
+    "none"
+   ],
+   "vitals.spo2": null,
+   "medical_history": null,
+   "interventions": null
+  },
+  "contains": {
+   "vitals.consciousness": "alert",
+   "chief_complaint": "possible stroke"
+  }
+ },
+ {
+  "id": "LLM-10",
+  "about": "pulse corrected, Hindi-English",
+  "transcript": "34 male, bike accident, right leg mein fracture. BP 108 by 72, pulse 116, nahi nahi, 126. SpO2 97. Behosh nahi hua. IV saline start kar di hai. 13 minute mein pahunch jayenge.",
+  "expected": {
+   "patient.age": 34,
+   "patient.sex": "male",
+   "vitals.blood_pressure": "108/72",
+   "vitals.pulse": 126,
+   "vitals.spo2": 97,
+   "eta_minutes": 13,
+   "onset_minutes": null,
+   "medical_history": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "corrected": [
+   "vitals.pulse"
+  ],
+  "contains": {
+   "interventions": "saline"
+  },
+  "forbidden": {
+   "interventions": "1000"
+  }
+ },
+ {
+  "id": "LLM-11",
+  "about": "unusual value needs a person",
+  "transcript": "70 year old male, very weak. BP 80 over 120, pulse 110, SpO2 93. ETA 5 minutes.",
+  "expected": {
+   "patient.age": 70,
+   "patient.sex": "male",
+   "vitals.pulse": 110,
+   "vitals.spo2": 93,
+   "eta_minutes": 5,
+   "onset_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "uncertain": [
+   "vitals.blood_pressure"
+  ]
+ },
+ {
+  "id": "LLM-12",
+  "about": "almost nothing said",
+  "transcript": "Patient is breathing fast, we are coming soon.",
+  "expected": {
+   "patient.age": null,
+   "patient.sex": null,
+   "vitals.blood_pressure": null,
+   "vitals.pulse": null,
+   "vitals.respiratory_rate": null,
+   "vitals.spo2": null,
+   "vitals.blood_glucose": null,
+   "eta_minutes": null,
+   "onset_minutes": null,
+   "medical_history": null,
+   "interventions": null,
+   "vitals.consciousness": null,
+   "allergies": null
+  },
+  "missing": [
+   "patient.age",
+   "patient.sex",
+   "allergies"
+  ]
+ }
+]

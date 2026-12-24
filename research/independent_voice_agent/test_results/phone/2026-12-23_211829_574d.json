@@ -1,0 +1,375 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "hi",
+  "threads": 1,
+  "twoSecondsMs": 1369,
+  "offline": false,
+  "startedAt": 88131.41499999166,
+  "stoppedAt": 155208.5300000012,
+  "audio_sec": 66.6,
+  "firstAfterStopMs": 3364,
+  "firstWorkMs": 40304,
+  "first": "नमस्ते हॉस्पिटल एंबुलेंस से बोल रहे हैं हम एक बात साल की महिला को ला रहे हैं तीस मिनट पहले सीढ़ियों से गिर गए बायन पैर की हड्डी टूट गई है और सिर से कून आ रहा है उन्हें शुगर की बीमारी है बी पी की कोई बीमारी नहीं है पेनिसिलिन से अलगजी है आवाज़ देने से आंक को को कोलती है बी पी एक सौ वई सात पल्स छियानवे एस पी ओ टू सतानवे परसेंट शुगर एक सौ अस्सी स्प्लिंट और पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है हम पंद्रह मिनट में पहुँच जाएंगे",
+  "fields": {
+    "patient.age": {
+      "options": [
+        62
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "symptom_onset": {
+      "options": [
+        30
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        15
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        96
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        97
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        180
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall down the stairs"
+      ],
+      "note": "",
+      "ask": false,
+      "words": [
+        "Fall"
+      ],
+      "heardLabels": [
+        "Fall"
+      ],
+      "info": "",
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "broken bone: leg",
+        "fracture"
+      ],
+      "note": "Guessed, not clearly heard: Headache. Check, then tap \"Looks right\".",
+      "ask": true,
+      "denied": [],
+      "heardLabels": [
+        "Broken bone"
+      ],
+      "info": "",
+      "suggested": [
+        "Broken bone",
+        "Headache"
+      ]
+    },
+    "medical_history": {
+      "options": [
+        "diabetes"
+      ],
+      "note": "",
+      "ask": false,
+      "denied": [
+        "high blood pressure"
+      ],
+      "heardLabels": [
+        "Diabetes"
+      ],
+      "info": "Said as not present: High BP.",
+      "suggested": [
+        "Diabetes"
+      ]
+    },
+    "allergies": {
+      "options": [
+        "penicillin"
+      ],
+      "ask": false,
+      "note": "",
+      "heardLabels": [
+        "Penicillin"
+      ],
+      "info": "",
+      "suggested": [
+        "Penicillin"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "drowsy"
+      ],
+      "note": "",
+      "ask": false,
+      "heardLabels": [
+        "Drowsy, wakes to voice"
+      ],
+      "info": "",
+      "suggested": [
+        "Drowsy, wakes to voice"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "bandage",
+        "splint"
+      ],
+      "note": "Said as not given: painkiller.",
+      "ask": true,
+      "heardLabels": [
+        "Bandage",
+        "Splint"
+      ],
+      "info": "",
+      "suggested": [
+        "Bandage",
+        "Splint",
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [
+    "Heard \"इंजेक्शन अभी नहीं दिया\": something was NOT given. Please check the treatments.",
+    "The number 100 was spoken but is not used in any field. Please check."
+  ],
+  "answers": [
+    {
+      "name": "patient.age",
+      "question": "मरीज़ की उम्र क्या है?",
+      "heard": "बासठ साल",
+      "result": {
+        "heard": "बासठ साल",
+        "options": [
+          62
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        62
+      ],
+      "ms": 9226
+    },
+    {
+      "name": "symptoms",
+      "question": "क्या लक्षण या चोटें हैं?",
+      "heard": "बायन पैर की हड्डी टूट गई और सिर से कून आ रहा है",
+      "result": {
+        "heard": "बायन पैर की हड्डी टूट गई और सिर से कून आ रहा है",
+        "yes": [
+          "fracture"
+        ],
+        "no": []
+      },
+      "filled": [
+        "Broken bone"
+      ],
+      "ms": 19086
+    },
+    {
+      "name": "allergies",
+      "question": "कोई एलर्जी है?",
+      "heard": "पेनिसिलिन से एलर्जी है",
+      "result": {
+        "heard": "पेनिसिलिन से एलर्जी है"
+      },
+      "filled": [
+        "Penicillin"
+      ],
+      "ms": 13463
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "बीपी कितना है?",
+      "heard": "एक सौ बाई साठ",
+      "result": {
+        "heard": "एक सौ बाई साठ",
+        "options": [
+          "100/60"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "100/60"
+      ],
+      "ms": 8904
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "स्पिंट",
+      "result": {
+        "heard": "स्पिंट",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 11472
+    },
+    {
+      "name": "interventions",
+      "question": "आपने क्या इलाज दिया है?",
+      "heard": "स्प्लिंट और पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है",
+      "result": {
+        "heard": "स्प्लिंट और पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है",
+        "given": [
+          "splint",
+          "bandage"
+        ],
+        "not_given": [
+          "painkiller"
+        ]
+      },
+      "filled": [
+        "Bandage",
+        "Splint"
+      ],
+      "ms": 15981
+    }
+  ],
+  "voice": "Hindi India (hi_IN), offline",
+  "second": "नमस्ते हॉस्पिटल एंबुलेंस से बोल रहे हैं हम एक बासठ साल की महिला को ला रहे हैं तीस मिनट पहले सीढ़ियों से गिर गए बायन पैर की हड्डी टूट गई है और सिर से कून आ रहा है उन्हें शुगर की बीमारी है बी पी की कोई बीमारी नहीं है पेनिसिलिन से अलर्जी है आवाज़ देने से आंक को को कोलती हैं बी पी एक सौ बाई सात पल्स छियानवे एस पी ओ टू सतानवे परसेंट शुगर एक सौ अस्सी स्प्लिंट और पट्टी कर दी है दर्द का इंजेक्शन अभी नहीं दिया है हम पंद्रह मिनट में पहुंच जाएंगे",
+  "secondMs": 97381,
+  "readBack": [
+    {
+      "reading": 14,
+      "voice": "Hindi India (hi_IN), offline",
+      "ms": 287301
+    },
+    {
+      "question": "क्या सब सही है? सही है तो हाँ बोलिए। गलत है तो बताइए कौन सा।",
+      "heard": "पल्स एक सौ बीस है",
+      "reply": {
+        "heard": "पल्स एक सौ बीस है",
+        "field": "vitals.pulse",
+        "result": {
+          "heard": "एक सौ बीस है",
+          "options": [
+            120
+          ],
+          "note": "",
+          "ask": false
+        }
+      }
+    },
+    {
+      "reading": 1,
+      "voice": "Hindi India (hi_IN), offline",
+      "ms": 333184
+    },
+    {
+      "question": "क्या अब सब सही है?",
+      "heard": "जए",
+      "reply": {
+        "heard": "जए"
+      }
+    },
+    {
+      "question": "कौन सा विवरण गलत है?",
+      "heard": "ठीक है",
+      "reply": {
+        "heard": "ठीक है",
+        "yes": true
+      }
+    }
+  ],
+  "decided": {
+    "patient.age": [
+      62
+    ],
+    "symptoms": [
+      "Broken bone",
+      "Bleeding"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "vitals.blood_pressure": [
+      "100/60"
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      30
+    ],
+    "eta_minutes": [
+      15
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "medical_history": [
+      "Diabetes"
+    ],
+    "vitals.pulse": [
+      120
+    ],
+    "vitals.spo2": [
+      97
+    ],
+    "vitals.blood_glucose": [
+      180
+    ],
+    "vitals.consciousness": [
+      "Drowsy, wakes to voice"
+    ],
+    "interventions": [
+      "Bandage",
+      "Splint"
+    ]
+  }
+}

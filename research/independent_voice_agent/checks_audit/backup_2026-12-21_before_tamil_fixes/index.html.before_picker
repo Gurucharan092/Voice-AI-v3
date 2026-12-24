@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<title>GoldenHour offline test</title>
+<style>
+:root{color-scheme:light dark;--line:#8885;--go:#0b6b4f;--ask:#b45309;--tint:#b4530914}
+@media(prefers-color-scheme:dark){:root{--go:#0f7a5b;--ask:#f5b454;--tint:#f5b45418}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui,sans-serif;margin:0 auto;max-width:36rem;padding:20px 16px 72px}
+h1{font-size:1.3rem;margin:0}h2{font-size:1.05rem;margin:26px 0 8px}p{margin:6px 0}
+button{font:inherit;min-height:48px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.go{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}.wide{width:100%;margin:6px 0}.stop{background:#b42318;border-color:#b42318;color:#fff;font-weight:600}
+button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.note{opacity:.78;font-size:.93rem}.two{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}progress,audio{width:100%}progress{height:12px}
+#heard{font-size:1.12rem;line-height:1.75;min-height:3.5rem;overflow-wrap:anywhere}#clock{font-size:1.6rem;font-variant-numeric:tabular-nums}
+#level{height:8px;border-radius:4px;background:var(--line);overflow:hidden}#level i{display:block;height:100%;width:100%;background:var(--go);transform-origin:left;transform:scaleX(0)}
+.field{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}.field.ask{border-color:var(--ask);background:var(--tint)}.field b{display:block}
+.field .why{color:var(--ask);font-size:.92rem}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips button{min-height:44px;padding:8px 14px}.chips button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}
+.chips .ok{flex-basis:100%;order:-1}.chips input{font:inherit;flex:1 1 8rem;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:transparent;color:inherit}
+.done{border-color:var(--go)}.warn{border-left:4px solid var(--ask);padding-left:10px;margin:8px 0}.bad{color:#b42318}@media(prefers-color-scheme:dark){.bad{color:#ff9c91}}[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse}td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{opacity:.75;width:42%}
+</style></head><body>
+<h1>Offline handover test</h1>
+<p class="note">Runs inside this phone. Test only: use a made-up patient. Nothing is sent to a hospital.</p>
+
+<p><a href="gpu.html" style="display:block;text-align:center;padding:12px;border:2px solid #0b6b4f;border-radius:10px;font-weight:600;color:inherit;text-decoration:none">Graphics check (tap this first)</a></p>
+<section id="choose"><h2>1. Choose a language</h2><p>About 220 MB comes from your Mac, once each time you open this page.</p>
+<div class="two"><button class="go" data-lang="ta">Tamil</button><button data-lang="te">Telugu</button><button data-lang="hi">Hindi</button></div><p class="note">Telugu is new: please check every number. Hindi still mishears some numbers.</p></section>
+<section id="loading" hidden><h2>Loading</h2><progress id="bar" max="1" value="0"></progress><p class="note" id="step">Keep this page open.</p><p class="note" id="parts">Speech model: downloading · Checks: loading</p></section>
+<section id="talk" hidden><h2 id="talkTitle">2. Turn on airplane mode, then speak</h2>
+<p class="note" id="talkNote">Turn Wi-Fi off too. The phone does not need it now.</p>
+<button class="go wide" id="start">Start speaking</button>
+<div id="live" hidden><p><span id="clock">0:00</span></p><div id="level"><i></i></div><button class="stop wide" id="stop">Stop</button></div></section>
+<p id="error" class="bad" role="alert" hidden></p>
+<section id="said" hidden><h2>What the phone heard</h2><p id="heard"></p><p class="note" id="state" role="status"></p><progress id="check" max="1" value="0" hidden></progress><audio id="play" controls hidden></audio></section>
+<section id="form" hidden><h2>3. Confirm each detail</h2><p class="note" id="left" role="status"></p><p class="note">• = heard in the recording. Tap to add or remove.</p><div id="notes"></div><div id="fields"></div>
+<button class="go wide" id="finish" disabled>Confirm handover (test)</button></section>
+<section id="end" hidden><h2>Confirmed on this phone</h2><p class="note">Nothing was sent.</p><table id="report"></table></section>
+<section id="after" hidden><button class="wide" id="send">4. Wi-Fi on again: send results and recording to the Mac</button><p id="sent" role="status"></p><button class="wide" id="again">Start a new patient</button></section>
+
+<script type="module">
+const $ = (id) => document.getElementById(id);
+// The legend for the dot
+const FIELDS = [['patient.age', 'Age', 'years'], ['patient.sex', 'Sex', ''], ['symptom_onset', 'Started', 'minutes ago'], ['eta_minutes', 'Arriving in', 'minutes'], ['chief_complaint', 'Main problem', ''],
+  ['symptoms', 'Symptoms and injuries', '', true], ['medical_history', 'History', '', true], ['allergies', 'Allergies', '', true], ['vitals.blood_pressure', 'Blood pressure', 'mmHg'], ['vitals.pulse', 'Pulse', 'per minute'],
+  ['vitals.respiratory_rate', 'Breathing rate', 'per minute'], ['vitals.spo2', 'SpO2', '%'], ['vitals.blood_glucose', 'Blood sugar', 'mg/dL'], ['vitals.temperature', 'Temperature', 'degrees'], ['vitals.gcs', 'GCS', ''],
+  ['vitals.consciousness', 'Consciousness', ''], ['interventions', 'Treatment given', '', true]];
+// Common choices. The paramedic taps; the phone only pre-selects what it heard. [label, words the checks may use for it]
+const CHOICES = {
+  chief_complaint: [['Breathing difficulty', /breath|dyspn/i], ['Chest pain', /chest/i], ['Abdominal pain', /abdom|stomach|belly/i], ['Vomiting', /vomit/i], ['Fever', /fever/i], ['Stroke signs', /stroke|weak.*side|slur|droop/i], ['Fall', /fall|fell/i], ['Road accident', /accident|crash/i],
+    ['Bleeding', /bleed/i], ['Unconscious or fainted', /unconsc|faint|collaps/i], ['Seizure', /seiz|fits/i], ['Low or high sugar', /sugar|glucose|hypo|hyper/i], ['Allergic reaction', /allergic|anaphyl|sting/i], ['Burns', /burn/i], ['Pregnancy', /pregnan|labou?r/i], ['Poisoning or overdose', /poison|overdose/i]],
+  symptoms: [['Breathing difficulty', /breath|dyspn/i], ['Chest pain', /chest/i], ['Dizzy or fainting', /dizz|faint/i], ['Sweating', /sweat/i], ['Vomiting', /vomit/i], ['Bleeding', /bleed/i], ['Broken bone', /broken|fractur/i],
+    ['Swelling', /swell|swoll/i], ['Weakness on one side', /weak|paraly/i], ['Slurred speech', /slur|speech/i], ['Seizure', /seiz|fits/i], ['Abdominal pain', /abdom|stomach|belly/i], ['Pain', /pain/i], ['Fever', /fever/i], ['Headache', /headache/i]],
+  medical_history: [['None known', /^none$/i], ['Asthma', /asthma/i], ['Diabetes', /diabet|insulin/i], ['High BP', /blood pressure|hypertens|\bbp\b/i], ['Heart disease', /heart|cardiac/i], ['Previous stroke', /stroke/i], ['Epilepsy', /epilep|seiz/i], ['Kidney disease', /kidney|renal/i], ['Thyroid', /thyroid/i], ['Pregnant', /pregnan/i]],
+  allergies: [['None known', /^none$/i], ['Penicillin', /penicil/i], ['Sulfa', /sulf|சல்/i], ['Aspirin', /aspirin/i], ['Painkillers', /painkill|nsaid|ibuprofen|diclofenac/i]],
+  'vitals.consciousness': [['Alert and talking', /alert|awake|talking|conscious(?!ly)/i], ['Confused', /confus|disorient/i], ['Drowsy, wakes to voice', /voice|verbal|drows|respond/i], ['Wakes only to a pinch', /pinch|painful stimul/i], ['No response at all', /unrespon|unconsc|not conscious/i]],
+  interventions: [['Oxygen', /oxygen|\bo2\b/i], ['Nebuliser', /nebul/i], ['IV line', /\biv\b|cannula/i], ['IV fluids', /fluid|saline|drip/i], ['Aspirin', /aspirin/i], ['Glucose or dextrose', /dextrose|glucose/i], ['Painkiller (tablet or injection)', /painkill|analges|pain.*inject/i],
+    ['Bandage', /bandag|dressing/i], ['Splint', /splint/i], ['Neck collar', /collar/i], ['CPR', /\bcpr\b|compress/i], ['Adrenaline', /adrenal|epineph/i]],
+};
+const SINGLE = new Set(['chief_complaint', 'vitals.consciousness']);
+const LIMITS = { 'patient.age': [0, 120], symptom_onset: [0, 10080], eta_minutes: [0, 240], 'vitals.pulse': [20, 250], 'vitals.respiratory_rate': [4, 60], 'vitals.spo2': [50, 100], 'vitals.blood_glucose': [20, 1000], 'vitals.temperature': [28, 113], 'vitals.gcs': [3, 15] };
+let parts2 = { model: 'downloading', checks: 'loading' }, timer = null;
+const part = (k, v) => { parts2[k] = v; $('parts').textContent = `Speech model: ${parts2.model} · Checks: ${parts2.checks}`; };
+let micUrl = null; // fetched while loading, so Start works with no network
+let language, ears, rules, info = {}, loads = 0, read = {}, decided = {}, texts = [], run = {}, mic = null, parts = [], lock = null, wav = null, calls = 0, talking = false, checking = false;
+
+const show = (text) => { $('error').hidden = !text; $('error').textContent = text || ''; };
+function failed(text) { clearTimeout(timer); show(`This phone could not start it. ${text}`); $('loading').hidden = true; $('choose').hidden = false; ears?.terminate(); rules?.terminate(); loads = 0; }
+async function loaded() { if (++loads >= 2) clearTimeout(timer); if (loads < 2) { $('step').textContent = 'Nearly ready. Keep this page open.'; return; } for (let i = 0; !micUrl && i < 100; i++) await new Promise((r) => setTimeout(r, 100)); if (!micUrl) return failed('A part did not load (mic.js).');
+  $('bar').value = 1; $('loading').hidden = true; $('talk').hidden = false; }
+
+for (const b of document.querySelectorAll('[data-lang]')) b.onclick = () => {
+  show(''); language = b.dataset.lang; loads = 0; $('choose').hidden = true; $('loading').hidden = false;
+  if (!isSecureContext || !navigator.mediaDevices) { failed('The microphone needs the https link shown in Terminal.'); return; }
+  fetch('mic.js').then((r) => (r.ok ? r.text() : Promise.reject())).then((t) => { micUrl = URL.createObjectURL(new Blob([t], { type: 'text/javascript' })); }).catch(() => failed('A part did not load (mic.js).'));
+  ears = new Worker('live-worker.mjs', { type: 'module' }); rules = new Worker('rules-worker.mjs', { type: 'module' });
+  ears.onerror = rules.onerror = (e) => failed(e.message || 'A part did not load.');
+  ears.onmessage = ({ data: m }) => {
+    if (m.loading) return failed(m.error);
+    if (m.error) { $('state').textContent = ''; $('check').hidden = true; checking = false; return show(`Listening stopped: ${m.error}`); }
+    if (m.progress !== undefined) { $('bar').value = m.progress; if (m.progress >= 0.9) part('model', 'downloading small files'); }
+    if (m.stage) part('model', 'starting');
+    if (m.ready) { part('model', 'ready'); info = { threads: m.threads, twoSecondsMs: m.twoSecondsMs }; loaded(); }
+    if (m.text !== undefined) { $('heard').textContent = m.text; if (!talking) $('state').textContent = 'Listening to the rest…'; }
+    if (m.first !== undefined) first(m);
+    if (m.checked !== undefined) $('check').value = m.checked;
+    if (m.second !== undefined) second(m);
+  };
+  rules.onmessage = ({ data: m }) => {
+    if (m.ready) { part('checks', 'ready'); return loaded(); }
+    if (m.error) return m.id ? show(`The details could not be read: ${m.error}`) : failed(m.error);
+    if (m.id === calls) details(m);
+  };
+  part('model', 'downloading'); part('checks', 'loading');
+  timer = setTimeout(() => failed(`It took more than 3 minutes. Still waiting for: ${Object.entries(parts2).filter(([, v]) => v !== 'ready').map(([k]) => (k === 'model' ? 'the speech model' : 'the checks')).join(' and ')}. Please send a screenshot.`), 180000);
+  ears.postMessage({ load: language, threads: +new URLSearchParams(location.search).get('threads') || 1 });
+};
+
+const understand = () => rules.postMessage({ id: ++calls, texts, language });
+function first(m) {
+  run.firstAfterStopMs = Math.round(performance.now() - run.stoppedAt); run.firstWorkMs = Math.round(m.busyMs); run.first = m.first;
+  if (!m.first.trim()) { $('state').textContent = ''; $('check').hidden = true; checking = false; show('No speech was heard. Please try again, closer to the phone.'); $('after').hidden = false; return; }
+  texts = [m.first]; $('state').textContent = `Ready ${(run.firstAfterStopMs / 1000).toFixed(1)} seconds after you stopped. Listening a second time to check the numbers…`;
+  $('check').hidden = false; $('check').value = 0; understand();
+}
+function second(m) {
+  run.second = m.second; run.secondMs = Math.round(m.secondMs); $('check').hidden = true; checking = false;
+  if (!run.first?.trim()) return;
+  $('state').textContent = `Ready ${(run.firstAfterStopMs / 1000).toFixed(1)} seconds after you stopped. Checked a second time.`;
+  texts = [run.first, m.second]; understand();
+}
+
+const same = (a, b) => JSON.stringify([...(a || [])].map(String).sort()) === JSON.stringify([...(b || [])].map(String).sort());
+function details({ fields, notes }) {
+  for (const [name] of FIELDS) { // a second listen that hears something new opens the question again
+    if (decided[name] !== undefined && read[name] && !same(read[name].options, fields[name].options) && !fields[name].options.every((o) => (decided[name] || []).map(String).includes(String(o)))) { delete decided[name]; fields[name].note = 'The second listen changed this. Please confirm again.'; fields[name].ask = true; }
+  }
+  read = fields; run.fields = fields; run.notes = notes;
+  for (const [name, list] of Object.entries(CHOICES)) {
+    const heard = fields[name].options.map(String), picked = [];
+    for (const h of heard) { const c = list.find(([, re]) => re.test(h)); picked.push(c ? c[0] : h); }
+    fields[name].suggested = [...new Set(picked)].slice(0, SINGLE.has(name) ? 1 : 99);
+    if (SINGLE.has(name) && picked.length > 1) fields[name].note ||= `Also heard: ${[...new Set(picked)].slice(1).join(', ')}.`;
+  }
+  draw(notes);
+}
+function draw(notes) {
+  $('form').hidden = false; $('after').hidden = false;
+  if (notes) $('notes').replaceChildren(...notes.map((n) => Object.assign(document.createElement('p'), { className: 'warn', textContent: n })));
+  $('fields').replaceChildren(...FIELDS.map(field)); count();
+}
+function field([name, label, unit, many]) {
+  if (CHOICES[name]) return choices([name, label]);
+  const f = read[name], box = document.createElement('div'), chips = document.createElement('div'), values = decided[name];
+  box.className = `field${values !== undefined ? ' done' : f.ask ? ' ask' : ''}`; box.dataset.name = name; chips.className = 'chips';
+  box.append(Object.assign(document.createElement('b'), { textContent: label }));
+  if (f.note && values === undefined) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: f.note }));
+  const chip = (text, on, act) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: text, onclick: () => { act(); const next = field([name, label, unit, many]); box.replaceWith(next); count(); } }); b.setAttribute('aria-pressed', on); chips.append(b); };
+  const offered = name === 'patient.sex' ? [...new Set([...f.options, 'male', 'female'])] : f.options, known = [...offered, ...(values || []).filter((v) => !offered.map(String).includes(String(v)))];
+  for (const o of known) {
+    const on = (values || []).map(String).includes(String(o));
+    chip(`${o}${unit ? ' ' + unit : ''}`, on, () => { if (many) { const now = on ? values.filter((v) => String(v) !== String(o)) : [...(values || []).filter((v) => o !== 'none' && v !== 'none'), o]; if (now.length) decided[name] = now; else delete decided[name]; } else if (on) delete decided[name]; else decided[name] = [o]; });
+  }
+  const numeric = name in LIMITS, input = Object.assign(document.createElement('input'), { placeholder: f.options.length ? 'Something else' : 'Type it', inputMode: numeric ? 'decimal' : 'text', autocomplete: 'off' });
+  input.setAttribute('aria-label', `${label}: type a value`);
+  input.onchange = () => {
+    const v = input.value.trim(); if (!v) return;
+    const [lo, hi] = LIMITS[name] || [], bp = v.match(/^(\d{2,3})\s*[/ ]\s*(\d{2,3})$/);
+    if (numeric && !(+v >= lo && +v <= hi)) { input.value = ''; input.placeholder = `${lo} to ${hi}`; return; }
+    if (name === 'vitals.blood_pressure' && !(bp && +bp[1] > +bp[2])) { input.value = ''; input.placeholder = 'Like 120/80'; return; }
+    const value = bp && name === 'vitals.blood_pressure' ? `${bp[1]}/${bp[2]}` : numeric ? +v : v;
+    decided[name] = many ? [...(values || []).filter((x) => x !== 'none'), value] : [value]; box.replaceWith(field([name, label, unit, many])); count();
+  };
+  chip('Not said', values !== undefined && !values.length, () => { if (values !== undefined && !values.length) delete decided[name]; else decided[name] = []; });
+  chips.append(input); box.append(chips); return box;
+}
+function choices([name, label]) {
+  const f = read[name], box = document.createElement('div'), chips = document.createElement('div'), single = SINGLE.has(name);
+  const values = decided[name], shown = values ?? f.suggested, list = CHOICES[name].map(([l]) => l);
+  box.className = `field${values !== undefined ? ' done' : f.ask || f.suggested.length ? ' ask' : ''}`; box.dataset.name = name; chips.className = 'chips';
+  box.append(Object.assign(document.createElement('b'), { textContent: label }));
+  const hint = values !== undefined ? '' : f.note || (f.suggested.length ? 'Pre-selected from what was heard. Check, then tap "Looks right".' : 'Nothing heard. Tap what applies, or "Not said".');
+  if (hint) box.append(Object.assign(document.createElement('span'), { className: 'why', textContent: hint }));
+  const redraw = () => { box.replaceWith(choices([name, label])); count(); };
+  const set = (v) => { decided[name] = v; redraw(); };
+  for (const o of [...new Set([...list, ...shown])]) {
+    const on = shown.includes(o), b = Object.assign(document.createElement('button'), { type: 'button', textContent: o + (f.suggested.includes(o) && values === undefined ? ' •' : '') });
+    b.setAttribute('aria-pressed', on);
+    b.onclick = () => { if (single) set(on ? [] : [o]); else { const none = o === 'None known'; set(on ? shown.filter((x) => x !== o) : none ? [o] : [...shown.filter((x) => x !== 'None known'), o]); } };
+    chips.append(b);
+  }
+  if (values === undefined && f.suggested.length) { const ok = Object.assign(document.createElement('button'), { type: 'button', className: 'go ok', textContent: 'Looks right' }); ok.onclick = () => set([...f.suggested]); chips.append(ok); }
+  const none = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Not said' }); none.setAttribute('aria-pressed', values !== undefined && !values.length); none.onclick = () => set([]); chips.append(none);
+  const input = Object.assign(document.createElement('input'), { placeholder: 'Other: type it', autocomplete: 'off' }); input.setAttribute('aria-label', `${label}: type something else`);
+  input.onchange = () => { const v = input.value.trim(); if (v) set(single ? [v] : [...shown.filter((x) => x !== 'None known'), v]); };
+  chips.append(input); box.append(chips); return box;
+}
+// Every detail that was heard, or is in doubt, needs a decision. The rest may stay empty.
+const open = () => FIELDS.filter(([n]) => decided[n] === undefined && (read[n].ask || read[n].options.length || read[n].suggested?.length));
+function count() { const n = open().length; $('left').textContent = n ? `${n} to confirm. Tap what is right, or type it.` : 'All heard details are confirmed. Check the empty ones too.'; $('finish').disabled = n > 0 || checking; $('end').hidden = true; }
+$('finish').onclick = () => {
+  $('report').replaceChildren(...FIELDS.map(([n, label, unit]) => { const tr = document.createElement('tr'), v = decided[n]; tr.append(Object.assign(document.createElement('td'), { textContent: label }), Object.assign(document.createElement('td'), { textContent: v?.length ? `${v.join(', ')}${unit ? ' ' + unit : ''}` : 'not stated' })); return tr; }));
+  run.decided = { ...decided }; $('end').hidden = false; $('end').scrollIntoView({ behavior: 'smooth' });
+};
+
+function toWav(all) {
+  const n = all.reduce((s, p) => s + p.length, 0), v = new DataView(new ArrayBuffer(44 + n * 2)), put = (at, t) => [...t].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
+  put(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); put(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); put(36, 'data'); v.setUint32(40, n * 2, true);
+  let at = 44; for (const p of all) for (const x of p) { v.setInt16(at, Math.max(-1, Math.min(1, x)) * 32767, true); at += 2; }
+  return new Blob([v.buffer], { type: 'audio/wav' });
+}
+$('start').onclick = async () => {
+  show(''); $('start').disabled = true;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: true } });
+    const ctx = new AudioContext({ sampleRate: 16000 }); await ctx.audioWorklet.addModule(micUrl); await ctx.resume();
+    const node = new AudioWorkletNode(ctx, 'mic'); ctx.createMediaStreamSource(stream).connect(node);
+    reset(); ears.postMessage({ start: true }); talking = true; checking = true; run = { offline: !navigator.onLine, startedAt: performance.now() };
+    mic = { stream, ctx, node }; let length = 0;
+    node.port.onmessage = ({ data }) => {
+      if (!data) return closed();
+      parts.push(data); length += data.length; let peak = 0; for (const x of data) peak = Math.max(peak, Math.abs(x));
+      $('level').firstElementChild.style.transform = `scaleX(${Math.min(1, peak * 1.6)})`; const s = Math.floor(length / 16000); $('clock').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+      ears.postMessage({ sound: data }); if (s >= 300) $('stop').click();
+    };
+    stream.getAudioTracks()[0].onended = () => { if (talking) { show('The microphone was taken by something else. What was said before that is kept.'); $('stop').click(); } };
+    $('start').hidden = true; $('live').hidden = false; $('talkNote').hidden = true; $('said').hidden = false; $('state').textContent = 'Text appears a few seconds behind you.';
+    navigator.wakeLock?.request('screen').then((l) => (lock = l)).catch(() => {});
+  } catch (e) { show(e.name === 'NotAllowedError' ? 'The microphone is blocked. Allow it for this page in Chrome, then press Start again.' : `The microphone did not start: ${e.message}`); }
+  $('start').disabled = false;
+};
+$('stop').onclick = () => { if (!talking) return; talking = false; run.stoppedAt = performance.now(); mic.node.port.postMessage('end'); $('live').hidden = true; $('talk').hidden = true; $('state').textContent = 'Listening to the rest…'; };
+async function closed() { // the last bit of sound has arrived
+  for (const t of mic.stream.getTracks()) { t.onended = null; t.stop(); } ears.postMessage({ stop: true }); lock?.release().catch(() => {}); lock = null;
+  run.audio_sec = +(parts.reduce((s, p) => s + p.length, 0) / 16000).toFixed(1); wav = toWav(parts); URL.revokeObjectURL($('play').src); $('play').src = URL.createObjectURL(wav); $('play').hidden = false; await mic.ctx.close(); mic = null;
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden && talking) run.hidden = true; if (!document.hidden && run.hidden && talking) show('The page was in the background, so part of the speech may be missing.'); });
+function reset() { parts = []; texts = []; read = {}; decided = {}; wav = null; calls++; $('heard').textContent = ''; $('clock').textContent = '0:00'; for (const id of ['form', 'end', 'after', 'check', 'play']) $(id).hidden = true; $('sent').textContent = ''; $('notes').replaceChildren(); }
+$('again').onclick = () => { reset(); ears.postMessage({ start: true }); checking = false; show(''); $('said').hidden = true; $('talk').hidden = false; $('start').hidden = false; $('talkTitle').textContent = '2. Speak'; scrollTo(0, 0); };
+$('send').onclick = async () => {
+  $('send').disabled = true; $('sent').textContent = 'Sending…';
+  try {
+    const r = await fetch('results', { method: 'POST', body: JSON.stringify({ page: 'live', phone: navigator.userAgent, cores: navigator.hardwareConcurrency, memory_gb: navigator.deviceMemory ?? null, language, ...info, ...run, decided }) });
+    if (!r.ok) throw 0; const { name } = await r.json();
+    if (wav) { const a = await fetch(`recording/${name}`, { method: 'POST', body: wav }); if (!a.ok) throw 0; }
+    $('sent').textContent = 'Sent. Go back to Claude and say "done".';
+  } catch { $('sent').textContent = 'Not sent. Turn airplane mode off, join the same Wi-Fi as the Mac and press again.'; }
+  $('send').disabled = false;
+};
+addEventListener('beforeunload', (e) => { if (talking || (Object.keys(read).length && !$('sent').textContent.startsWith('Sent'))) e.preventDefault(); });
+</script></body></html>

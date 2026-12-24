@@ -1,0 +1,756 @@
+{
+  "id": "HD-234F9BFBA1",
+  "status": "awaiting_confirmation",
+  "created_at": "2026-12-17T15:05:09.554937+00:00",
+  "updated_at": "2026-12-17T15:05:09.554937+00:00",
+  "transcript": {
+    "file_name": "handover.webm",
+    "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சு நிமிஷத்துக்கு முன்னாடி தேனி கொத்தடிச்சு முகம் மீங்கிற்கு மூச்சுவிட கஷ்டமா இருக்கு முடிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு பென்சில் அலர்ஜி இருக்கு பிபி தொண்ணூத்தி நாலு ஐம்பத்தி எட்டு பல்ஸ் நூத்தி முப்பத்தி ரெண்டு ரெஸ்பிரேட் இருபத்தி எட்டு எஸ்பி டூ தொண்ணூத்தி நாலு சாரி தொண்ணூத்தி எட்டு பர்சன்ட் சுகர் நூத்தி பனிரெண்டு ஆக்சிஜன் போட்டாச்சு சார் வில் போடல இன்னும் ஒரு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துடுவோம்",
+    "english_text": "36 years old girl, 25 years old before her birth, she has a bruise on her face, it is difficult for her to breathe. They are talking in full circle They have asthma, penicillin allergy, BP 94 by... 58, pulse 132, respiratory rate 28, SPO2, 94, sorry 98% Sugar 112 Oxygen Pottage, Sorry, I didn't put the IV line. we will come to the hospital in every minute",
+    "second_listen_ms": 17636,
+    "language": "ta",
+    "language_probability": 0.945,
+    "language_requested": null,
+    "segments": [
+      {
+        "start": 2.68,
+        "end": 12.98,
+        "text": "முப்பத்தி ஆறு வயசு பெண் இருபத்தஞ்சு நிமிஷத்துக்கு முன்னாடி தேனி கொத்தடிச்சு முகம் மீங்கிற்கு மூச்சுவிட கஷ்டமா இருக்கு",
+        "avg_logprob": -0.035,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.12,
+        "words": [
+          {
+            "text": "முப்பத்தி",
+            "start": 2.68,
+            "end": 3.46,
+            "probability": 0.999
+          },
+          {
+            "text": "ஆறு",
+            "start": 3.46,
+            "end": 3.68,
+            "probability": 0.999
+          },
+          {
+            "text": "வயசு",
+            "start": 3.68,
+            "end": 4.2,
+            "probability": 0.999
+          },
+          {
+            "text": "பெண்",
+            "start": 4.2,
+            "end": 5.56,
+            "probability": 0.999
+          },
+          {
+            "text": "இருபத்தஞ்சு",
+            "start": 5.56,
+            "end": 6.14,
+            "probability": 0.987
+          },
+          {
+            "text": "நிமிஷத்துக்கு",
+            "start": 6.14,
+            "end": 6.68,
+            "probability": 0.997
+          },
+          {
+            "text": "முன்னாடி",
+            "start": 6.68,
+            "end": 7.92,
+            "probability": 1.0
+          },
+          {
+            "text": "தேனி",
+            "start": 7.92,
+            "end": 8.38,
+            "probability": 0.945
+          },
+          {
+            "text": "கொத்தடிச்சு",
+            "start": 8.38,
+            "end": 9.64,
+            "probability": 0.891
+          },
+          {
+            "text": "முகம்",
+            "start": 9.64,
+            "end": 10.24,
+            "probability": 0.958
+          },
+          {
+            "text": "மீங்கிற்கு",
+            "start": 10.24,
+            "end": 11.42,
+            "probability": 0.921
+          },
+          {
+            "text": "மூச்சுவிட",
+            "start": 11.42,
+            "end": 12.16,
+            "probability": 0.959
+          },
+          {
+            "text": "கஷ்டமா",
+            "start": 12.16,
+            "end": 12.74,
+            "probability": 0.997
+          },
+          {
+            "text": "இருக்கு",
+            "start": 12.74,
+            "end": 12.98,
+            "probability": 0.996
+          }
+        ]
+      },
+      {
+        "start": 15.64,
+        "end": 26.62,
+        "text": "முடிச்சிட்டு தான் இருக்காங்க பேசுறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு பென்சில் அலர்ஜி இருக்கு பிபி தொண்ணூத்தி நாலு",
+        "avg_logprob": -0.041,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.09,
+        "words": [
+          {
+            "text": "முடிச்சிட்டு",
+            "start": 15.64,
+            "end": 16.32,
+            "probability": 0.961
+          },
+          {
+            "text": "தான்",
+            "start": 16.32,
+            "end": 16.6,
+            "probability": 0.995
+          },
+          {
+            "text": "இருக்காங்க",
+            "start": 16.6,
+            "end": 17.18,
+            "probability": 1.0
+          },
+          {
+            "text": "பேசுறாங்க",
+            "start": 17.18,
+            "end": 19.2,
+            "probability": 0.989
+          },
+          {
+            "text": "அவங்களுக்கு",
+            "start": 19.2,
+            "end": 20.54,
+            "probability": 1.0
+          },
+          {
+            "text": "ஆஸ்மா",
+            "start": 20.54,
+            "end": 20.92,
+            "probability": 0.961
+          },
+          {
+            "text": "இருக்கு",
+            "start": 20.92,
+            "end": 21.62,
+            "probability": 0.997
+          },
+          {
+            "text": "பென்சில்",
+            "start": 21.62,
+            "end": 22.6,
+            "probability": 0.835
+          },
+          {
+            "text": "அலர்ஜி",
+            "start": 22.6,
+            "end": 23.08,
+            "probability": 0.958
+          },
+          {
+            "text": "இருக்கு",
+            "start": 23.08,
+            "end": 23.92,
+            "probability": 0.995
+          },
+          {
+            "text": "பிபி",
+            "start": 23.92,
+            "end": 25.38,
+            "probability": 0.957
+          },
+          {
+            "text": "தொண்ணூத்தி",
+            "start": 25.38,
+            "end": 26.2,
+            "probability": 0.989
+          },
+          {
+            "text": "நாலு",
+            "start": 26.2,
+            "end": 26.62,
+            "probability": 0.984
+          }
+        ]
+      },
+      {
+        "start": 28.15,
+        "end": 38.23,
+        "text": "ஐம்பத்தி எட்டு பல்ஸ் நூத்தி முப்பத்தி ரெண்டு ரெஸ்பிரேட் இருபத்தி எட்டு எஸ்பி டூ",
+        "avg_logprob": -0.06,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.15,
+        "words": [
+          {
+            "text": "ஐம்பத்தி",
+            "start": 28.15,
+            "end": 29.01,
+            "probability": 0.975
+          },
+          {
+            "text": "எட்டு",
+            "start": 29.01,
+            "end": 29.61,
+            "probability": 1.0
+          },
+          {
+            "text": "பல்ஸ்",
+            "start": 29.61,
+            "end": 31.95,
+            "probability": 0.978
+          },
+          {
+            "text": "நூத்தி",
+            "start": 31.95,
+            "end": 32.31,
+            "probability": 0.994
+          },
+          {
+            "text": "முப்பத்தி",
+            "start": 32.31,
+            "end": 32.83,
+            "probability": 1.0
+          },
+          {
+            "text": "ரெண்டு",
+            "start": 32.83,
+            "end": 33.91,
+            "probability": 0.965
+          },
+          {
+            "text": "ரெஸ்பிரேட்",
+            "start": 33.91,
+            "end": 35.37,
+            "probability": 0.846
+          },
+          {
+            "text": "இருபத்தி",
+            "start": 35.37,
+            "end": 36.91,
+            "probability": 0.989
+          },
+          {
+            "text": "எட்டு",
+            "start": 36.91,
+            "end": 37.51,
+            "probability": 0.998
+          },
+          {
+            "text": "எஸ்பி",
+            "start": 37.51,
+            "end": 37.93,
+            "probability": 0.938
+          },
+          {
+            "text": "டூ",
+            "start": 37.93,
+            "end": 38.23,
+            "probability": 0.75
+          }
+        ]
+      },
+      {
+        "start": 39.0,
+        "end": 48.54,
+        "text": "தொண்ணூத்தி நாலு சாரி தொண்ணூத்தி எட்டு பர்சன்ட் சுகர் நூத்தி பனிரெண்டு ஆக்சிஜன் போட்டாச்சு",
+        "avg_logprob": -0.022,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 2.06,
+        "words": [
+          {
+            "text": "தொண்ணூத்தி",
+            "start": 39.0,
+            "end": 39.7,
+            "probability": 0.982
+          },
+          {
+            "text": "நாலு",
+            "start": 39.7,
+            "end": 40.26,
+            "probability": 0.989
+          },
+          {
+            "text": "சாரி",
+            "start": 40.26,
+            "end": 40.9,
+            "probability": 0.947
+          },
+          {
+            "text": "தொண்ணூத்தி",
+            "start": 40.9,
+            "end": 41.48,
+            "probability": 0.998
+          },
+          {
+            "text": "எட்டு",
+            "start": 41.48,
+            "end": 41.74,
+            "probability": 1.0
+          },
+          {
+            "text": "பர்சன்ட்",
+            "start": 41.74,
+            "end": 43.16,
+            "probability": 0.926
+          },
+          {
+            "text": "சுகர்",
+            "start": 43.16,
+            "end": 44.82,
+            "probability": 0.993
+          },
+          {
+            "text": "நூத்தி",
+            "start": 44.82,
+            "end": 45.26,
+            "probability": 0.992
+          },
+          {
+            "text": "பனிரெண்டு",
+            "start": 45.26,
+            "end": 47.3,
+            "probability": 0.961
+          },
+          {
+            "text": "ஆக்சிஜன்",
+            "start": 47.3,
+            "end": 47.92,
+            "probability": 0.999
+          },
+          {
+            "text": "போட்டாச்சு",
+            "start": 47.92,
+            "end": 48.54,
+            "probability": 0.997
+          }
+        ]
+      },
+      {
+        "start": 49.53,
+        "end": 60.95,
+        "text": "சார் வில் போடல இன்னும்",
+        "avg_logprob": -0.204,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.02,
+        "words": [
+          {
+            "text": "சார்",
+            "start": 49.53,
+            "end": 50.11,
+            "probability": 0.846
+          },
+          {
+            "text": "வில்",
+            "start": 50.11,
+            "end": 50.67,
+            "probability": 0.706
+          },
+          {
+            "text": "போடல",
+            "start": 50.67,
+            "end": 52.35,
+            "probability": 0.941
+          },
+          {
+            "text": "இன்னும்",
+            "start": 52.35,
+            "end": 60.95,
+            "probability": 0.969
+          }
+        ]
+      },
+      {
+        "start": 63.13,
+        "end": 66.23,
+        "text": "ஒரு நிமிஷத்துல ஹாஸ்பிடலுக்கு வந்துடுவோம்",
+        "avg_logprob": -0.039,
+        "no_speech_prob": 0.0,
+        "compression_ratio": 1.37,
+        "words": [
+          {
+            "text": "ஒரு",
+            "start": 63.13,
+            "end": 63.39,
+            "probability": 0.865
+          },
+          {
+            "text": "நிமிஷத்துல",
+            "start": 63.39,
+            "end": 64.71,
+            "probability": 0.998
+          },
+          {
+            "text": "ஹாஸ்பிடலுக்கு",
+            "start": 64.71,
+            "end": 65.45,
+            "probability": 0.984
+          },
+          {
+            "text": "வந்துடுவோம்",
+            "start": 65.45,
+            "end": 66.23,
+            "probability": 0.95
+          }
+        ]
+      }
+    ],
+    "uncertain_words": [],
+    "warnings": [],
+    "audio_duration_sec": 69.36,
+    "preprocess_ms": 331,
+    "asr_ms": 43501,
+    "real_time_factor": 0.63,
+    "model": "itsskofficial/livewhisper-ta-medium",
+    "compute_type": "float16",
+    "device": "mps",
+    "beam_size": 5
+  },
+  "fields": {
+    "patient.age": {
+      "value": 36,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "patient.sex": {
+      "value": "female",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_pressure": {
+      "value": "94/58",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.pulse": {
+      "value": 132,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.respiratory_rate": {
+      "value": 28,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.spo2": {
+      "value": 98,
+      "status": "uncertain",
+      "corrected_from": [
+        94
+      ],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard in both listens. Please confirm."
+    },
+    "vitals.blood_glucose": {
+      "value": null,
+      "status": "conflicting",
+      "corrected_from": [],
+      "alternatives": [
+        100,
+        112
+      ],
+      "alternatives_heard": true,
+      "reason": "The two listens heard different things. Please listen and choose."
+    },
+    "vitals.temperature": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "vitals.gcs": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "eta_minutes": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptom_onset": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [
+        "25 minutes ago"
+      ],
+      "alternatives_heard": true,
+      "reason": "Heard in only one of two listens. Please check it."
+    },
+    "chief_complaint": {
+      "value": "difficulty breathing",
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Similar in both listens. Please check the words."
+    },
+    "vitals.consciousness": {
+      "value": null,
+      "status": "missing",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": null
+    },
+    "symptoms": {
+      "value": [
+        "bruise on face",
+        "difficulty breathing"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "medical_history": {
+      "value": [
+        "asthma",
+        "penicillin allergy"
+      ],
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Put together from two listens. Please check each one."
+    },
+    "allergies": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "An allergy was mentioned but not captured. Please confirm."
+    },
+    "interventions": {
+      "value": null,
+      "status": "uncertain",
+      "corrected_from": [],
+      "alternatives": [],
+      "alternatives_heard": true,
+      "reason": "Heard \"சார் வில் போடல\": something was NOT given. Please check the treatments."
+    }
+  },
+  "needs_review": [
+    "patient.age",
+    "patient.sex",
+    "vitals.blood_pressure",
+    "vitals.pulse",
+    "vitals.respiratory_rate",
+    "vitals.spo2",
+    "vitals.blood_glucose",
+    "symptom_onset",
+    "chief_complaint",
+    "symptoms",
+    "medical_history",
+    "allergies",
+    "interventions"
+  ],
+  "missing_fields": [
+    "vitals.consciousness",
+    "eta_minutes"
+  ],
+  "notes": [
+    "They are talking in full circle",
+    "Sorry, I didn't put the IV line",
+    "Heard \"Oxygen Pottage, Sorry, I didn't put\": oxygen was NOT given.",
+    "Heard \"didn't put the IV line\": IV line was NOT given."
+  ],
+  "warnings": [],
+  "extraction_error": null,
+  "report": {
+    "confirmed": false,
+    "sections": [
+      {
+        "letter": "A",
+        "title": "Age",
+        "lines": [
+          {
+            "field": "patient.age",
+            "label": "Age",
+            "text": "36 years [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "patient.sex",
+            "label": "Sex",
+            "text": "female [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Time",
+        "lines": [
+          {
+            "field": "symptom_onset",
+            "label": "Started",
+            "text": "possibly 25 minutes ago [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "eta_minutes",
+            "label": "Arriving in",
+            "text": "not stated",
+            "status": "missing"
+          }
+        ]
+      },
+      {
+        "letter": "M",
+        "title": "Mechanism or complaint",
+        "lines": [
+          {
+            "field": "chief_complaint",
+            "label": "Main problem",
+            "text": "difficulty breathing [PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "I",
+        "title": "Injuries and relevant information",
+        "lines": [
+          {
+            "field": "symptoms",
+            "label": "Symptoms",
+            "text": "bruise on face, difficulty breathing [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "medical_history",
+            "label": "History",
+            "text": "asthma, penicillin allergy [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "allergies",
+            "label": "Allergies",
+            "text": "[PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      },
+      {
+        "letter": "S",
+        "title": "Signs",
+        "lines": [
+          {
+            "field": "vitals.blood_pressure",
+            "label": "Blood pressure",
+            "text": "94/58 mmHg [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.pulse",
+            "label": "Pulse",
+            "text": "132 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.respiratory_rate",
+            "label": "Breathing rate",
+            "text": "28 per minute [PLEASE CONFIRM]",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.spo2",
+            "label": "SpO2",
+            "text": "98% [PLEASE CONFIRM] (corrected from 94%)",
+            "status": "uncertain"
+          },
+          {
+            "field": "vitals.blood_glucose",
+            "label": "Blood glucose",
+            "text": "CONFLICT: 100 mg/dL or 112 mg/dL",
+            "status": "conflicting"
+          },
+          {
+            "field": "vitals.consciousness",
+            "label": "Consciousness",
+            "text": "not stated",
+            "status": "missing"
+          }
+        ]
+      },
+      {
+        "letter": "T",
+        "title": "Treatment",
+        "lines": [
+          {
+            "field": "interventions",
+            "label": "Given",
+            "text": "[PLEASE CONFIRM]",
+            "status": "uncertain"
+          }
+        ]
+      }
+    ],
+    "text": "AMBULANCE HANDOVER (ATMIST), DRAFT, NOT CONFIRMED\n\nA: Age\n  Age: 36 years [PLEASE CONFIRM]\n  Sex: female [PLEASE CONFIRM]\n\nT: Time\n  Started: possibly 25 minutes ago [PLEASE CONFIRM]\n  Arriving in: not stated\n\nM: Mechanism or complaint\n  Main problem: difficulty breathing [PLEASE CONFIRM]\n\nI: Injuries and relevant information\n  Symptoms: bruise on face, difficulty breathing [PLEASE CONFIRM]\n  History: asthma, penicillin allergy [PLEASE CONFIRM]\n  Allergies: [PLEASE CONFIRM]\n\nS: Signs\n  Blood pressure: 94/58 mmHg [PLEASE CONFIRM]\n  Pulse: 132 per minute [PLEASE CONFIRM]\n  Breathing rate: 28 per minute [PLEASE CONFIRM]\n  SpO2: 98% [PLEASE CONFIRM] (corrected from 94%)\n  Blood glucose: CONFLICT: 100 mg/dL or 112 mg/dL\n  Consciousness: not stated\n\nT: Treatment\n  Given: [PLEASE CONFIRM]"
+  },
+  "timings": {
+    "preprocess_ms": 331,
+    "asr_ms": 61137,
+    "llm_ms": 5724,
+    "validation_ms": 31,
+    "report_ms": 0,
+    "total_ms": 67393,
+    "slowest": "speech recognition"
+  },
+  "models": {
+    "speech": "whisper itsskofficial/livewhisper-ta-medium",
+    "language": "llama3.2:3b"
+  },
+  "llm_attempts": 1,
+  "peak_memory_mb": 2082,
+  "confirmed_at": null,
+  "case_id": null
+}

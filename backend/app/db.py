@@ -70,6 +70,19 @@ class AISuggestionRow(SQLModel, table=True):
     provider: Optional[str] = None
 
 
+class HandoverDraftRow(SQLModel, table=True):
+    """A locally processed handover. The hospital sees nothing until a paramedic confirms it."""
+    __tablename__ = "handover_drafts"
+
+    id: str = Field(primary_key=True)
+    status: str = Field(default="awaiting_confirmation", index=True)  # awaiting_confirmation | confirmed
+    created_at: str = Field(index=True)
+    updated_at: str
+    audio_path: Optional[str] = None
+    payload_json: str
+    case_id: Optional[str] = Field(default=None, index=True)  # set once it has been sent to the hospital
+
+
 class UserProfile(SQLModel, table=True):
     __tablename__ = "user_profiles"
 
@@ -122,6 +135,7 @@ def init_db() -> None:
             connection.exec_driver_sql("ALTER TABLE user_profiles ENABLE ROW LEVEL SECURITY")
             connection.exec_driver_sql("ALTER TABLE case_messages ENABLE ROW LEVEL SECURITY")
             connection.exec_driver_sql("ALTER TABLE ai_suggestions ENABLE ROW LEVEL SECURITY")
+            connection.exec_driver_sql("ALTER TABLE handover_drafts ENABLE ROW LEVEL SECURITY")
 
 
 def save_case(case: CasePayload) -> None:

@@ -5,6 +5,10 @@ import RequirePortal from './auth/RequirePortal';
 import SignUpPage from './auth/SignUpPage';
 import EmtPage from './pages/Emt';
 import ErPage from './pages/Er';
+import LocalHandoverPage from './pages/LocalHandover';
+
+// Set by start_local.sh. The older EMT screen needs a cloud key, so local mode always uses the local one.
+const LOCAL_ONLY = import.meta.env.VITE_LOCAL_ONLY === '1';
 
 function PortalRedirect() {
   const { session, role, loading } = useAuth();
@@ -20,7 +24,8 @@ function AppRoutes() {
         <Route path="/" element={<PortalRedirect />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/signup" element={<SignUpPage />} />
-        <Route path="/emt" element={<RequirePortal role="emt"><EmtPage /></RequirePortal>} />
+        <Route path="/emt" element={<RequirePortal role="emt">{LOCAL_ONLY ? <Navigate to="/handover" replace /> : <EmtPage />}</RequirePortal>} />
+        <Route path="/handover" element={<RequirePortal role="emt"><LocalHandoverPage /></RequirePortal>} />
         <Route path="/er" element={<RequirePortal role="er"><ErPage /></RequirePortal>} />
         <Route path="*" element={<PortalRedirect />} />
       </Routes>

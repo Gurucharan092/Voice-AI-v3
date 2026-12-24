@@ -1,0 +1,178 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 1557895.6000000015,
+  "stoppedAt": 1597446.0549999997,
+  "audio_sec": 39.1,
+  "firstAfterStopMs": 3518,
+  "firstWorkMs": 24139,
+  "first": "ஹலோ எமெர்ஜென்சி ஆம்புலன்ஸ்ல இருந்து பேசுறோம் எழுபத்தி ஆறு வயசு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரும் நாற்பத்தஞ்சு நிமிஷம் முன்னாடி விஷம் குடிச்சுட்டாங்க முழிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க எஸ்பிஓ டூ எண்பத்தி ரெண்டு பர்சன்ட் பல்ஸ் நூத்தி நாப்பத்தஞ்சு ப்ப நூத்தி முப்பத்தி அஞ்சு பி ஐம்பத்தி நாலு அட்ரலின் கொடுத்துருக்கோம் நெபுலைஸர் கொடுத்தாச்சு இவல் ப்ளூவிட்ஸ் போட்டாச்சு இன்னும் இருபத்தி நாலு நிமிஷத்தில் வந்துடுவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        76
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        45
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        24
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "135/54"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        145
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        82
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "male"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Poisoning or overdose"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [
+        "awake"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [
+        "nebulizer"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Nebuliser",
+        "IV fluids"
+      ]
+    }
+  },
+  "notes": [],
+  "second": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸில் இருந்து பேசுகிறோம் எழுபத்தி ஆறு வயசு ஆண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் நாற்பத்தஞ்சு நிமிஷம் முன்னாடி விஷம் குடிச்சுட்டாங்க முழிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க எஸ்பிஓ டூ எண்பத்தி ரெண்டு பெர்சென்ட் புல்ஸ் நூத்தி நாப்பத்தஞ்சு ப்ப நூத்தி முப்பத்தி அஞ்சு பி ஐம்பத்தி நாலு அட்ரலின் கொடுத்துருக்கோம் நெபிலைசர் கொடுத்தாச்சு ஐவியில் ஃப்ளுவிட்ஸ் போட்டாச்சு இன்னும் இருபத்தி நாலு நிமிஷத்தில் வந்துடுவோம்",
+  "secondMs": 24853,
+  "decided": {
+    "patient.age": [
+      76
+    ],
+    "patient.sex": [
+      "male"
+    ],
+    "symptom_onset": [
+      45
+    ],
+    "eta_minutes": [
+      24
+    ],
+    "chief_complaint": [
+      "Poisoning or overdose"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [],
+    "vitals.blood_pressure": [
+      "135/54"
+    ],
+    "vitals.pulse": [
+      145
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      82
+    ],
+    "vitals.blood_glucose": [],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Nebuliser",
+      "IV fluids",
+      "Adrenaline"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>GoldenHour phone speech test</title>
+<style>
+:root{color-scheme:light dark;--line:#8886;--go:#0b6b4f}
+body{font:17px/1.5 system-ui,sans-serif;margin:0 auto;max-width:34rem;padding:20px 16px 60px}
+h1{font-size:1.35rem;margin:0}h2{font-size:1.05rem;margin:28px 0 8px}p{margin:6px 0}
+button,.file{font:inherit;min-height:48px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;width:100%;margin:5px 0;display:block;box-sizing:border-box;text-align:center;cursor:pointer}
+button.go{background:var(--go);border-color:var(--go);color:#fff;font-weight:600}button:disabled,.off{opacity:.45;pointer-events:none}
+button:focus-visible,.file:focus-within{outline:3px solid #3b82f6;outline-offset:2px}
+progress{width:100%;height:12px}.note{opacity:.75;font-size:.93rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+article{border-top:1px solid var(--line);padding:12px 0}article b{display:block}.text{font-size:1.15rem;line-height:1.7}.bad{color:#b42318}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}[hidden]{display:none!important}
+</style></head><body>
+<h1>Phone speech test</h1>
+<p class="note">The speech model runs inside this phone. Test only: made-up patients, not for real use.</p>
+<section id="s1"><h2>1. Choose a language</h2><p>About 200 MB comes from your Mac.</p>
+<div class="two"><button class="go" data-lang="ta">Tamil</button><button class="go" data-lang="hi">Hindi</button></div></section>
+<section id="s2" hidden><h2 id="loading">Loading the model</h2><progress id="bar" max="1" value="0"></progress><p class="note" id="step">Keep this page open.</p></section>
+<section id="s3" hidden><h2>2. Turn on airplane mode</h2><p>Turn Wi-Fi off too. Everything below still works, because the model is now in the phone.</p>
+<h2>3. Try a recording</h2><div id="clips"></div>
+<label class="file" id="own">Use a new recording<input type="file" accept="audio/*,video/webm,.m4a,.webm,.wav,.mp3"></label>
+<progress id="work" max="1" value="0" hidden></progress></section>
+<p id="error" class="bad" role="alert" hidden></p>
+<section id="s4" hidden><h2>What the phone heard</h2><div id="out" aria-live="polite"></div>
+<button class="go" id="send">4. Wi-Fi on again: send results to the Mac</button><p id="sent" role="status"></p></section>
+<script type="module">
+const $ = (id) => document.getElementById(id), worker = new Worker('worker.mjs', { type: 'module' }), results = [], clips = [];
+let hiddenMs = 0, hiddenAt = 0;
+document.addEventListener('visibilitychange', () => { if (document.hidden) hiddenAt = performance.now(); else if (hiddenAt) { hiddenMs += performance.now() - hiddenAt; hiddenAt = 0; } });
+let language, finish, loadMs, loading = false;
+const show = (text) => { $('error').hidden = !text; $('error').textContent = text || ''; };
+async function samplesOf(buffer) {
+  const ctx = new OfflineAudioContext(1, 16000, 16000), a = await ctx.decodeAudioData(buffer);
+  const x = new Float32Array(a.length);
+  for (let c = 0; c < a.numberOfChannels; c++) { const d = a.getChannelData(c); for (let i = 0; i < x.length; i++) x[i] += d[i] / a.numberOfChannels; }
+  return x;
+}
+function busy(on) { for (const b of document.querySelectorAll('#clips button')) b.disabled = on; $('own').classList.toggle('off', on); $('work').hidden = !on; $('work').value = 0; }
+async function run(name, buffer) {
+  show(''); busy(true);
+  try {
+    const samples = await samplesOf(buffer.slice(0)), seconds = samples.length / 16000;
+    if (seconds < 0.5) throw new Error('That recording is empty.');
+    const card = document.createElement('article');
+    card.innerHTML = '<b></b><span class="note">Listening…</span><p class="text"></p>';
+    card.firstChild.textContent = name; $('s4').hidden = false; $('out').prepend(card);
+    const offline = !navigator.onLine; hiddenMs = 0; hiddenAt = document.hidden ? performance.now() : 0;
+    const r = await new Promise((done, fail) => { finish = { done, fail, card }; worker.postMessage({ samples }); });
+    card.querySelector('.note').textContent = `${(r.ms / 1000).toFixed(1)} seconds for ${seconds.toFixed(0)} seconds of speech${offline ? ', with no internet' : ''}`;
+    card.querySelector('.text').textContent = r.result || '(nothing heard)';
+    results.push({ name, language, audio_sec: +seconds.toFixed(1), ms: Math.round(r.ms), offline, hidden_ms: Math.round(hiddenMs), details: r.details, text: r.result });
+  } catch (e) { show(`This did not work: ${e.message || e}`); }
+  busy(false);
+}
+worker.onerror = (e) => { loading = false; $('s2').hidden = true; $('s1').hidden = false; show(`The model could not start on this phone. ${e.message || ''}`); };
+worker.onmessage = async ({ data: m }) => {
+  if (m.progress !== undefined) { $('bar').value = m.progress; if (m.progress > 0.94) $('step').textContent = 'Starting the model. This can take a minute.'; }
+  if (m.part !== undefined) { finish.card.querySelector('.text').textContent = m.part; $('work').value = m.done; }
+  if (m.result !== undefined) finish.done(m);
+  if (m.error) { if (loading) { $('s2').hidden = true; $('s1').hidden = false; loading = false; show(`The model could not start on this phone. ${m.error}`); } else finish?.fail(new Error(m.error)); }
+  if (m.ready) {
+    loadMs = m.ms;
+    try {
+      for (const c of await (await fetch('clips.json')).json()) if (c.language === language) clips.push({ ...c, data: await (await fetch('rec/' + c.file)).arrayBuffer() });
+    } catch { show('The saved recordings could not be loaded. You can still use a new one.'); }
+    for (const c of clips) { const b = document.createElement('button'); b.textContent = c.name; b.onclick = () => run(c.name, c.data); $('clips').append(b); }
+    loading = false; $('s2').hidden = true; $('s3').hidden = false;
+  }
+};
+for (const b of document.querySelectorAll('[data-lang]')) b.onclick = () => { show(''); language = b.dataset.lang; loading = true; $('s1').hidden = true; $('s2').hidden = false; worker.postMessage({ load: language }); };
+$('own').querySelector('input').onchange = async (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) run(f.name, await f.arrayBuffer()); };
+$('send').onclick = async () => {
+  try {
+    const r = await fetch("results", { method: 'POST', body: JSON.stringify({ phone: navigator.userAgent, cores: navigator.hardwareConcurrency, memory_gb: navigator.deviceMemory ?? null, load_ms: Math.round(loadMs), results }) });
+    if (!r.ok) throw 0; $('sent').textContent = 'Sent. Go back to Claude and say "done".';
+  } catch { $('sent').textContent = 'Not sent. Turn airplane mode off, join the same Wi-Fi as the Mac and press again.'; }
+};
+</script></body></html>

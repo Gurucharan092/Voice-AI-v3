@@ -1,0 +1,299 @@
+{
+  "recording": "GH_TEST_014",
+  "language": "ta",
+  "audio_sec": 41.49,
+  "spoken_numbers": "24 15 88 54 118 128 30 93 101 7",
+  "indicconformer_12s": {
+    "ms": 1373,
+    "pieces": [
+      [
+        0.312,
+        10.612
+      ],
+      [
+        10.612,
+        19.112
+      ],
+      [
+        19.16,
+        27.464
+      ],
+      [
+        27.576,
+        38.826
+      ],
+      [
+        38.826,
+        40.68
+      ]
+    ],
+    "text": "இருபத்தி நாலு வயசு ஆண் பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடென்ட் ஆகிடுச்சி இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முடிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவருக்கு எந்த அலர்ஜியும் இல்லை பிபி எண்பத்தி எட்டு பை அம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூத்தி பதினெட்டு ஸோரி நூத்தி இருபத்தி எட்டு ரெஸ்பெரி ரேட் முப்பது எஸ்பிஓ டூ தொண்ணூற்றி மூணு பர்சன்ட் சுகர் நூற்றி ஒன்று பேண்டேஜ் போட்டிருக்காங்க பெயிண்ட் கிலர் கொடுக்கல இன்னும் ஏழு நிமி நிமிஷத்துக்குள் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "indicconformer_8s": {
+    "ms": 1341,
+    "pieces": [
+      [
+        0.312,
+        7.312
+      ],
+      [
+        7.312,
+        13.112
+      ],
+      [
+        13.112,
+        19.112
+      ],
+      [
+        19.16,
+        27.464
+      ],
+      [
+        27.576,
+        34.326
+      ],
+      [
+        34.326,
+        40.68
+      ]
+    ],
+    "text": "இருபத்தி நாலு வயசு ஆண் பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடென்ட் ஆகிடுச்சி இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முயற்சிட்டு தான் இருக்காங்க பேசுகிறாங்க அவருக்கு எந்த அலர்ஜியும் இல்லை பிபி எண்பத்தி எட்டு பை அம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூத்தி பதினெட்டு ஸோரி நூத்தி இருபத்தி எட்டு ரெஸ்பெரி ரேட் சுகர் நூத்தி ஒன்று பேண்டேஜ் போட்டுக்கொள்ளலாம் பெயிண்ட் கிலர் கொடுக்கல இன்னும் ஏழு நிமிஷத்துக்குள் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 8,
+      "total": 10,
+      "accuracy": 0.8,
+      "missing": [
+        "30",
+        "93"
+      ],
+      "extra": []
+    }
+  },
+  "indicconformer_20s": {
+    "ms": 1439,
+    "pieces": [
+      [
+        0.312,
+        19.112
+      ],
+      [
+        19.16,
+        27.464
+      ],
+      [
+        27.576,
+        40.68
+      ]
+    ],
+    "text": "இருபத்தி நாலு வயசு ஆண் பேஷண்ட் பதினஞ்சு நிமிஷத்துக்கு முன்னாடி ஒரு கார் ஆக்சிடென்ட் ஆகிடுச்சி இடது கால் உடஞ்சிருக்கு ரத்தம் நிறைய வருது முடிச்சுட்டு தான் இருக்காங்க பேசுகிறாங்க அவருக்கு எந்த அலர்ஜியும் இல்லை பிபி எண்பத்தி எட்டு பை அம்பத்தி நாலு பல்ஸ் ரேட் வந்து நூத்தி பதினெட்டு ஸோரி நூத்தி இருபத்தி எட்டு ரெஸ்பெரி ரேட் முப்பது எஸ்பிஓ டு தொண்ணூற்றி மூணு பர்சன்ட் சுகர் நூற்றி ஒன்று பேண்டேஜ் போட்டிருக்காங்க பெயிண்ட் கிலர் கொடுக்கல இன்னும் ஏழு நிமி நிமிஷத்துக்குள் ஹாஸ்பிட்டலுக்கு வந்துடுவோம்",
+    "numbers": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "rules_only_12s": {
+    "data": {
+      "patient": {
+        "age": 24,
+        "sex": "male"
+      },
+      "chief_complaint": null,
+      "symptom_onset": {
+        "as_stated": "15 minutes ago",
+        "minutes_ago": 15,
+        "approximate": true
+      },
+      "symptoms": [],
+      "medical_history": [],
+      "allergies": [
+        "none"
+      ],
+      "vitals": {
+        "blood_pressure": "88/54",
+        "pulse": null,
+        "respiratory_rate": null,
+        "spo2": 93,
+        "blood_glucose": 101,
+        "temperature": null,
+        "consciousness": null,
+        "gcs": null
+      },
+      "interventions": [],
+      "eta_minutes": null,
+      "uncertainties": [
+        "patient.age: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.blood_pressure: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.pulse: This was mentioned, but the number was not understood. Please enter it.",
+        "vitals.respiratory_rate: Different values were spoken. Please confirm which is right. Options: 118 / 30.",
+        "vitals.spo2: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.blood_glucose: Found in the transcript but the model missed it. Please confirm.",
+        "symptom_onset: Found in the transcript but the model missed it. Please confirm.",
+        "chief_complaint: Heard \"ஆக்சிடென்ட்\". Please confirm. Options: accident.",
+        "interventions: Heard \"பெயிண்ட் கிலர் கொடுக்கல\", so painkiller is not listed as given. Please check. Heard \"பேண்டேஜ்\". Please confirm. Options: bandage.",
+        "Heard \"பெயிண்ட் கிலர் கொடுக்கல\": painkiller was NOT given.",
+        "The number 128 was spoken but is not used in any field. Please check."
+      ],
+      "missing_fields": [
+        "vitals.consciousness",
+        "eta_minutes"
+      ]
+    },
+    "fields": {
+      "patient.age": {
+        "value": 24,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "patient.sex": {
+        "value": "male",
+        "status": "extracted",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.blood_pressure": {
+        "value": "88/54",
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.pulse": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "This was mentioned, but the number was not understood. Please enter it."
+      },
+      "vitals.respiratory_rate": {
+        "value": null,
+        "status": "conflicting",
+        "corrected_from": [],
+        "alternatives": [
+          118,
+          30
+        ],
+        "alternatives_heard": true,
+        "reason": "Different values were spoken. Please confirm which is right."
+      },
+      "vitals.spo2": {
+        "value": 93,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.blood_glucose": {
+        "value": 101,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.temperature": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.gcs": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "eta_minutes": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "symptom_onset": {
+        "value": "15 minutes ago",
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "chief_complaint": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "accident"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"ஆக்சிடென்ட்\". Please confirm."
+      },
+      "vitals.consciousness": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "symptoms": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "medical_history": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "allergies": {
+        "value": [
+          "none"
+        ],
+        "status": "extracted",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "interventions": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "bandage"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"பெயிண்ட் கிலர் கொடுக்கல\", so painkiller is not listed as given. Please check. Heard \"பேண்டேஜ்\". Please confirm."
+      }
+    }
+  }
+}

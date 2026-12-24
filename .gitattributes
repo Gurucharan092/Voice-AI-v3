@@ -1,2 +1,4 @@
+# Keep every file exactly as it is, also when cloned on Windows (model word lists and checksums depend on it)
+* -text
 # Shell scripts must keep Linux line endings, even when cloned on Windows
 *.sh text eol=lf

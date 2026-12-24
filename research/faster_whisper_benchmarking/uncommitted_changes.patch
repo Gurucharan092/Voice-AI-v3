@@ -1,0 +1,570 @@
+diff --git a/.env.example b/.env.example
+index 78f8168..d0c3420 100644
+--- a/.env.example
++++ b/.env.example
+@@ -36,6 +36,27 @@ LOCAL_WHISPER_CPU_THREADS=0
+ OLLAMA_BASE_URL=
+ OLLAMA_MODEL=qwen2.5:3b
+ OLLAMA_TIMEOUT_SEC=90
++# --- Independent local AI services (backend/app/services; see docs/LOCAL_AI.md) ------------------
++# Speech uses LOCAL_WHISPER_MODEL above. Only this computer is accepted as the Ollama address.
++# Other models for Hindi and Tamil (empty = LOCAL_WHISPER_MODEL). Compare: python scripts/compare_asr.py
++LOCAL_WHISPER_MODEL_HI=large-v3-turbo
++LOCAL_WHISPER_MODEL_TA=itsskofficial/livewhisper-ta-medium
++# auto = the GPU on Apple Silicon Macs (experimental), otherwise the CPU; or cpu / mps
++LOCAL_WHISPER_DEVICE_HI_TA=auto
++# Hindi and Tamil: also write the recording in English, so the two versions check each other (+10 s)
++LOCAL_SECOND_LISTEN=true
++LOCAL_LLM_URL=http://127.0.0.1:11434
++LOCAL_LLM_MODEL=llama3.2:3b
++LOCAL_LLM_TIMEOUT_SEC=120
++# When Groq and Gemini fail, give the same recording to the local pipeline; the paramedic reviews it first.
++# Has an effect only where Faster-Whisper and its model are installed and ENABLE_LOCAL_ASR_FALLBACK=false.
++LOCAL_PIPELINE_FALLBACK=true
++# How long Ollama keeps the model in memory after a request (0 = free it at once)
++LOCAL_LLM_KEEP_ALIVE=5m
++# Piper voices: python scripts/get_voice.py. Leave Hindi / Tamil empty until a voice is chosen.
++PIPER_VOICE_EN=en_US-ljspeech-medium
++PIPER_VOICE_HI=
++PIPER_VOICE_TA=
+ # Password for the local-AI PostgreSQL container (only reachable inside Docker's network)
+ POSTGRES_PASSWORD=goldenhour
+ 
+diff --git a/.gitignore b/.gitignore
+index 0e2f15d..ce8c8ec 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -38,3 +38,8 @@ _backup_*/
+ # Phase 9 generated audio (large; regenerate with backend/scripts)
+ test-audio/noisy/
+ test-audio/.asr_cache.json
++
++# Local AI: downloaded Piper voices, and the project owner's own voice recordings and test results
++backend/models/
++backend/tests/audio_tests/recordings/
++backend/tests/audio_tests/results/
+diff --git a/backend/app/ai_status.py b/backend/app/ai_status.py
+index 44ccc5c..ad15006 100644
+--- a/backend/app/ai_status.py
++++ b/backend/app/ai_status.py
+@@ -20,6 +20,12 @@ import httpx
+ from app.config import get_settings
+ 
+ PROVIDERS = ("groq", "gemini")
++
++
++class CloudAIFailedError(RuntimeError):
++    """Every cloud provider failed and this computer's own pipeline is ready to take the recording."""
++
++
+ # A failure older than this no longer marks the provider down (a quota resets, a network blip ends)
+ STALE_AFTER_SEC = 300.0
+ PROBE_TIMEOUT_SEC = 5.0
+diff --git a/backend/app/asr.py b/backend/app/asr.py
+index 1f602c3..05eeb68 100644
+--- a/backend/app/asr.py
++++ b/backend/app/asr.py
+@@ -392,8 +392,12 @@ async def transcribe_audio(
+     filename: Optional[str] = None,
+     content_type: Optional[str] = None,
+     transcript_hint: Optional[str] = None,
++    cloud_only: bool = False,
+ ) -> ASRResult:
+-    """Transcribe ambulance audio via Groq Whisper, Gemini Audio, local faster-whisper, or browser hint."""
++    """Transcribe ambulance audio via Groq Whisper, Gemini Audio, local faster-whisper, or browser hint.
++
++    cloud_only: raise CloudAIFailedError when both cloud providers fail, so the local pipeline can take over.
++    """
+     settings = get_settings()
+     ext = _infer_extension(filename, content_type)
+     safe_name = f"handover{ext}"
+@@ -410,7 +414,7 @@ async def transcribe_audio(
+     # With the phone's transcript in hand, do not wait for providers already known to be down
+     # (each one would cost a full timeout); they are retried once their failure goes stale.
+     # Same when this computer's own Whisper can take over.
+-    has_fallback = bool(cleaned_hint) or local_asr_available()
++    has_fallback = cloud_only or bool(cleaned_hint) or local_asr_available()
+     skip = {p for p in ("groq", "gemini") if has_fallback and ai_status.is_down(p)}
+     if skip:
+         errors.append(f"skipped (down): {', '.join(sorted(skip))}")
+@@ -435,6 +439,9 @@ async def transcribe_audio(
+         ai_status.record_failure("gemini", exc=exc)
+         errors.append(f"gemini-audio: {_describe(exc)}")
+ 
++    if cloud_only:
++        raise ai_status.CloudAIFailedError("; ".join(errors))
++
+     # While the model is still loading (first run downloads it) or failed to load, the phone's own
+     # transcript is used instead of waiting on it
+     local_ready = _local_state["state"] not in ("loading", "failed") or not cleaned_hint
+diff --git a/backend/app/config.py b/backend/app/config.py
+index 27e0ea4..d8f59dc 100644
+--- a/backend/app/config.py
++++ b/backend/app/config.py
+@@ -71,6 +71,38 @@ class Settings(BaseSettings):
+     # Supabase. "auto" = on only while Supabase auth is not configured; "on" / "off" force it.
+     demo_mode: str = "auto"
+ 
++    # The main model (English, and language detection) runs on the CPU.
++    local_whisper_device: str = "cpu"
++    # Models for Hindi and Tamil, chosen with scripts/compare_asr.py. Empty = LOCAL_WHISPER_MODEL. If one
++    # cannot be loaded, the main model is used and the paramedic is told.
++    local_whisper_model_hi: str = "large-v3-turbo"
++    local_whisper_model_ta: str = "itsskofficial/livewhisper-ta-medium"
++    # These are too slow on the CPU. "auto" = the Mac's GPU on Apple Silicon (experimental in CTranslate2;
++    # measured 2 to 2.7 times faster here with nearly the same text), otherwise the CPU.
++    local_whisper_device_hi_ta: str = "auto"
++    # Hindi and Tamil are fed to Whisper in pieces of at most this many seconds, cut at pauses (0 = whole
++    # recording). A model that gets stuck repeating a word then loses one piece, not the rest. English is
++    # better whole: in pieces, "blood pressure" on GH_TEST_001 became "bread pressure".
++    local_whisper_piece_seconds: float = 12.0
++    # Hindi and Tamil: the main model also writes the recording in English. The two versions check each other.
++    local_second_listen: bool = True
++    # --- Independent local AI services (app/services). Speech uses LOCAL_WHISPER_MODEL above. ---
++    # Ollama on this computer only. The live app still uses OLLAMA_* until the services are connected.
++    local_llm_url: str = "http://127.0.0.1:11434"
++    local_llm_model: str = "llama3.2:3b"
++    local_llm_timeout_sec: float = 120.0
++    # When Groq and Gemini fail on a new handover, the same recording goes through the local pipeline and the
++    # paramedic reviews it before it is sent. Used only where Faster-Whisper and its model are on the server.
++    local_pipeline_fallback: bool = True
++    # How long Ollama keeps the model in memory after a request ("0" frees it at once)
++    local_llm_keep_alive: str = "5m"
++    # Piper voices: <piper_voice_dir>/<voice>.onnx and .onnx.json. Empty = language not supported.
++    piper_voice_dir: str = "./models/piper"
++    piper_voice_en: str = "en_US-ljspeech-medium"
++    piper_voice_hi: str = ""
++    piper_voice_ta: str = ""
++    tts_output_dir: str = "./data/tts"
++
+     @property
+     def supabase_configured(self) -> bool:
+         url = self.supabase_url.strip()
+diff --git a/backend/app/db.py b/backend/app/db.py
+index 11aa3b4..7b9406e 100644
+--- a/backend/app/db.py
++++ b/backend/app/db.py
+@@ -70,6 +70,19 @@ class AISuggestionRow(SQLModel, table=True):
+     provider: Optional[str] = None
+ 
+ 
++class HandoverDraftRow(SQLModel, table=True):
++    """A locally processed handover. The hospital sees nothing until a paramedic confirms it."""
++    __tablename__ = "handover_drafts"
++
++    id: str = Field(primary_key=True)
++    status: str = Field(default="awaiting_confirmation", index=True)  # awaiting_confirmation | confirmed
++    created_at: str = Field(index=True)
++    updated_at: str
++    audio_path: Optional[str] = None
++    payload_json: str
++    case_id: Optional[str] = Field(default=None, index=True)  # set once it has been sent to the hospital
++
++
+ class UserProfile(SQLModel, table=True):
+     __tablename__ = "user_profiles"
+ 
+@@ -122,6 +135,7 @@ def init_db() -> None:
+             connection.exec_driver_sql("ALTER TABLE user_profiles ENABLE ROW LEVEL SECURITY")
+             connection.exec_driver_sql("ALTER TABLE case_messages ENABLE ROW LEVEL SECURITY")
+             connection.exec_driver_sql("ALTER TABLE ai_suggestions ENABLE ROW LEVEL SECURITY")
++            connection.exec_driver_sql("ALTER TABLE handover_drafts ENABLE ROW LEVEL SECURITY")
+ 
+ 
+ def save_case(case: CasePayload) -> None:
+diff --git a/backend/app/extract.py b/backend/app/extract.py
+index 212c4d1..cf4d15d 100644
+--- a/backend/app/extract.py
++++ b/backend/app/extract.py
+@@ -909,8 +909,12 @@ async def extract_atmist(
+     transcript: str,
+     question_id: Optional[str] = None,
+     is_update: bool = False,
++    cloud_only: bool = False,
+ ) -> ExtractionOutcome:
+-    """Extract & validate ATMIST JSON: Groq -> Gemini -> local Ollama -> deterministic rules parser."""
++    """Extract & validate ATMIST JSON: Groq -> Gemini -> local Ollama -> deterministic rules parser.
++
++    cloud_only: raise CloudAIFailedError when both cloud providers fail, so the local pipeline can take over.
++    """
+     settings = get_settings()
+     normalized = _join_answer_numbers(normalize_transcript(transcript), question_id)
+     user_prompt = _build_user_prompt(normalized, question_id=question_id, is_update=is_update)
+@@ -969,6 +973,9 @@ async def extract_atmist(
+     except Exception as exc:
+         errors.append(f"gemini: {_describe(exc)}")
+ 
++    if cloud_only:
++        raise ai_status.CloudAIFailedError("; ".join(errors))
++
+     # Local: Ollama (only when OLLAMA_BASE_URL is set, e.g. docker-compose.local-ai.yml)
+     if settings.local_llm_configured:
+         try:
+diff --git a/backend/app/main.py b/backend/app/main.py
+index bc3e088..548caa8 100644
+--- a/backend/app/main.py
++++ b/backend/app/main.py
+@@ -24,7 +24,7 @@ import httpx
+ from pydantic import BaseModel, Field
+ 
+ from app import ai_status, sms_gateway
+-from app.asr import ASRError, local_asr_available, local_asr_status, local_asr_wav_only, transcribe_audio
++from app.asr import ASRError, NO_AUDIO_MARKER, local_asr_available, local_asr_status, local_asr_wav_only, transcribe_audio
+ from app.config import get_settings
+ from app import conversation as convo
+ from app.copilot import attender_language, llm_available
+@@ -45,6 +45,8 @@ from app.db import (
+     set_suggestion_status,
+ )
+ from app.extract import ExtractionError, warm_up_local_llm
++from app.local_ai_api import router as local_ai_router
++from app.services.asr_service import local_pipeline_ready
+ from app.pipeline import (
+     EmptyHandoverError,
+     apply_vitals_patch,
+@@ -254,6 +256,7 @@ async def require_signed_in_portal(request: Request, call_next):
+         request.method == "OPTIONS"
+         or not path.startswith("/api/")
+         or path.startswith("/api/sms/webhook")
++        or path == "/api/health"  # says only which local AI parts are ready
+     ):
+         return await call_next(request)
+ 
+@@ -274,6 +277,9 @@ async def require_signed_in_portal(request: Request, call_next):
+     return await call_next(request)
+ 
+ 
++app.include_router(local_ai_router)
++
++
+ @app.get("/health")
+ def health() -> dict[str, Any]:
+     s = get_settings()
+@@ -291,6 +297,8 @@ def health() -> dict[str, Any]:
+         "local_llm": s.local_llm_configured,
+         "local_llm_model": s.ollama_model if s.local_llm_configured else None,
+         "keyless_fallback": s.keyless_fallback or s.mock_ai_fallback,
++        # When cloud AI fails, new recordings go through this computer's own pipeline and are reviewed first
++        "local_pipeline": local_pipeline_ready(),
+         "ai": ai_status.snapshot(),
+     }
+ 
+@@ -388,13 +396,20 @@ async def create_handover(
+     audio_bytes = await audio.read()
+     if not audio_bytes:
+         raise HTTPException(status_code=400, detail="Empty audio upload")
++    # A phone that sent only words, no audio, has nothing for the local pipeline to listen to
++    has_audio = not audio_bytes.startswith(NO_AUDIO_MARKER)
+     try:
+         case = await process_new_handover(
+             audio_bytes,
+             audio.filename,
+             audio.content_type,
+             transcript_hint=transcript_hint,
++            cloud_only=has_audio and local_pipeline_ready(),
+         )
++    except ai_status.CloudAIFailedError as exc:
++        # No case was created. The EMT screen sees this prefix and gives the same recording to
++        # /api/handover/process, where the paramedic reviews it before it can be sent.
++        raise HTTPException(status_code=503, detail=f"LOCAL_REVIEW_NEEDED: cloud AI failed ({str(exc)[:300]})") from exc
+     except EmptyHandoverError as exc:
+         raise HTTPException(status_code=422, detail=str(exc)) from exc
+     except (ASRError, ExtractionError) as exc:
+diff --git a/backend/app/pipeline.py b/backend/app/pipeline.py
+index 348889d..8c7d537 100644
+--- a/backend/app/pipeline.py
++++ b/backend/app/pipeline.py
+@@ -87,6 +87,7 @@ async def process_new_handover(
+     filename: Optional[str],
+     content_type: Optional[str],
+     transcript_hint: Optional[str] = None,
++    cloud_only: bool = False,
+ ) -> CasePayload:
+     started = time.perf_counter()
+     asr_res = await transcribe_audio(
+@@ -94,11 +95,13 @@ async def process_new_handover(
+         filename=filename,
+         content_type=content_type,
+         transcript_hint=transcript_hint,
++        cloud_only=cloud_only,
+     )
+     return await _create_case_from_transcript(
+         transcript=asr_res.transcript,
+         asr_provider=asr_res.provider,
+         started=started,
++        cloud_only=cloud_only,
+     )
+ 
+ 
+@@ -115,8 +118,9 @@ async def _create_case_from_transcript(
+     transcript: str,
+     asr_provider: str,
+     started: float,
++    cloud_only: bool = False,
+ ) -> CasePayload:
+-    ext = await extract_atmist(transcript)
++    ext = await extract_atmist(transcript, cloud_only=cloud_only)
+     if _is_empty_handover(ext.atmist):
+         # A blank or garbled recording used to create an "? · Incoming handover" card on the ER board
+         log_audit(case_id="-", event_type="handover.rejected_empty", created_at=utc_now_iso(),
+diff --git a/backend/requirements-local.txt b/backend/requirements-local.txt
+index ade5c04..80495b0 100644
+--- a/backend/requirements-local.txt
++++ b/backend/requirements-local.txt
+@@ -4,3 +4,5 @@ faster-whisper==1.2.1
+ # The backend decodes audio itself (app/asr.py _decode_audio_16k), so any PyAV works. PyAV 15.1+
+ # is needed on Python 3.13 / 3.14 (Windows wheels); faster-whisper's own loader breaks on 15+.
+ av>=14.2
++# Local text-to-speech (app/services/tts_service.py). Piper itself is GPL-3.0; each voice has its own licence.
++piper-tts>=1.3
+diff --git a/backend/tests/conftest.py b/backend/tests/conftest.py
+index 98ee9f6..85ae722 100644
+--- a/backend/tests/conftest.py
++++ b/backend/tests/conftest.py
+@@ -17,6 +17,8 @@ import app.main as main_module
+ def isolated_db(tmp_path, monkeypatch):
+     db_file = tmp_path / "test_goldenhour.db"
+     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{db_file}")
++    # Otherwise the result would depend on whether this computer has a Whisper model
++    monkeypatch.setenv("LOCAL_PIPELINE_FALLBACK", "false")
+     get_settings.cache_clear()
+     db_module._engine = None
+     db_module.init_db()
+diff --git a/frontend/src/App.tsx b/frontend/src/App.tsx
+index 319d5e5..26f6dba 100644
+--- a/frontend/src/App.tsx
++++ b/frontend/src/App.tsx
+@@ -5,6 +5,10 @@ import RequirePortal from './auth/RequirePortal';
+ import SignUpPage from './auth/SignUpPage';
+ import EmtPage from './pages/Emt';
+ import ErPage from './pages/Er';
++import LocalHandoverPage from './pages/LocalHandover';
++
++// Set by start_local.sh. The older EMT screen needs a cloud key, so local mode always uses the local one.
++const LOCAL_ONLY = import.meta.env.VITE_LOCAL_ONLY === '1';
+ 
+ function PortalRedirect() {
+   const { session, role, loading } = useAuth();
+@@ -20,7 +24,8 @@ function AppRoutes() {
+         <Route path="/" element={<PortalRedirect />} />
+         <Route path="/login" element={<LoginPage />} />
+         <Route path="/signup" element={<SignUpPage />} />
+-        <Route path="/emt" element={<RequirePortal role="emt"><EmtPage /></RequirePortal>} />
++        <Route path="/emt" element={<RequirePortal role="emt">{LOCAL_ONLY ? <Navigate to="/handover" replace /> : <EmtPage />}</RequirePortal>} />
++        <Route path="/handover" element={<RequirePortal role="emt"><LocalHandoverPage /></RequirePortal>} />
+         <Route path="/er" element={<RequirePortal role="er"><ErPage /></RequirePortal>} />
+         <Route path="*" element={<PortalRedirect />} />
+       </Routes>
+diff --git a/frontend/src/lib/api.ts b/frontend/src/lib/api.ts
+index db76abc..5e559f2 100644
+--- a/frontend/src/lib/api.ts
++++ b/frontend/src/lib/api.ts
+@@ -91,6 +91,8 @@ export interface HealthStatus {
+   local_asr_wav_only?: boolean;
+   /** Rules parser + phone speech recognition take over when every AI provider fails */
+   keyless_fallback?: boolean;
++  /** When cloud AI fails, the server's own pipeline takes new recordings and the paramedic reviews them */
++  local_pipeline?: boolean;
+   /** Live key health: a key can be set and still be revoked, out of quota or unreachable */
+   ai?: AiStatus;
+ }
+@@ -110,6 +112,11 @@ export async function fetchHealth(): Promise<HealthStatus> {
+ }
+ 
+ /** True only when the backend answers /health within 4 s: the real test for "go to SMS". */
++/** The server runs on this computer, so it can be reached even with no internet. */
++export function serverIsOnThisComputer(): boolean {
++  return ['localhost', '127.0.0.1', '[::1]'].includes(new URL(apiUrl('/'), window.location.href).hostname);
++}
++
+ export async function backendReachable(): Promise<boolean> {
+   if (typeof navigator !== 'undefined' && !navigator.onLine) return false;
+   try {
+diff --git a/frontend/src/pages/Emt.tsx b/frontend/src/pages/Emt.tsx
+index 0425dea..78bf1b9 100644
+--- a/frontend/src/pages/Emt.tsx
++++ b/frontend/src/pages/Emt.tsx
+@@ -1,4 +1,5 @@
+ import { useCallback, useEffect, useRef, useState } from 'react';
++import { useLocation, useNavigate } from 'react-router-dom';
+ import {
+   AlertTriangle,
+   CheckCircle2,
+@@ -20,6 +21,7 @@ import {
+   PIPELINE_TIMEOUT_MS,
+   applyPipelineTimeoutFor,
+   RequestTimeoutError,
++  serverIsOnThisComputer,
+   submitTextHandover,
+   uploadEnrouteUpdate,
+   uploadFollowupAnswer,
+@@ -28,6 +30,7 @@ import {
+ } from '../lib/api';
+ import { currentSpeechGen, detectRecorderFormat, speakPrompt, speakText, stopSpeaking, unlockAudio } from '../lib/audio';
+ import { buildSmsHref, encodeSmsPacket, erSmsNumberConfigured } from '../lib/sms';
++import { passRecording } from '../lib/localHandover';
+ import { isWav, maybeWav } from '../lib/wav';
+ import { buildDeviceCase, DEVICE_PARSER, devicePacket, isAffirmative, rescoreDeviceCase } from '../lib/edge';
+ import { deliver, flushOutbox, outboxItems, queueHandover } from '../lib/edge/outbox';
+@@ -73,9 +76,14 @@ function formatElapsed(totalSec: number): string {
+   return `${m}:${s.toString().padStart(2, '0')}`;
+ }
+ 
++/** False when the phone sent only its own transcript and recorded no sound (Android). */
++const mediaRecorded = (blob: Blob) => blob.size > NO_AUDIO_MARKER.length;
++
+ type SpeechLang = 'en-IN' | 'ta-IN' | 'hi-IN';
+ 
+ export default function EmtPage() {
++  const navigate = useNavigate();
++  const sentCaseId = (useLocation().state as { caseId?: string } | null)?.caseId;
+   const [activeCase, setActiveCase] = useState<CasePayload | null>(null);
+   const [health, setHealth] = useState<HealthStatus | null>(null);
+   // Remembered: the paramedic picks the language they speak once, not on every shift
+@@ -216,6 +224,18 @@ export default function EmtPage() {
+     }
+   }, []);
+ 
++  // Back from the local review screen: carry on with the case that was just sent (chat, bay ready)
++  useEffect(() => {
++    if (!sentCaseId) return;
++    fetchCase(sentCaseId)
++      .then((c) => {
++        setActiveCase(c);
++        setPendingFollowup(null);
++        setStatusNote(`Sent to the hospital as ${c.id}`);
++      })
++      .catch(() => setStatusNote(`${sentCaseId} was sent, but could not be opened here. The hospital has it.`));
++  }, [sentCaseId]);
++
+   const wsConnected = useCaseSocket<{ case_id?: string; bay_number?: string; case?: CasePayload }>(
+     activeCase && activeCase.llm_provider !== DEVICE_PARSER ? `/ws/emt/${activeCase.id}` : null,
+     (msg) => {
+@@ -360,6 +380,16 @@ export default function EmtPage() {
+     [triggerOfflineSms, confirmOnDevice, speakReadback, sendDeviceCase],
+   );
+ 
++  /** Cloud AI failed: the server's own pipeline reads the same recording and the paramedic reviews it. */
++  const reviewLocally = useCallback(
++    (recording: Blob, ext: string, reason: string) => {
++      stopSpeaking();
++      passRecording({ audio: recording, name: `handover.${ext}`, reason });
++      navigate('/handover');
++    },
++    [navigate],
++  );
++
+   const submitAudioBlob = useCallback(
+     async (recording: Blob, recordingExt: string, intent: RecordIntent, transcriptHint: string) => {
+       let blob = recording;
+@@ -368,6 +398,14 @@ export default function EmtPage() {
+       const followup = pendingFollowupRef.current;
+ 
+       if (!navigator.onLine) {
++        // No internet, but a server on this same computer can still be reached
++        const server = intent === 'initial' && mediaRecorded(recording) && serverIsOnThisComputer()
++          ? await fetchHealth().catch(() => null)
++          : null;
++        if (server?.local_pipeline) {
++          reviewLocally(recording, recordingExt, 'There is no internet');
++          return;
++        }
+         await runOnDevice(intent, transcriptHint, 'No data connection');
+         return;
+       }
+@@ -444,6 +482,8 @@ export default function EmtPage() {
+           } else {
+             await runOnDevice(intent, transcriptHint, 'Server unreachable');
+           }
++        } else if (err instanceof Error && err.message.startsWith('LOCAL_REVIEW_NEEDED')) {
++          reviewLocally(recording, recordingExt, 'Cloud AI is not working');
+         } else if (err instanceof Error && err.message.startsWith('DEVICE_TRANSCRIPT_NEEDED')) {
+           // Every cloud speech provider failed (bad key, quota, no internet on the server) and this
+           // recording had no phone transcript: switch the phone's own speech recognition on.
+@@ -461,7 +501,7 @@ export default function EmtPage() {
+         }
+       }
+     },
+-    [runOnDevice, refreshCaseState, refreshHealth, speakReadback, speakFollowup],
++    [runOnDevice, reviewLocally, refreshCaseState, refreshHealth, speakReadback, speakFollowup],
+   );
+ 
+   const keysWork = Boolean(health?.groq_configured || health?.gemini_configured) && health?.ai?.mode !== 'fallback';
+@@ -471,6 +511,8 @@ export default function EmtPage() {
+   // Cloud keys down and the server's Whisper cannot decode webm: record straight to WAV uploads
+   wavUploadRef.current = Boolean(health?.local_asr_wav_only) && !keysWork;
+   const useDeviceSpeech = !serverTranscribes || deviceAsrForced || !isOnline;
++  // New handovers do not need the phone's speech recognition when the server's own pipeline takes over
++  const localPipeline = Boolean(health?.local_pipeline) && (isOnline || serverIsOnThisComputer());
+   const isDeviceCase = activeCase?.llm_provider === DEVICE_PARSER;
+ 
+   const startRecording = useCallback(
+@@ -482,11 +524,12 @@ export default function EmtPage() {
+       // The phone's own speech recognition runs only when the server cannot transcribe: no key, a
+       // key that is not working (revoked, out of quota), or no data. While cloud or local Whisper
+       // works it stays off (in local-AI mode that also keeps audio on the machine).
+-      const SpeechCtor = !useDeviceSpeech
++      const phoneListens = useDeviceSpeech && !(intent === 'initial' && localPipeline);
++      const SpeechCtor = !phoneListens
+         ? undefined
+         : (window as unknown as { SpeechRecognition?: new () => SpeechRecLike }).SpeechRecognition ||
+           (window as unknown as { webkitSpeechRecognition?: new () => SpeechRecLike }).webkitSpeechRecognition;
+-      if (useDeviceSpeech && !SpeechCtor) {
++      if (phoneListens && !SpeechCtor) {
+         setStatusNote('This browser has no speech recognition (use Chrome or Edge), so type the handover below.');
+       }
+       // Android: recognition and recording cannot share the microphone, so only recognise
+@@ -658,7 +701,7 @@ export default function EmtPage() {
+         setStatusNote('Microphone permission denied or unavailable.');
+       }
+     },
+-    [useDeviceSpeech, onDeviceSpeech, speechLang, status, stopTracks, submitAudioBlob],
++    [useDeviceSpeech, localPipeline, onDeviceSpeech, speechLang, status, stopTracks, submitAudioBlob],
+   );
+ 
+   /**
+@@ -822,6 +865,8 @@ export default function EmtPage() {
+   const offlineNow = !isOnline || status === 'offline';
+   const keysBroken = Boolean(health) && !usingLocalBrowserMode && !usingLocalAi && (health?.ai?.mode === 'fallback' || deviceAsrForced);
+   const showFallback = offlineNow || keysBroken;
++  // With a case open, follow-ups and updates still use the phone's speech, so the older panel is right then
++  const localFallback = !activeCase && localPipeline && (showFallback || Boolean(usingLocalBrowserMode));
+   const KEY_STATE_TEXT: Record<string, string> = {
+     invalid_key: 'key rejected',
+     quota: 'out of quota',
+@@ -916,6 +961,17 @@ export default function EmtPage() {
+           <SignOutButton />
+         </div>
+       </header>
++      <a href="/handover" className="mt-3 block rounded-xl border border-amber-400/50 px-3 py-2.5 text-center text-sm font-semibold text-amber-300">
++        Local handover: record, review, confirm, send
++      </a>
++
++      {localFallback && (
++        <div role="status" className="mt-3 rounded-xl bg-orange-500/10 border border-orange-500/50 px-3 py-2 text-sm text-orange-100">
++          <strong>{offlineNow ? 'No internet.' : 'Cloud AI is not working.'}</strong>{' '}
++          {!offlineNow && keyProblems ? `${keyProblems}. ` : ''}
++          Record as usual: local AI reads it, and you check it before it is sent.
++        </div>
++      )}
+ 
+       {usingLocalAi && (
+         <div className="mt-3 rounded-xl bg-violet-500/10 border border-violet-500/40 px-3 py-2 text-xs text-violet-200">
+@@ -925,7 +981,7 @@ export default function EmtPage() {
+         </div>
+       )}
+ 
+-      {showFallback && (
++      {showFallback && !localFallback && (
+         <div className="mt-3 rounded-xl bg-orange-500/10 border border-orange-500/50 px-3 py-2 text-xs text-orange-100 space-y-2">
+           <div>
+             <strong>On-device fallback active</strong>{' '}
+@@ -981,7 +1037,7 @@ export default function EmtPage() {
+         </div>
+       )}
+ 
+-      {usingLocalBrowserMode && !offlineNow && (
++      {usingLocalBrowserMode && !offlineNow && !localFallback && (
+         <div className="mt-3 rounded-xl bg-sky-500/10 border border-sky-500/40 px-3 py-2 text-xs text-sky-200 space-y-2">
+           <div>
+             <strong>API key not set</strong> (<code>GROQ_API_KEY</code> / <code>GEMINI_API_KEY</code>): your browser

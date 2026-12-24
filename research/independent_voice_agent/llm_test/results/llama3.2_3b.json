@@ -1,0 +1,191 @@
+{
+ "totals": {
+  "model right": 22,
+  "final right": 21,
+  "final wrong, not flagged": 4,
+  "numbers": 38
+ },
+ "answers": [
+  {
+   "case": "free_1_asthma",
+   "seconds": 72.2,
+   "answer": {
+    "age": 50,
+    "sex": "male",
+    "chief_complaint": "difficulty breathing",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "difficulty breathing"
+    ],
+    "medical_history": [
+     "asthma"
+    ],
+    "allergies": [
+     "none"
+    ],
+    "blood_pressure": "140/90",
+    "pulse": 120,
+    "respiratory_rate": 100,
+    "spo2": 88,
+    "blood_glucose": 130,
+    "temperature": null,
+    "consciousness": "altered",
+    "interventions": [
+     "vitamins",
+     "oxygen mask"
+    ],
+    "eta_minutes": 8,
+    "unclear_statements": [
+     "அவங்களுக்கு ஆஸ்மா ஹிஸ்ட்ரி இருக்கு வேறு எந்த அலர்ஜியும் இல்லை"
+    ]
+   }
+  },
+  {
+   "case": "free_2_abdomen",
+   "seconds": 34.7,
+   "answer": {
+    "age": 32,
+    "sex": "female",
+    "chief_complaint": "severe abdominal pain",
+    "symptom_onset": "about 40 minutes ago",
+    "symptoms": [
+     "severe abdominal pain"
+    ],
+    "medical_history": [
+     "diabetes"
+    ],
+    "allergies": [
+     "none"
+    ],
+    "blood_pressure": "120/80",
+    "pulse": 94,
+    "respiratory_rate": 101,
+    "spo2": 98,
+    "blood_glucose": 170,
+    "temperature": null,
+    "consciousness": null,
+    "interventions": [
+     "pain injection"
+    ],
+    "eta_minutes": 12,
+    "unclear_statements": [
+     "actually, no other allergy"
+    ]
+   }
+  },
+  {
+   "case": "script_car",
+   "seconds": 36.5,
+   "answer": {
+    "age": null,
+    "sex": null,
+    "chief_complaint": "car accident",
+    "symptom_onset": "about 15 minutes ago",
+    "symptoms": [
+     "blood in urine",
+     "pain in left calf"
+    ],
+    "medical_history": [
+     "diabetes",
+     "high blood pressure"
+    ],
+    "allergies": [
+     "none"
+    ],
+    "blood_pressure": null,
+    "pulse": 54,
+    "respiratory_rate": 30,
+    "spo2": 88,
+    "blood_glucose": 101,
+    "temperature": null,
+    "consciousness": null,
+    "interventions": [
+     "pain management with Pantoprazole 40mg",
+     " administration of 7mg of fentanyl"
+    ],
+    "eta_minutes": 7,
+    "unclear_statements": [
+     "no allergy mentioned"
+    ]
+   }
+  },
+  {
+   "case": "script_stroke",
+   "seconds": 47.2,
+   "answer": {
+    "age": 67,
+    "sex": null,
+    "chief_complaint": "pain in left arm",
+    "symptom_onset": "about 50 minutes ago",
+    "symptoms": [
+     "pain in left arm",
+     "pain in left leg",
+     "shortness of breath",
+     "cough",
+     "chest pain"
+    ],
+    "medical_history": [
+     "high blood pressure",
+     "diabetes",
+     "heart disease"
+    ],
+    "allergies": [
+     "sulfur allergy"
+    ],
+    "blood_pressure": "186/104",
+    "pulse": 78,
+    "respiratory_rate": 88,
+    "spo2": 96,
+    "blood_glucose": 134,
+    "temperature": null,
+    "consciousness": "alert",
+    "interventions": [
+     "aspirin 300mg",
+     "oxygen therapy"
+    ],
+    "eta_minutes": 12,
+    "unclear_statements": [
+     "கோணிருக்கு முழிச்சிட்டு தான் இருக்காரு"
+    ]
+   }
+  },
+  {
+   "case": "script_bee",
+   "seconds": 26.9,
+   "answer": {
+    "age": 36,
+    "sex": "female",
+    "chief_complaint": "difficulty breathing",
+    "symptom_onset": "about 20 minutes ago",
+    "symptoms": [
+     "difficulty breathing",
+     "itching face",
+     "difficulty speaking"
+    ],
+    "medical_history": [
+     "none"
+    ],
+    "allergies": [
+     "none"
+    ],
+    "blood_pressure": "None",
+    "pulse": 58,
+    "respiratory_rate": 132,
+    "spo2": 94,
+    "blood_glucose": 112,
+    "temperature": null,
+    "consciousness": "none",
+    "interventions": [
+     "O2 therapy",
+     "Epinephrine 4mg"
+    ],
+    "eta_minutes": 30,
+    "unclear_statements": [
+     "difficulty breathing",
+     "itching face",
+     "difficulty speaking"
+    ]
+   }
+  }
+ ]
+}

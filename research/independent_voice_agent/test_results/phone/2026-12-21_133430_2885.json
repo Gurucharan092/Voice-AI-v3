@@ -1,0 +1,186 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 1760533.375,
+  "stoppedAt": 1808555.210000001,
+  "audio_sec": 47.5,
+  "firstAfterStopMs": 3828,
+  "firstWorkMs": 29246,
+  "first": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸ்லிருந்து பேசுகிறோம் அறுபத்தி ஒம்பது வயசு பெண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் பத்து நிமிஷம் முன்னாடி திடீர்னு மயக்கம் போட்டு போட்டாங்க காய்ச்சல் இருக்கு எஸ்பிஓ டூ தொண்ணூத்தி அஞ்சு பர்சன்ட் பிபி எண்பத்தி எட்டு பை ஐம்பத்தி ஒன்று பல்ஸ் தொண்ணூறு சுகர் இரநூத்தி எட்டு அட்ரலின் ஊசி கொடுத்து நெபிலைஸர் கொடுத்தாச்சு சலைன் போட்டிருக்கோம் இன்னும் இருபத்தி ஒரு நிமிஷத்தில் வந்துடுவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        69
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "88/51"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.pulse": {
+      "options": [
+        90
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        95
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        208
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Unconscious or fainted"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "fainting or dizziness",
+        "fever"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Dizzy or fainting",
+        "Fever"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "interventions": {
+      "options": [
+        "saline"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "IV fluids",
+        "Painkiller (tablet or injection)",
+        "Adrenaline"
+      ]
+    }
+  },
+  "notes": [
+    "The number 20 was spoken but is not used in any field. Please check."
+  ],
+  "second": "ஹலோ எமர்ஜென்சி ஆம்புலன்ஸ்லிருந்து பேசுகிறோம் அறுபத்தி ஒம்பது வயசு பெண் பேஷண்ட்டை கூட்டிகிட்டு வரோம் பத்து நிமிஷம் முன்னாடி திடீர்னு மாயக்கம் போட்டு போட்டாங்க காய்ச்சல் இருக்கு எஸ்பிஓ டூ தொண்ணூற்றி அஞ்சு பர்சன்ட் பிபி எண்பத்தி எட்டு பை ஐம்பத்தி ஒன்று பல்ஸ் தொண்ணூறு சுகர் இரநூ எட்டு அட்ரலின் ஊசி கொடுத்துட்டோம் நெபிலைஸர் கொடுத்தாச்சு சலைன் போட்டிருக்கோம் இன்னும் இருபத்தி ஒரு நிமிஷத்தில் வந்துடுவோம்",
+  "secondMs": 30482,
+  "decided": {
+    "patient.age": [
+      69
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      10
+    ],
+    "eta_minutes": [
+      21
+    ],
+    "chief_complaint": [
+      "Unconscious or fainted"
+    ],
+    "symptoms": [
+      "Dizzy or fainting",
+      "Fever"
+    ],
+    "medical_history": [],
+    "allergies": [],
+    "vitals.blood_pressure": [
+      "88/51"
+    ],
+    "vitals.pulse": [
+      90
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      95
+    ],
+    "vitals.blood_glucose": [
+      208
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [],
+    "interventions": [
+      "IV fluids",
+      "Adrenaline",
+      "Nebuliser"
+    ]
+  }
+}

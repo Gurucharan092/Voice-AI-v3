@@ -1,0 +1,4238 @@
+[
+ {
+  "id": "W-ta-01",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 43,
+   "symptom_onset": 20,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "175/82",
+   "vitals.pulse": 135,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 216
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Diabetes",
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen",
+    "Aspirin"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-02",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 44,
+   "symptom_onset": 10,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "102/71",
+   "vitals.pulse": 99,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 167
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Kidney disease",
+    "Asthma"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Oxygen",
+    "Nebuliser"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-03",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 59,
+   "symptom_onset": 15,
+   "eta_minutes": 13,
+   "vitals.blood_pressure": "156/99",
+   "vitals.pulse": 61,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 311
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Asthma"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-04",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 23,
+   "symptom_onset": 15,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "120/69",
+   "vitals.pulse": 108,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 159
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Kidney disease",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Neck collar",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "Bandage"
+  ]
+ },
+ {
+  "id": "W-ta-05",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 76,
+   "symptom_onset": 45,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "118/68",
+   "vitals.pulse": 66,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 286
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Heart disease",
+    "Asthma"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-06",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 76,
+   "symptom_onset": 15,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "161/106",
+   "vitals.pulse": 87,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 81
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "Diabetes",
+    "Asthma"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-07",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 63,
+   "symptom_onset": 30,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "126/92",
+   "vitals.pulse": 105,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 263
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "Heart disease",
+    "Kidney disease"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-08",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 42,
+   "symptom_onset": 45,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "149/94",
+   "vitals.pulse": 106,
+   "vitals.spo2": 94,
+   "vitals.blood_glucose": 161
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-09",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 83,
+   "symptom_onset": 25,
+   "eta_minutes": 18,
+   "vitals.blood_pressure": "99/58",
+   "vitals.pulse": 63,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 134
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-10",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 73,
+   "symptom_onset": 30,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "101/59",
+   "vitals.pulse": 72,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 219
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "Diabetes",
+    "Heart disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Glucose or dextrose",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-11",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 47,
+   "symptom_onset": 10,
+   "eta_minutes": 15,
+   "vitals.blood_pressure": "140/93",
+   "vitals.pulse": 94,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 315
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-12",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 81,
+   "symptom_onset": 15,
+   "eta_minutes": 13,
+   "vitals.blood_pressure": "105/55",
+   "vitals.pulse": 77,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 122
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Nebuliser"
+  ]
+ },
+ {
+  "id": "W-ta-13",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 39,
+   "symptom_onset": 25,
+   "eta_minutes": 10,
+   "vitals.blood_pressure": "181/63",
+   "vitals.pulse": 102,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 309
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Splint"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-14",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 68,
+   "symptom_onset": 45,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "176/98",
+   "vitals.pulse": 115,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 117
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Kidney disease",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-15",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 45,
+   "symptom_onset": 30,
+   "eta_minutes": 19,
+   "vitals.blood_pressure": "164/68",
+   "vitals.pulse": 121,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 91
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-16",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 78,
+   "symptom_onset": 45,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "159/107",
+   "vitals.pulse": 109,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 139
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-17",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 40,
+   "symptom_onset": 25,
+   "eta_minutes": 20,
+   "vitals.blood_pressure": "117/84",
+   "vitals.pulse": 143,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 109
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "Kidney disease",
+    "Diabetes"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-18",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 21,
+   "symptom_onset": 30,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "105/57",
+   "vitals.pulse": 73,
+   "vitals.spo2": 87,
+   "vitals.blood_glucose": 183
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-19",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 51,
+   "symptom_onset": 30,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "166/97",
+   "vitals.pulse": 56,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 163
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Bandage",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-20",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 47,
+   "symptom_onset": 20,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "110/57",
+   "vitals.pulse": 87,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 290
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV line",
+    "Glucose or dextrose"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-21",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 84,
+   "symptom_onset": 10,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "162/79",
+   "vitals.pulse": 83,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 267
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Heart disease"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Aspirin"
+  ]
+ },
+ {
+  "id": "W-ta-22",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 44,
+   "symptom_onset": 20,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "180/86",
+   "vitals.pulse": 73,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 137
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Previous stroke"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Nebuliser",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-23",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 62,
+   "symptom_onset": 25,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "144/100",
+   "vitals.pulse": 137,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 225
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Splint"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-24",
+  "language": "ta",
+  "voice": "ta-IN-ValluvarNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 78,
+   "symptom_onset": 25,
+   "eta_minutes": 20,
+   "vitals.blood_pressure": "130/78",
+   "vitals.pulse": 99,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 256
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Previous stroke",
+    "Heart disease"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Neck collar",
+    "Bandage",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-ta-25",
+  "language": "ta",
+  "voice": "ta-IN-PallaviNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 53,
+   "symptom_onset": 10,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "121/57",
+   "vitals.pulse": 61,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 93
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Heart disease",
+    "Kidney disease"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-01",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 30,
+   "symptom_onset": 20,
+   "eta_minutes": 15,
+   "vitals.blood_pressure": "182/57",
+   "vitals.pulse": 116,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 94
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Aspirin"
+  ]
+ },
+ {
+  "id": "W-hi-02",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 39,
+   "symptom_onset": 25,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "115/57",
+   "vitals.pulse": 102,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 220
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-03",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 45,
+   "symptom_onset": 10,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "146/105",
+   "vitals.pulse": 117,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 96
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "Splint"
+  ]
+ },
+ {
+  "id": "W-hi-04",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 25,
+   "symptom_onset": 30,
+   "eta_minutes": 10,
+   "vitals.blood_pressure": "167/82",
+   "vitals.pulse": 64,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 265
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Neck collar",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-05",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 40,
+   "symptom_onset": 40,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "135/77",
+   "vitals.pulse": 113,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 78
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Heart disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-06",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 60,
+   "symptom_onset": 30,
+   "eta_minutes": 10,
+   "vitals.blood_pressure": "106/72",
+   "vitals.pulse": 58,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 254
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "Previous stroke",
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-07",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 41,
+   "symptom_onset": 20,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "168/86",
+   "vitals.pulse": 62,
+   "vitals.spo2": 94,
+   "vitals.blood_glucose": 247
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-08",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 68,
+   "symptom_onset": 25,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "95/65",
+   "vitals.pulse": 115,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 93
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-09",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 42,
+   "symptom_onset": 20,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "150/86",
+   "vitals.pulse": 91,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 209
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Bandage",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "IV fluids"
+  ]
+ },
+ {
+  "id": "W-hi-10",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 56,
+   "symptom_onset": 10,
+   "eta_minutes": 13,
+   "vitals.blood_pressure": "179/82",
+   "vitals.pulse": 142,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 218
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-11",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 58,
+   "symptom_onset": 25,
+   "eta_minutes": 18,
+   "vitals.blood_pressure": "159/103",
+   "vitals.pulse": 144,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 270
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Aspirin"
+  ]
+ },
+ {
+  "id": "W-hi-12",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 58,
+   "symptom_onset": 30,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "102/66",
+   "vitals.pulse": 66,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 278
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "Nebuliser"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-13",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 54,
+   "symptom_onset": 15,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "121/91",
+   "vitals.pulse": 107,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 98
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Thyroid",
+    "Previous stroke"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Splint",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-14",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 21,
+   "symptom_onset": 15,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "141/75",
+   "vitals.pulse": 90,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 235
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Bandage",
+    "IV line",
+    "Neck collar"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-15",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 36,
+   "symptom_onset": 15,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "112/73",
+   "vitals.pulse": 80,
+   "vitals.spo2": 94,
+   "vitals.blood_glucose": 85
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Asthma",
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-16",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 63,
+   "symptom_onset": 15,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "180/57",
+   "vitals.pulse": 69,
+   "vitals.spo2": 97,
+   "vitals.blood_glucose": 133
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "Heart disease"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-17",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 61,
+   "symptom_onset": 40,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "115/55",
+   "vitals.pulse": 94,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 302
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-18",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 73,
+   "symptom_onset": 25,
+   "eta_minutes": 19,
+   "vitals.blood_pressure": "163/61",
+   "vitals.pulse": 104,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 137
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "High BP",
+    "Heart disease"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-19",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 27,
+   "symptom_onset": 30,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "153/91",
+   "vitals.pulse": 65,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 217
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Kidney disease",
+    "High BP"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-20",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 41,
+   "symptom_onset": 40,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "165/93",
+   "vitals.pulse": 88,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 87
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Glucose or dextrose"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": [
+   "IV line"
+  ]
+ },
+ {
+  "id": "W-hi-21",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 39,
+   "symptom_onset": 20,
+   "eta_minutes": 5,
+   "vitals.blood_pressure": "142/60",
+   "vitals.pulse": 84,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 278
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-22",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 57,
+   "symptom_onset": 20,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "143/69",
+   "vitals.pulse": 56,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 135
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Nebuliser"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-23",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 57,
+   "symptom_onset": 45,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "164/55",
+   "vitals.pulse": 118,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 84
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Splint"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-24",
+  "language": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 82,
+   "symptom_onset": 20,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "128/63",
+   "vitals.pulse": 115,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 262
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Neck collar"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-hi-25",
+  "language": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 35,
+   "symptom_onset": 45,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "135/103",
+   "vitals.pulse": 76,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 277
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-01",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 75,
+   "symptom_onset": 10,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "177/87",
+   "vitals.pulse": 129,
+   "vitals.spo2": 97,
+   "vitals.blood_glucose": 90
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Aspirin",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Oxygen"
+  ]
+ },
+ {
+  "id": "W-te-02",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 23,
+   "symptom_onset": 30,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "181/72",
+   "vitals.pulse": 128,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 245
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Nebuliser",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-03",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 82,
+   "symptom_onset": 10,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "101/68",
+   "vitals.pulse": 125,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 203
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Asthma"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Splint",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-04",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 84,
+   "symptom_onset": 15,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "131/70",
+   "vitals.pulse": 90,
+   "vitals.spo2": 97,
+   "vitals.blood_glucose": 213
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Previous stroke",
+    "High BP"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Neck collar",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-05",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 23,
+   "symptom_onset": 15,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "116/67",
+   "vitals.pulse": 112,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 264
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "IV line"
+  ]
+ },
+ {
+  "id": "W-te-06",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 84,
+   "symptom_onset": 30,
+   "eta_minutes": 18,
+   "vitals.blood_pressure": "116/72",
+   "vitals.pulse": 79,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 129
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-07",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 57,
+   "symptom_onset": 40,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "184/99",
+   "vitals.pulse": 81,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 259
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "IV fluids"
+  ]
+ },
+ {
+  "id": "W-te-08",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 76,
+   "symptom_onset": 10,
+   "eta_minutes": 7,
+   "vitals.blood_pressure": "126/76",
+   "vitals.pulse": 68,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 295
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Asthma"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Oxygen"
+  ]
+ },
+ {
+  "id": "W-te-09",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 70,
+   "symptom_onset": 25,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "167/97",
+   "vitals.pulse": 144,
+   "vitals.spo2": 97,
+   "vitals.blood_glucose": 116
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Previous stroke"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-10",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 52,
+   "symptom_onset": 40,
+   "eta_minutes": 19,
+   "vitals.blood_pressure": "98/64",
+   "vitals.pulse": 134,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 178
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Glucose or dextrose"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-11",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 32,
+   "symptom_onset": 25,
+   "eta_minutes": 15,
+   "vitals.blood_pressure": "114/78",
+   "vitals.pulse": 55,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 267
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Previous stroke"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Aspirin",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-12",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 54,
+   "symptom_onset": 30,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "150/103",
+   "vitals.pulse": 99,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 131
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-13",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 68,
+   "symptom_onset": 45,
+   "eta_minutes": 18,
+   "vitals.blood_pressure": "139/69",
+   "vitals.pulse": 98,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 314
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Thyroid",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Splint",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-14",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 76,
+   "symptom_onset": 10,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "102/68",
+   "vitals.pulse": 68,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 180
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Neck collar",
+    "IV line",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-15",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 78,
+   "symptom_onset": 30,
+   "eta_minutes": 15,
+   "vitals.blood_pressure": "148/94",
+   "vitals.pulse": 139,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 336
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Previous stroke"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-16",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 84,
+   "symptom_onset": 15,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "136/61",
+   "vitals.pulse": 59,
+   "vitals.spo2": 96,
+   "vitals.blood_glucose": 113
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "Previous stroke",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-17",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 70,
+   "symptom_onset": 25,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "97/56",
+   "vitals.pulse": 84,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 88
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "IV fluids"
+  ]
+ },
+ {
+  "id": "W-te-18",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 37,
+   "symptom_onset": 40,
+   "eta_minutes": 14,
+   "vitals.blood_pressure": "100/58",
+   "vitals.pulse": 113,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 129
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Asthma",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-19",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 70,
+   "symptom_onset": 10,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "110/70",
+   "vitals.pulse": 105,
+   "vitals.spo2": 87,
+   "vitals.blood_glucose": 101
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Asthma"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "Bandage"
+  ]
+ },
+ {
+  "id": "W-te-20",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 50,
+   "symptom_onset": 45,
+   "eta_minutes": 20,
+   "vitals.blood_pressure": "121/85",
+   "vitals.pulse": 65,
+   "vitals.spo2": 95,
+   "vitals.blood_glucose": 171
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Glucose or dextrose",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-21",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 43,
+   "symptom_onset": 15,
+   "eta_minutes": 5,
+   "vitals.blood_pressure": "99/59",
+   "vitals.pulse": 110,
+   "vitals.spo2": 94,
+   "vitals.blood_glucose": 296
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Aspirin"
+  ]
+ },
+ {
+  "id": "W-te-22",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 47,
+   "symptom_onset": 10,
+   "eta_minutes": 20,
+   "vitals.blood_pressure": "144/102",
+   "vitals.pulse": 130,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 216
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Heart disease",
+    "Previous stroke"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Nebuliser",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-23",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 60,
+   "symptom_onset": 25,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "141/82",
+   "vitals.pulse": 91,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 137
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Splint",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-24",
+  "language": "te",
+  "voice": "te-IN-MohanNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 49,
+   "symptom_onset": 10,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "153/89",
+   "vitals.pulse": 131,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 161
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Bandage",
+    "IV line",
+    "Neck collar"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-te-25",
+  "language": "te",
+  "voice": "te-IN-ShrutiNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 64,
+   "symptom_onset": 25,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "106/74",
+   "vitals.pulse": 83,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 246
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-01",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 45,
+   "symptom_onset": 40,
+   "eta_minutes": 20,
+   "vitals.blood_pressure": "122/73",
+   "vitals.pulse": 69,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 259
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Aspirin",
+    "IV line",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-02",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 81,
+   "symptom_onset": 45,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "135/72",
+   "vitals.pulse": 79,
+   "vitals.spo2": 92,
+   "vitals.blood_glucose": 88
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-03",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 26,
+   "symptom_onset": 15,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "147/86",
+   "vitals.pulse": 58,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 321
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Splint",
+    "Painkiller (tablet or injection)"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-04",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 49,
+   "symptom_onset": 45,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "127/84",
+   "vitals.pulse": 139,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 132
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Neck collar",
+    "Bandage",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-05",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 71,
+   "symptom_onset": 15,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "96/57",
+   "vitals.pulse": 106,
+   "vitals.spo2": 100,
+   "vitals.blood_glucose": 328
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-06",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 36,
+   "symptom_onset": 15,
+   "eta_minutes": 18,
+   "vitals.blood_pressure": "172/71",
+   "vitals.pulse": 83,
+   "vitals.spo2": 87,
+   "vitals.blood_glucose": 277
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-07",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 73,
+   "symptom_onset": 20,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "123/84",
+   "vitals.pulse": 134,
+   "vitals.spo2": 88,
+   "vitals.blood_glucose": 223
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "Heart disease",
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-08",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 46,
+   "symptom_onset": 40,
+   "eta_minutes": 9,
+   "vitals.blood_pressure": "132/101",
+   "vitals.pulse": 142,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 132
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Kidney disease",
+    "Thyroid"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-09",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 25,
+   "symptom_onset": 25,
+   "eta_minutes": 19,
+   "vitals.blood_pressure": "170/83",
+   "vitals.pulse": 137,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 115
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "Painkiller (tablet or injection)"
+  ]
+ },
+ {
+  "id": "W-en-10",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 73,
+   "symptom_onset": 40,
+   "eta_minutes": 13,
+   "vitals.blood_pressure": "157/65",
+   "vitals.pulse": 103,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 162
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-11",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 64,
+   "symptom_onset": 10,
+   "eta_minutes": 11,
+   "vitals.blood_pressure": "135/102",
+   "vitals.pulse": 62,
+   "vitals.spo2": 89,
+   "vitals.blood_glucose": 216
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Thyroid"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-12",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 47,
+   "symptom_onset": 40,
+   "eta_minutes": 10,
+   "vitals.blood_pressure": "175/75",
+   "vitals.pulse": 90,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 222
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Nebuliser",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-13",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 84,
+   "symptom_onset": 15,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "170/109",
+   "vitals.pulse": 76,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 271
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "Previous stroke",
+    "Diabetes"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Splint"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": [
+   "Painkiller (tablet or injection)"
+  ]
+ },
+ {
+  "id": "W-en-14",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 73,
+   "symptom_onset": 25,
+   "eta_minutes": 13,
+   "vitals.blood_pressure": "151/110",
+   "vitals.pulse": 127,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 178
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Neck collar"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-15",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 60,
+   "symptom_onset": 40,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "129/78",
+   "vitals.pulse": 74,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 291
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "High BP"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "Wakes only to a pinch"
+   ],
+   "interventions": [
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-16",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "seizure",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 34,
+   "symptom_onset": 25,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "179/73",
+   "vitals.pulse": 137,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 167
+  },
+  "lists": {
+   "chief_complaint": [
+    "Seizure"
+   ],
+   "symptoms": [
+    "Seizure"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Oxygen"
+  ]
+ },
+ {
+  "id": "W-en-17",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "abdomen",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 40,
+   "symptom_onset": 30,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "134/61",
+   "vitals.pulse": 87,
+   "vitals.spo2": 90,
+   "vitals.blood_glucose": 165
+  },
+  "lists": {
+   "chief_complaint": [
+    "Abdominal pain"
+   ],
+   "symptoms": [
+    "Abdominal pain",
+    "Vomiting"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Painkiller (tablet or injection)",
+    "IV fluids"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-18",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "overdose",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 47,
+   "symptom_onset": 30,
+   "eta_minutes": 5,
+   "vitals.blood_pressure": "157/56",
+   "vitals.pulse": 144,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 227
+  },
+  "lists": {
+   "chief_complaint": [
+    "Poisoning or overdose"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "Sulfa"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "IV fluids",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-19",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "burns",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 36,
+   "symptom_onset": 45,
+   "eta_minutes": 16,
+   "vitals.blood_pressure": "184/110",
+   "vitals.pulse": 117,
+   "vitals.spo2": 99,
+   "vitals.blood_glucose": 158
+  },
+  "lists": {
+   "chief_complaint": [
+    "Burns"
+   ],
+   "symptoms": [],
+   "medical_history": [
+    "Epilepsy",
+    "Previous stroke"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Alert and talking"
+   ],
+   "interventions": [
+    "Bandage"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-20",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "faint",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 37,
+   "symptom_onset": 30,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "155/82",
+   "vitals.pulse": 85,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 137
+  },
+  "lists": {
+   "chief_complaint": [
+    "Unconscious or fainted"
+   ],
+   "symptoms": [
+    "Dizzy or fainting"
+   ],
+   "medical_history": [
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "No response at all"
+   ],
+   "interventions": [
+    "Glucose or dextrose",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": [],
+   "chief_complaint": [
+    "Low or high sugar"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-21",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "chest",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 59,
+   "symptom_onset": 15,
+   "eta_minutes": 12,
+   "vitals.blood_pressure": "144/108",
+   "vitals.pulse": 97,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 168
+  },
+  "lists": {
+   "chief_complaint": [
+    "Chest pain"
+   ],
+   "symptoms": [
+    "Chest pain",
+    "Sweating"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Aspirin",
+    "Oxygen",
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-22",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "breath",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 48,
+   "symptom_onset": 15,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "115/57",
+   "vitals.pulse": 103,
+   "vitals.spo2": 91,
+   "vitals.blood_glucose": 289
+  },
+  "lists": {
+   "chief_complaint": [
+    "Breathing difficulty"
+   ],
+   "symptoms": [
+    "Breathing difficulty",
+    "Cough"
+   ],
+   "medical_history": [
+    "Asthma",
+    "Epilepsy"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "Nebuliser",
+    "Oxygen"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-23",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "fall",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 21,
+   "symptom_onset": 40,
+   "eta_minutes": 17,
+   "vitals.blood_pressure": "98/67",
+   "vitals.pulse": 145,
+   "vitals.spo2": 98,
+   "vitals.blood_glucose": 288
+  },
+  "lists": {
+   "chief_complaint": [
+    "Fall"
+   ],
+   "symptoms": [
+    "Broken bone"
+   ],
+   "medical_history": [
+    "None known"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "Splint"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-24",
+  "language": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "case": "road",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 40,
+   "symptom_onset": 40,
+   "eta_minutes": 8,
+   "vitals.blood_pressure": "177/68",
+   "vitals.pulse": 137,
+   "vitals.spo2": 86,
+   "vitals.blood_glucose": 147
+  },
+  "lists": {
+   "chief_complaint": [
+    "Road accident"
+   ],
+   "symptoms": [
+    "Bleeding"
+   ],
+   "medical_history": [
+    "Diabetes"
+   ],
+   "allergies": [
+    "None known"
+   ],
+   "vitals.consciousness": [
+    "Drowsy, wakes to voice"
+   ],
+   "interventions": [
+    "IV line",
+    "Bandage",
+    "Neck collar"
+   ]
+  },
+  "also": {
+   "symptoms": [
+    "Pain"
+   ]
+  },
+  "not_given": []
+ },
+ {
+  "id": "W-en-25",
+  "language": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "case": "stroke",
+  "source": "written by Claude, AI voice",
+  "numbers": {
+   "patient.age": 71,
+   "symptom_onset": 25,
+   "eta_minutes": 6,
+   "vitals.blood_pressure": "102/58",
+   "vitals.pulse": 73,
+   "vitals.spo2": 93,
+   "vitals.blood_glucose": 295
+  },
+  "lists": {
+   "chief_complaint": [
+    "Stroke signs"
+   ],
+   "symptoms": [
+    "Weakness on one side",
+    "Slurred speech"
+   ],
+   "medical_history": [
+    "Kidney disease"
+   ],
+   "allergies": [
+    "Penicillin"
+   ],
+   "vitals.consciousness": [
+    "Confused"
+   ],
+   "interventions": [
+    "IV line"
+   ]
+  },
+  "also": {
+   "symptoms": []
+  },
+  "not_given": [
+   "Oxygen"
+  ]
+ }
+]

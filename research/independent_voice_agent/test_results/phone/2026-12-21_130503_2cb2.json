@@ -1,0 +1,185 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1413,
+  "offline": false,
+  "startedAt": 59651.63000000268,
+  "stoppedAt": 109343.96499999613,
+  "audio_sec": 49.3,
+  "firstAfterStopMs": 4227,
+  "firstWorkMs": 30687,
+  "first": "ஹெல்லோ எமெர்ஜென்சி அம்புலன்ஸ் ல இருந்து பேசுறோம் முப்பத்தி ஏழு வயசு பெண் படின்ட் கூட்டிட்டு வர்றோம் பத்து நிமிஷம் முன்னாடி பிரக்னல லேபர் பெயிண்ட் வந்துருக்கு அலர்ஜி எதுவும் இல்ல முழிச்சிட்டு தான் இருக்காங்க பேசுகிறாங்க எஸ்பிஓ டூ வந்து நைன்ட்டி ஃபோர் பர்சன்ட் ஃபல்ஸ் நூ தொ நூற்றி பதினஞ்சு சாரி நூற்றி அஞ்சு சுகர் நூற்றி முப்பத்தஞ்சு ப்பொண்ணூத்தி ஒன்பது பி எழுபத்தி ஆறு ஸ்ப்ளிண்ட் போட்டிருக்கோம் ஆக்ஸிஜன் போட ட்ரை பண்ணும் ஆனால் முடியலை இன்னும் பத்து நிமிஷத்தில் வந்துடுவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        37
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        10
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_pressure": {
+      "options": [
+        "99/76"
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [
+        94
+      ],
+      "note": "Heard in only one of two listens. Please check.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [
+        135
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Pregnancy"
+      ]
+    },
+    "symptoms": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": []
+    },
+    "allergies": {
+      "options": [
+        "none"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "None known"
+      ]
+    },
+    "vitals.consciousness": {
+      "options": [
+        "awake"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Alert and talking"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Oxygen",
+        "Splint"
+      ]
+    }
+  },
+  "notes": [
+    "The number 115 was spoken but is not used in any field. Please check.",
+    "The number 105 was spoken but is not used in any field. Please check."
+  ],
+  "second": "ஹெல்லோ எமெர்ஜென்சி அம்புலான்ஸ் ல இருந்து பேசுறோம் முப்பத்தி ஏழு வயசு பெண் படின்ட் கூட்டிட்டு வர்றோம் பத்து நிமிஷம் முன்னாடி ப்ரெக்னான்ட் ல லபர் பெயின் வந்திருக்கு அலர்ஜி எதுவும் இல்லை முழிச்சுட்டுதான் இருக்காங்க பேசுறாங்க ஸ்போ டூ வந்து நீநேடி போர் பெர்சென்ட் புல்ஸ் தொ நூற்றி பதினஞ்சு சாரி நூற்றி அஞ்சு சுகர் நூற்றி முப்பத்தஞ்சு பிபி தொண்ணூற்றி ஒம்பது பை எழுபத்தி ஆறு ஸ்ப்ளிண்ட் போட்டிருக்கோம் ஆக்சிஜன் போட ட்ரை பண்ணும் ஆனால் முடியலை",
+  "secondMs": 31512,
+  "decided": {
+    "patient.age": [
+      37
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      10
+    ],
+    "eta_minutes": [
+      10
+    ],
+    "chief_complaint": [
+      "Pregnancy"
+    ],
+    "symptoms": [],
+    "medical_history": [],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_pressure": [
+      "99/76"
+    ],
+    "vitals.pulse": [
+      105
+    ],
+    "vitals.respiratory_rate": [],
+    "vitals.spo2": [
+      94
+    ],
+    "vitals.blood_glucose": [
+      135
+    ],
+    "vitals.temperature": [],
+    "vitals.gcs": [],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "interventions": [
+      "Splint"
+    ]
+  }
+}

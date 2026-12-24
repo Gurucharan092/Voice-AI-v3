@@ -1,0 +1,598 @@
+{
+  "file_name": "GH_TEST_002.m4a",
+  "text": "पेशन्ट एक मैंला है, उमर पच्छाज साल, सास लेहे में बहुत तक्लीप है, ये चालिसु। मिनेद पेले शुरूवा इंको आस्मा है किसी दवाई से अलर्जी नहीं है पेशुंट खोश में है दिती ऐखेसोgan ख़ालिस भई आसी हैं ख़ालिस एकसो पांच सास ने ख़ास की गती पचीस शुबर एकसो पचास नेबलोईज़ दे दिया है, अवक्सीजन लगाया है, अवक्सीजन पर एस पिवो तु बनावे परसंट. भाँ तेरा मिनेट में पाँन जाएंगे",
+  "language": "hi",
+  "language_probability": 1.0,
+  "language_requested": "hi",
+  "segments": [
+    {
+      "start": 0.89,
+      "end": 9.29,
+      "text": "पेशन्ट एक मैंला है, उमर पच्छाज साल, सास लेहे में बहुत तक्लीप है, ये चालिसु।",
+      "avg_logprob": -0.525,
+      "no_speech_prob": 0.062,
+      "compression_ratio": 1.5,
+      "words": [
+        {
+          "text": "पेशन्ट",
+          "start": 0.89,
+          "end": 1.57,
+          "probability": 0.597
+        },
+        {
+          "text": "एक",
+          "start": 1.57,
+          "end": 1.73,
+          "probability": 0.489
+        },
+        {
+          "text": "मैंला",
+          "start": 1.73,
+          "end": 2.19,
+          "probability": 0.621
+        },
+        {
+          "text": "है,",
+          "start": 2.19,
+          "end": 2.53,
+          "probability": 0.885
+        },
+        {
+          "text": "उमर",
+          "start": 3.31,
+          "end": 3.81,
+          "probability": 0.81
+        },
+        {
+          "text": "पच्छाज",
+          "start": 3.81,
+          "end": 4.73,
+          "probability": 0.55
+        },
+        {
+          "text": "साल,",
+          "start": 4.73,
+          "end": 5.53,
+          "probability": 0.722
+        },
+        {
+          "text": "सास",
+          "start": 5.53,
+          "end": 6.23,
+          "probability": 0.781
+        },
+        {
+          "text": "लेहे",
+          "start": 6.23,
+          "end": 6.47,
+          "probability": 0.66
+        },
+        {
+          "text": "में",
+          "start": 6.47,
+          "end": 6.69,
+          "probability": 0.915
+        },
+        {
+          "text": "बहुत",
+          "start": 6.69,
+          "end": 6.99,
+          "probability": 0.814
+        },
+        {
+          "text": "तक्लीप",
+          "start": 6.99,
+          "end": 7.47,
+          "probability": 0.633
+        },
+        {
+          "text": "है,",
+          "start": 7.47,
+          "end": 7.67,
+          "probability": 0.942
+        },
+        {
+          "text": "ये",
+          "start": 8.23,
+          "end": 8.49,
+          "probability": 0.918
+        },
+        {
+          "text": "चालिसु।",
+          "start": 8.49,
+          "end": 9.29,
+          "probability": 0.626
+        }
+      ]
+    },
+    {
+      "start": 10.17,
+      "end": 13.65,
+      "text": "मिनेद पेले शुरूवा इंको आस्मा है",
+      "avg_logprob": -0.503,
+      "no_speech_prob": 0.375,
+      "compression_ratio": 1.69,
+      "words": [
+        {
+          "text": "मिनेद",
+          "start": 10.17,
+          "end": 10.77,
+          "probability": 0.456
+        },
+        {
+          "text": "पेले",
+          "start": 10.77,
+          "end": 11.23,
+          "probability": 0.835
+        },
+        {
+          "text": "शुरूवा",
+          "start": 11.23,
+          "end": 12.05,
+          "probability": 0.788
+        },
+        {
+          "text": "इंको",
+          "start": 12.05,
+          "end": 12.75,
+          "probability": 0.677
+        },
+        {
+          "text": "आस्मा",
+          "start": 12.75,
+          "end": 13.33,
+          "probability": 0.839
+        },
+        {
+          "text": "है",
+          "start": 13.33,
+          "end": 13.65,
+          "probability": 0.941
+        }
+      ]
+    },
+    {
+      "start": 13.65,
+      "end": 16.35,
+      "text": "किसी दवाई से अलर्जी नहीं है",
+      "avg_logprob": -0.503,
+      "no_speech_prob": 0.375,
+      "compression_ratio": 1.69,
+      "words": [
+        {
+          "text": "किसी",
+          "start": 13.65,
+          "end": 14.49,
+          "probability": 0.791
+        },
+        {
+          "text": "दवाई",
+          "start": 14.49,
+          "end": 15.09,
+          "probability": 0.734
+        },
+        {
+          "text": "से",
+          "start": 15.09,
+          "end": 15.39,
+          "probability": 0.91
+        },
+        {
+          "text": "अलर्जी",
+          "start": 15.39,
+          "end": 15.83,
+          "probability": 0.693
+        },
+        {
+          "text": "नहीं",
+          "start": 15.83,
+          "end": 16.15,
+          "probability": 0.883
+        },
+        {
+          "text": "है",
+          "start": 16.15,
+          "end": 16.35,
+          "probability": 0.966
+        }
+      ]
+    },
+    {
+      "start": 16.35,
+      "end": 18.61,
+      "text": "पेशुंट खोश में है",
+      "avg_logprob": -0.503,
+      "no_speech_prob": 0.375,
+      "compression_ratio": 1.69,
+      "words": [
+        {
+          "text": "पेशुंट",
+          "start": 16.35,
+          "end": 17.29,
+          "probability": 0.65
+        },
+        {
+          "text": "खोश",
+          "start": 17.29,
+          "end": 17.85,
+          "probability": 0.652
+        },
+        {
+          "text": "में",
+          "start": 17.85,
+          "end": 18.21,
+          "probability": 0.788
+        },
+        {
+          "text": "है",
+          "start": 18.21,
+          "end": 18.61,
+          "probability": 0.97
+        }
+      ]
+    },
+    {
+      "start": 18.61,
+      "end": 20.87,
+      "text": "दिती ऐखेसोgan",
+      "avg_logprob": -1.934,
+      "no_speech_prob": 0.595,
+      "compression_ratio": 0.74,
+      "words": [
+        {
+          "text": "दिती",
+          "start": 18.61,
+          "end": 19.75,
+          "probability": 0.264
+        },
+        {
+          "text": "ऐखेसोgan",
+          "start": 19.75,
+          "end": 20.87,
+          "probability": 0.354
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 23.08,
+      "text": "ख़ालिस भई आसी हैं",
+      "avg_logprob": -0.543,
+      "no_speech_prob": 0.431,
+      "compression_ratio": 1.55,
+      "words": [
+        {
+          "text": "ख़ालिस",
+          "start": 21.08,
+          "end": 21.84,
+          "probability": 0.363
+        },
+        {
+          "text": "भई",
+          "start": 21.84,
+          "end": 22.2,
+          "probability": 0.614
+        },
+        {
+          "text": "आसी",
+          "start": 22.2,
+          "end": 22.78,
+          "probability": 0.694
+        },
+        {
+          "text": "हैं",
+          "start": 22.78,
+          "end": 23.36,
+          "probability": 0.868
+        }
+      ]
+    },
+    {
+      "start": 23.98,
+      "end": 25.68,
+      "text": "ख़ालिस एकसो पांच",
+      "avg_logprob": -0.543,
+      "no_speech_prob": 0.431,
+      "compression_ratio": 1.55,
+      "words": [
+        {
+          "text": "ख़ालिस",
+          "start": 23.98,
+          "end": 24.6,
+          "probability": 0.635
+        },
+        {
+          "text": "एकसो",
+          "start": 24.6,
+          "end": 25.1,
+          "probability": 0.583
+        },
+        {
+          "text": "पांच",
+          "start": 25.1,
+          "end": 25.68,
+          "probability": 0.683
+        }
+      ]
+    },
+    {
+      "start": 25.68,
+      "end": 28.32,
+      "text": "सास ने ख़ास की गती",
+      "avg_logprob": -0.543,
+      "no_speech_prob": 0.431,
+      "compression_ratio": 1.55,
+      "words": [
+        {
+          "text": "सास",
+          "start": 25.68,
+          "end": 26.66,
+          "probability": 0.64
+        },
+        {
+          "text": "ने",
+          "start": 26.66,
+          "end": 26.86,
+          "probability": 0.588
+        },
+        {
+          "text": "ख़ास",
+          "start": 26.86,
+          "end": 27.46,
+          "probability": 0.794
+        },
+        {
+          "text": "की",
+          "start": 27.46,
+          "end": 27.74,
+          "probability": 0.824
+        },
+        {
+          "text": "गती",
+          "start": 27.74,
+          "end": 28.32,
+          "probability": 0.771
+        }
+      ]
+    },
+    {
+      "start": 29.08,
+      "end": 29.9,
+      "text": "पचीस",
+      "avg_logprob": -0.543,
+      "no_speech_prob": 0.431,
+      "compression_ratio": 1.55,
+      "words": [
+        {
+          "text": "पचीस",
+          "start": 29.08,
+          "end": 29.9,
+          "probability": 0.761
+        }
+      ]
+    },
+    {
+      "start": 35.1,
+      "end": 45.9,
+      "text": "शुबर एकसो पचास नेबलोईज़ दे दिया है, अवक्सीजन लगाया है, अवक्सीजन पर एस पिवो तु बनावे परसंट.",
+      "avg_logprob": -0.379,
+      "no_speech_prob": 0.107,
+      "compression_ratio": 1.72,
+      "words": [
+        {
+          "text": "शुबर",
+          "start": 35.1,
+          "end": 35.58,
+          "probability": 0.607
+        },
+        {
+          "text": "एकसो",
+          "start": 35.58,
+          "end": 36.22,
+          "probability": 0.597
+        },
+        {
+          "text": "पचास",
+          "start": 36.22,
+          "end": 36.94,
+          "probability": 0.864
+        },
+        {
+          "text": "नेबलोईज़",
+          "start": 36.94,
+          "end": 37.88,
+          "probability": 0.669
+        },
+        {
+          "text": "दे",
+          "start": 37.88,
+          "end": 38.14,
+          "probability": 0.734
+        },
+        {
+          "text": "दिया",
+          "start": 38.14,
+          "end": 38.52,
+          "probability": 0.825
+        },
+        {
+          "text": "है,",
+          "start": 38.52,
+          "end": 38.8,
+          "probability": 0.855
+        },
+        {
+          "text": "अवक्सीजन",
+          "start": 39.22,
+          "end": 39.84,
+          "probability": 0.641
+        },
+        {
+          "text": "लगाया",
+          "start": 39.84,
+          "end": 40.48,
+          "probability": 0.921
+        },
+        {
+          "text": "है,",
+          "start": 40.48,
+          "end": 40.8,
+          "probability": 0.966
+        },
+        {
+          "text": "अवक्सीजन",
+          "start": 41.16,
+          "end": 41.82,
+          "probability": 0.932
+        },
+        {
+          "text": "पर",
+          "start": 41.82,
+          "end": 42.46,
+          "probability": 0.788
+        },
+        {
+          "text": "एस",
+          "start": 42.46,
+          "end": 42.9,
+          "probability": 0.488
+        },
+        {
+          "text": "पिवो",
+          "start": 42.9,
+          "end": 43.32,
+          "probability": 0.607
+        },
+        {
+          "text": "तु",
+          "start": 43.32,
+          "end": 43.76,
+          "probability": 0.78
+        },
+        {
+          "text": "बनावे",
+          "start": 43.76,
+          "end": 45.1,
+          "probability": 0.898
+        },
+        {
+          "text": "परसंट.",
+          "start": 45.1,
+          "end": 45.9,
+          "probability": 0.704
+        }
+      ]
+    },
+    {
+      "start": 47.9,
+      "end": 52.16,
+      "text": "भाँ तेरा मिनेट में पाँन जाएंगे",
+      "avg_logprob": -0.535,
+      "no_speech_prob": 0.036,
+      "compression_ratio": 1.19,
+      "words": [
+        {
+          "text": "भाँ",
+          "start": 47.9,
+          "end": 48.3,
+          "probability": 0.453
+        },
+        {
+          "text": "तेरा",
+          "start": 48.3,
+          "end": 50.18,
+          "probability": 0.64
+        },
+        {
+          "text": "मिनेट",
+          "start": 50.18,
+          "end": 50.7,
+          "probability": 0.686
+        },
+        {
+          "text": "में",
+          "start": 50.7,
+          "end": 51.34,
+          "probability": 0.739
+        },
+        {
+          "text": "पाँन",
+          "start": 51.34,
+          "end": 51.68,
+          "probability": 0.615
+        },
+        {
+          "text": "जाएंगे",
+          "start": 51.68,
+          "end": 52.16,
+          "probability": 0.794
+        }
+      ]
+    }
+  ],
+  "uncertain_words": [
+    {
+      "text": "एक",
+      "start": 1.57,
+      "end": 1.73,
+      "probability": 0.489
+    },
+    {
+      "text": "मिनेद",
+      "start": 10.17,
+      "end": 10.77,
+      "probability": 0.456
+    },
+    {
+      "text": "दिती",
+      "start": 18.61,
+      "end": 19.75,
+      "probability": 0.264
+    },
+    {
+      "text": "ऐखेसोgan",
+      "start": 19.75,
+      "end": 20.87,
+      "probability": 0.354
+    },
+    {
+      "text": "ख़ालिस",
+      "start": 21.08,
+      "end": 21.84,
+      "probability": 0.363
+    },
+    {
+      "text": "एस",
+      "start": 42.46,
+      "end": 42.9,
+      "probability": 0.488
+    },
+    {
+      "text": "भाँ",
+      "start": 47.9,
+      "end": 48.3,
+      "probability": 0.453
+    }
+  ],
+  "warnings": [],
+  "audio_duration_sec": 54.44,
+  "preprocess_ms": 145,
+  "asr_ms": 35432,
+  "real_time_factor": 0.65,
+  "model": "small",
+  "compute_type": "int8",
+  "device": "cpu",
+  "beam_size": 5,
+  "numbers": {
+    "correct": 5,
+    "total": 9,
+    "accuracy": 0.5556,
+    "missing": [
+      "40",
+      "50",
+      "92",
+      "140"
+    ],
+    "extra": []
+  }
+}

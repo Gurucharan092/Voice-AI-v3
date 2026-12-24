@@ -1,0 +1,250 @@
+{
+ "GH_TEST_001": {
+  "transcript": "Hello, emergency. This is the ambulance cream with a pre arrival handover. We are bringing in a 57-year-old man with severe chest pain. It started about 40 minutes ago While he was climbing the stairs at home, the pain is spreading to his left arm and jaw. He's sweating a lot He's a known diabetic with no known drug allergies. He's alert and talking to us. Blood pressure is 146 or 84, pulse is 106, respiratory rate is 22, SPO2 is 93% on room hair, blood glucose is 186, CCG is showing ST elevation, we are given him a 300 milligrams of aspirin, put in an IV line, we should reach you in about 9 minutes.",
+  "language": "en",
+  "shown": {
+   "patient.age": {
+    "value": 57,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "patient.sex": {
+    "value": "male",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.blood_pressure": {
+    "value": "146/84",
+    "status": "uncertain",
+    "alternatives": []
+   },
+   "vitals.pulse": {
+    "value": 106,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.respiratory_rate": {
+    "value": 22,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.spo2": {
+    "value": 93,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.blood_glucose": {
+    "value": 186,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "eta_minutes": {
+    "value": 9,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "symptom_onset": {
+    "value": "about 40 minutes ago",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "chief_complaint": {
+    "value": "chest pain",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.consciousness": {
+    "value": "alert",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "symptoms": {
+    "value": [
+     "chest pain",
+     "sweating",
+     "arm pain",
+     "jaw pain"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "medical_history": {
+    "value": [
+     "diabetic"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "allergies": {
+    "value": [
+     "none"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "interventions": {
+    "value": [
+     "aspirin 300mg",
+     "IV line"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   }
+  }
+ },
+ "GH_TEST_002": {
+  "transcript": "पेशन्ट एक मैंला है, उमर पच्च्च, पच्च्च साल सास लेई में बहुत तक्लिफ है। ये चालिस मिनित पेले शुरूवा, इंको आस्मा है, किसी दवाई से अलर्जी नहीं है। पेशन्ट खोश में है, दीपी एक सो चालिस भई आसी है। पल्स एक्सो पान्च शास की गती पचीस शुभर एक्सो पचास नेबलोईज़ दे दिया है अवक्सिजन लगाया है अवक्सिजन पर स्पीो तु बनावे पर्संट भुन तेरा मिनेट में पाँंच जाएंगे",
+  "language": "hi",
+  "shown": {
+   "vitals.blood_pressure": {
+    "value": "140/80",
+    "status": "uncertain",
+    "alternatives": []
+   },
+   "vitals.pulse": {
+    "value": 105,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.respiratory_rate": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     25
+    ]
+   },
+   "vitals.spo2": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     90
+    ]
+   },
+   "eta_minutes": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     13
+    ]
+   },
+   "symptom_onset": {
+    "value": "about 40 minutes ago",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "chief_complaint": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     "chest pain"
+    ]
+   },
+   "vitals.consciousness": {
+    "value": "alert",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "symptoms": {
+    "value": [
+     "shortness of breath"
+    ],
+    "status": "uncertain",
+    "alternatives": [
+     "chest pain"
+    ]
+   },
+   "medical_history": {
+    "value": [
+     "asthma"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "allergies": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": []
+   },
+   "interventions": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     "O2",
+     "Oxigen",
+     "Oxigen via mask",
+     "Oxigen via SpO2 monitor"
+    ]
+   }
+  }
+ },
+ "GH_TEST_005": {
+  "transcript": "கல்மாஹமுள்ள கணணியை அன்புடி பேசுகிறோம் ஒரு பேசினத் தாிருக்ககடுக் வேண்டும் 43 வயது குழந்தப் packing கூட்டிவ்டு வரோம் அவர்கள் தியாபணிற்க, நிங்ச்சிறுபட்டுட்டோம் சாப்டாமல்ிருக்காண், சாப்டாமல்ிருந்தா간 ஒரு 32 நிமிஷ்மா முன்பாடி ரூமாயர் ரூமாயர்லா பிள்ளிக்கும் 46தான் இருந்துச்சு ஐவி லைன் போட்டு டேக்ஷ்ட்ரோஸ் குடுத்துடோம் இன்னும் 16 நிமிஷத்தில் ஓஸ்பிட்டலுக்கு வந்துவோம்",
+  "language": "ta",
+  "shown": {
+   "patient.age": {
+    "value": 43,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.blood_pressure": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     "140/90"
+    ]
+   },
+   "eta_minutes": {
+    "value": 16,
+    "status": "extracted",
+    "alternatives": []
+   },
+   "symptom_onset": {
+    "value": null,
+    "status": "uncertain",
+    "alternatives": [
+     "ஆறு நிமிடம் முன்பு"
+    ]
+   },
+   "chief_complaint": {
+    "value": "தலைவலி",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "vitals.consciousness": {
+    "value": "விரும்பியாக விழித்து நின்றார்",
+    "status": "extracted",
+    "alternatives": []
+   },
+   "symptoms": {
+    "value": [
+     "தலைவலி",
+     "கண்ணீர்"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "medical_history": {
+    "value": [
+     "கூட்டிவ்வாய்ப்பால் அறுவை சிகிச்சை"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "allergies": {
+    "value": [
+     "பால்",
+     "மசாலா"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   },
+   "interventions": {
+    "value": [
+     "டேக்ஷ்ட்ரோஸ் குடுத்தல்"
+    ],
+    "status": "extracted",
+    "alternatives": []
+   }
+  }
+ }
+}

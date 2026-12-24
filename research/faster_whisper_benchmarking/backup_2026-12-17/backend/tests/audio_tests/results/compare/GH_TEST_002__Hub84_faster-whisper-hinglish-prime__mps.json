@@ -1,0 +1,711 @@
+{
+  "file_name": "GH_TEST_002.m4a",
+  "text": "Patient ek mahila hai, umr pachaas saal, saans lene mein bahut taakliph hai. Yah chaalis minute pahle shuroo hua. Inko aasma hai, kisi davai se aladi nahin hai. Patient ghosh mein hai, DP ek sau chaalis by assi hai. Patient ek mahila hai, umr pachaas saal, saans lene mein bahut taakliph hai. Yah chaalis minute pahle shuroo hua inko aasma hai, kisi davai se aladi nahin hai, patient hosh mein hai, DP ek sau chaalis by assi hai, pulse ek sau paanch, saans ki gati pachchis. Udhar ek sau pachaas nebulizer de diya hai, oxygen lagaaya hai, oxygen par SPO2 banae percent terah minute mein pahunch jaenge.",
+  "language": "en",
+  "language_probability": 1.0,
+  "language_requested": "en",
+  "segments": [
+    {
+      "start": 0.69,
+      "end": 0.81,
+      "text": "Patient ek mahila hai, umr pachaas saal, saans lene mein bahut taakliph hai. Yah chaalis minute pahle shuroo hua. Inko aasma hai, kisi davai se aladi nahin hai. Patient ghosh mein hai, DP ek sau chaalis by assi hai.",
+      "avg_logprob": -0.153,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.5,
+      "words": [
+        {
+          "text": "Patient",
+          "start": 0.69,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "ek",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "mahila",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.645
+        },
+        {
+          "text": "umr",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.997
+        },
+        {
+          "text": "pachaas",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.932
+        },
+        {
+          "text": "saal,",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "saans",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.949
+        },
+        {
+          "text": "lene",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.561
+        },
+        {
+          "text": "mein",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "bahut",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "taakliph",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.836
+        },
+        {
+          "text": "hai.",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.999
+        },
+        {
+          "text": "Yah",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.999
+        },
+        {
+          "text": "chaalis",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "minute",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "pahle",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "shuroo",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "hua.",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "Inko",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.999
+        },
+        {
+          "text": "aasma",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.904
+        },
+        {
+          "text": "hai,",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "kisi",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "davai",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "se",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "aladi",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.703
+        },
+        {
+          "text": "nahin",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "hai.",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "Patient",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.952
+        },
+        {
+          "text": "ghosh",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.742
+        },
+        {
+          "text": "mein",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.966
+        },
+        {
+          "text": "DP",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.742
+        },
+        {
+          "text": "ek",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "sau",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.999
+        },
+        {
+          "text": "chaalis",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 1.0
+        },
+        {
+          "text": "by",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.765
+        },
+        {
+          "text": "assi",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.999
+        },
+        {
+          "text": "hai.",
+          "start": 0.81,
+          "end": 0.81,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "start": 0.81,
+      "end": 2.73,
+      "text": "Patient ek mahila hai, umr pachaas saal, saans lene mein bahut taakliph hai. Yah chaalis minute pahle shuroo hua inko aasma hai, kisi davai se aladi nahin hai, patient hosh mein hai, DP ek sau chaalis by assi hai, pulse ek sau paanch, saans ki gati pachchis.",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.59,
+      "words": [
+        {
+          "text": "Patient",
+          "start": 0.81,
+          "end": 1.45,
+          "probability": 1.0
+        },
+        {
+          "text": "ek",
+          "start": 1.45,
+          "end": 1.73,
+          "probability": 1.0
+        },
+        {
+          "text": "mahila",
+          "start": 1.73,
+          "end": 2.13,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 2.13,
+          "end": 2.67,
+          "probability": 0.688
+        },
+        {
+          "text": "umr",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.997
+        },
+        {
+          "text": "pachaas",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.909
+        },
+        {
+          "text": "saal,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "saans",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.957
+        },
+        {
+          "text": "lene",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.567
+        },
+        {
+          "text": "mein",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "bahut",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "taakliph",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.815
+        },
+        {
+          "text": "hai.",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.998
+        },
+        {
+          "text": "Yah",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.999
+        },
+        {
+          "text": "chaalis",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "minute",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "pahle",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "shuroo",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "hua",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "inko",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.794
+        },
+        {
+          "text": "aasma",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.861
+        },
+        {
+          "text": "hai,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "kisi",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "davai",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "se",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "aladi",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.805
+        },
+        {
+          "text": "nahin",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "patient",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "hosh",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.918
+        },
+        {
+          "text": "mein",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.982
+        },
+        {
+          "text": "DP",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.573
+        },
+        {
+          "text": "ek",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "sau",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.999
+        },
+        {
+          "text": "chaalis",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "by",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.849
+        },
+        {
+          "text": "assi",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.999
+        },
+        {
+          "text": "hai,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.995
+        },
+        {
+          "text": "pulse",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.972
+        },
+        {
+          "text": "ek",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "sau",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "paanch,",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        },
+        {
+          "text": "saans",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.988
+        },
+        {
+          "text": "ki",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.943
+        },
+        {
+          "text": "gati",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 0.999
+        },
+        {
+          "text": "pachchis.",
+          "start": 2.73,
+          "end": 2.73,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "start": 35.29,
+      "end": 48.91,
+      "text": "Udhar ek sau pachaas nebulizer de diya hai, oxygen lagaaya hai, oxygen par SPO2 banae percent terah minute mein pahunch jaenge.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.0,
+      "compression_ratio": 1.22,
+      "words": [
+        {
+          "text": "Udhar",
+          "start": 35.29,
+          "end": 35.63,
+          "probability": 0.813
+        },
+        {
+          "text": "ek",
+          "start": 35.63,
+          "end": 36.01,
+          "probability": 1.0
+        },
+        {
+          "text": "sau",
+          "start": 36.01,
+          "end": 36.35,
+          "probability": 1.0
+        },
+        {
+          "text": "pachaas",
+          "start": 36.35,
+          "end": 37.01,
+          "probability": 1.0
+        },
+        {
+          "text": "nebulizer",
+          "start": 37.01,
+          "end": 37.87,
+          "probability": 0.78
+        },
+        {
+          "text": "de",
+          "start": 37.87,
+          "end": 38.17,
+          "probability": 1.0
+        },
+        {
+          "text": "diya",
+          "start": 38.17,
+          "end": 38.49,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 38.49,
+          "end": 38.93,
+          "probability": 0.953
+        },
+        {
+          "text": "oxygen",
+          "start": 39.13,
+          "end": 39.81,
+          "probability": 0.971
+        },
+        {
+          "text": "lagaaya",
+          "start": 39.81,
+          "end": 40.43,
+          "probability": 1.0
+        },
+        {
+          "text": "hai,",
+          "start": 40.43,
+          "end": 41.11,
+          "probability": 1.0
+        },
+        {
+          "text": "oxygen",
+          "start": 41.13,
+          "end": 41.73,
+          "probability": 0.854
+        },
+        {
+          "text": "par",
+          "start": 41.73,
+          "end": 42.23,
+          "probability": 0.999
+        },
+        {
+          "text": "SPO2",
+          "start": 42.23,
+          "end": 44.47,
+          "probability": 0.699
+        },
+        {
+          "text": "banae",
+          "start": 44.47,
+          "end": 45.11,
+          "probability": 0.713
+        },
+        {
+          "text": "percent",
+          "start": 45.11,
+          "end": 46.43,
+          "probability": 0.971
+        },
+        {
+          "text": "terah",
+          "start": 47.71,
+          "end": 48.59,
+          "probability": 0.866
+        },
+        {
+          "text": "minute",
+          "start": 48.59,
+          "end": 48.85,
+          "probability": 1.0
+        },
+        {
+          "text": "mein",
+          "start": 48.85,
+          "end": 48.85,
+          "probability": 1.0
+        },
+        {
+          "text": "pahunch",
+          "start": 48.85,
+          "end": 48.87,
+          "probability": 0.998
+        },
+        {
+          "text": "jaenge.",
+          "start": 48.87,
+          "end": 48.91,
+          "probability": 1.0
+        }
+      ]
+    }
+  ],
+  "uncertain_words": [],
+  "warnings": [
+    "Speech between 10 s and 14 s was not written down. Please check the recording.",
+    "Speech between 14 s and 19 s was not written down. Please check the recording.",
+    "Speech between 26 s and 28 s was not written down. Please check the recording.",
+    "Speech between 50 s and 52 s was not written down. Please check the recording."
+  ],
+  "audio_duration_sec": 54.44,
+  "preprocess_ms": 122,
+  "asr_ms": 23765,
+  "real_time_factor": 0.44,
+  "model": "Hub84/faster-whisper-hinglish-prime",
+  "compute_type": "float16",
+  "device": "mps",
+  "beam_size": 5,
+  "numbers": {
+    "correct": 7,
+    "total": 9,
+    "accuracy": 0.7778,
+    "missing": [
+      "25",
+      "92"
+    ],
+    "extra": [
+      "40",
+      "50",
+      "80",
+      "140"
+    ]
+  }
+}

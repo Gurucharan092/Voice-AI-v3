@@ -1,0 +1,10 @@
+IndicConformer Tamil (indicconformer_stt_ta_hybrid_rnnt_large)
+Made by AI4Bharat, Indian Institute of Technology Madras.
+https://github.com/AI4Bharat/IndicConformerASR
+Released under the MIT licence (LICENSE in this folder, as AI4Bharat publishes it).
+
+Built with NVIDIA NeMo (Apache-2.0), https://github.com/NVIDIA/NeMo, whose Conformer
+and hybrid RNNT-CTC model code the checkpoint was trained and exported with.
+
+Exported to ONNX (encoder, decoder, joiner, 8-bit encoder matrix products) by Astro Cut.
+The weights are AI4Bharat's; Astro changed only their file format and numeric precision.

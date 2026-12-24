@@ -1,0 +1,244 @@
+ta            208 details | filled right  68.8% | asked  29.3% | part missing   2 | missed   1 | WRONG without a question   1
+ta numbers    119 details | filled right  80.7% | asked  17.6% | part missing   0 | missed   1 | WRONG without a question   1
+ta lists       89 details | filled right  52.8% | asked  44.9% | part missing   2 | missed   0 | WRONG without a question   0
+hi            158 details | filled right  60.1% | asked  36.1% | part missing   2 | missed   3 | WRONG without a question   1
+hi numbers     93 details | filled right  54.8% | asked  41.9% | part missing   0 | missed   2 | WRONG without a question   1
+hi lists       65 details | filled right  67.7% | asked  27.7% | part missing   2 | missed   1 | WRONG without a question   0
+te             90 details | filled right  64.4% | asked  34.4% | part missing   0 | missed   0 | WRONG without a question   1
+te numbers     55 details | filled right  70.9% | asked  27.3% | part missing   0 | missed   0 | WRONG without a question   1
+te lists       35 details | filled right  54.3% | asked  45.7% | part missing   0 | missed   0 | WRONG without a question   0
+en             98 details | filled right  69.4% | asked  29.6% | part missing   1 | missed   0 | WRONG without a question   0
+en numbers     55 details | filled right  78.2% | asked  21.8% | part missing   0 | missed   0 | WRONG without a question   0
+en lists       43 details | filled right  58.1% | asked  39.5% | part missing   1 | missed   0 | WRONG without a question   0
+ALL           554 details | filled right  65.7% | WRONG without a question 3
+
+ta free_1_asthma: vitals.pulse 125 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+ta free_1_asthma: chief_complaint ['Breathing difficulty'] -> asked {'filled': None, 'suggested': ['Breathing difficulty'], 'ask': True}
+ta free_2_abdomen: vitals.blood_glucose 170 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+ta free_2_abdomen: chief_complaint ['Abdominal pain'] -> asked {'filled': None, 'suggested': ['Abdominal pain'], 'ask': True}
+ta free_2_abdomen: symptoms ['Vomiting', 'Abdominal pain'] -> asked {'filled': None, 'suggested': ['Vomiting', 'Abdominal pain', 'Pain'], 'ask': True}
+ta free_2_abdomen: vitals.consciousness ['Alert and talking'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+ta free_2_abdomen: interventions ['IV line', 'Painkiller (tablet or injection)'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+ta GH_TEST_014 car: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+ta GH_TEST_012 stroke: chief_complaint ['Stroke signs'] -> asked {'filled': None, 'suggested': ['Stroke signs'], 'ask': True}
+ta GH_TEST_012 stroke: symptoms ['Weakness on one side', 'Slurred speech'] -> asked {'filled': None, 'suggested': ['Slurred speech', 'Weakness on one side'], 'ask': True}
+ta GH_TEST_012 stroke: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+ta GH_TEST_013 bee: vitals.blood_pressure 94/58 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+ta GH_TEST_013 bee: eta_minutes 9 -> WRONG ['30'] 
+ta GH_TEST_013 bee: chief_complaint ['Allergic reaction'] -> asked {'filled': None, 'suggested': ['Breathing difficulty'], 'ask': True}
+ta GH_TEST_013 bee: symptoms ['Swelling', 'Breathing difficulty'] -> asked {'filled': None, 'suggested': ['Breathing difficulty', 'Swelling'], 'ask': True}
+ta GH_TEST_013 bee: allergies ['Penicillin'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+ta GH_TEST_005 sugar: vitals.blood_pressure 104/86 -> asked ['104/86'] Heard in only one of two listens. Please check.
+ta GH_TEST_005 sugar: vitals.blood_glucose 46 -> asked ['46'] Unusual value. Please check it was heard right.
+ta GH_TEST_005 sugar: chief_complaint ['Low or high sugar'] -> asked {'filled': None, 'suggested': ['Unconscious or fainted'], 'ask': True}
+ta GH_TEST_005 sugar: symptoms ['Sweating', 'Dizzy or fainting'] -> filled, part missing {'filled': ['Sweating'], 'suggested': ['Sweating'], 'ask': False}
+ta GH_TEST_005 sugar: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Confused'], 'ask': True}
+ta GH_TEST_006 bike: symptoms ['Broken bone', 'Pain'] -> asked {'filled': None, 'suggested': ['Broken bone', 'Pain'], 'ask': True}
+ta GH_TEST_006 bike: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+ta GH_TEST_006 bike: allergies ['None known'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+ta GH_TEST_006 bike: interventions ['Painkiller (tablet or injection)', 'Splint'] -> filled, part missing {'filled': ['Splint'], 'suggested': ['Splint'], 'ask': False}
+ta GH_TEST_010 fall: vitals.blood_pressure 160/95 -> asked ['160/95', '116/95'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+ta GH_TEST_010 fall: vitals.pulse 108 -> asked ['108', '102'] Heard in different ways. Choose the right one.
+ta GH_TEST_010 fall: vitals.blood_glucose 210 -> asked ['210'] Heard in only one of two listens. Please check.
+ta GH_TEST_010 fall: allergies ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+ta GH_TEST_010 fall: vitals.consciousness ['Alert and talking'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+hi GH_TEST_002 asthma: patient.age 50 -> asked ['50'] Heard in only one of two listens. Please check.
+hi GH_TEST_002 asthma: symptom_onset 40 -> asked ['40'] Heard in only one of two listens. Please check.
+hi GH_TEST_002 asthma: vitals.blood_pressure 140/80 -> asked ['140/80'] Heard in only one of two listens. Please check.
+hi GH_TEST_002 asthma: vitals.pulse 105 -> asked ['105'] Heard in only one of two listens. Please check.
+hi GH_TEST_002 asthma: vitals.respiratory_rate 25 -> asked ['25'] Heard in only one of two listens. Please check.
+hi GH_TEST_002 asthma: vitals.spo2 92 -> asked ['92'] Heard as "बनावे", which may mean 92. Please confirm.
+hi GH_TEST_002 asthma: vitals.blood_glucose 150 -> asked ['150'] Heard in only one of two listens. Please check.
+hi GH_TEST_011 fall: vitals.blood_pressure 160/95 -> asked (type it) ['107/95'] Unusual value. Please check it was heard right.
+hi GH_TEST_011 fall: vitals.pulse 98 -> asked ['98', '92'] Heard as "बनावे ... 98", which may mean 98 or 92. Please confirm.
+hi GH_TEST_011 fall: vitals.consciousness ['Alert and talking'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+hi HI-1 fits: patient.age 28 -> WRONG ['88'] 
+hi HI-1 fits: vitals.blood_pressure 135/85 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+hi HI-1 fits: vitals.spo2 94 -> asked ['94'] Heard as "चरानवे", which may mean 94. Please confirm.
+hi HI-1 fits: eta_minutes 10 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+hi HI-1 fits: chief_complaint ['Seizure'] -> asked {'filled': None, 'suggested': ['Seizure'], 'ask': True}
+hi HI-1 fits: medical_history ['Epilepsy'] -> missed {'filled': None, 'suggested': [], 'ask': False}
+hi HI-1 fits: allergies ['None known'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+hi HI-1 fits: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+hi HI-1 fits: interventions [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-2 burns: symptom_onset 25 -> asked ['25'] Heard as "पच्चाईस", which may mean 25. Please confirm.
+hi HI-2 burns: vitals.blood_pressure 128/80 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+hi HI-2 burns: vitals.pulse 108 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+hi HI-2 burns: vitals.spo2 98 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+hi HI-2 burns: vitals.blood_glucose 130 -> missed [] 
+hi HI-2 burns: chief_complaint ['Burns'] -> asked {'filled': None, 'suggested': ['Burns'], 'ask': True}
+hi HI-2 burns: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-2 burns: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-2 burns: vitals.consciousness [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-3 overdose: vitals.blood_pressure 95/60 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+hi HI-3 overdose: vitals.pulse 62 -> asked ['62'] Heard in only one of two listens. Please check.
+hi HI-3 overdose: vitals.blood_glucose 88 -> asked ['88'] Heard as "अतासी", which may mean 88. Please confirm.
+hi HI-3 overdose: eta_minutes 8 -> asked ['8'] Heard in only one of two listens. Please check.
+hi HI-3 overdose: chief_complaint ['Poisoning or overdose'] -> asked {'filled': None, 'suggested': ['Poisoning or overdose'], 'ask': True}
+hi HI-3 overdose: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-3 overdose: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+hi HI-3 overdose: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-3 overdose: vitals.consciousness ['No response at all'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+hi HI-4 blood vomit: vitals.spo2 95 -> asked ['95'] Heard in only one of two listens. Please check.
+hi HI-4 blood vomit: vitals.blood_glucose 140 -> asked ['140'] Heard in only one of two listens. Please check.
+hi HI-4 blood vomit: chief_complaint ['Bleeding'] -> asked {'filled': None, 'suggested': ['Vomiting'], 'ask': True}
+hi HI-4 blood vomit: symptoms ['Vomiting', 'Bleeding', 'Dizzy or fainting'] -> filled, part missing {'filled': ['Dizzy or fainting', 'Vomiting'], 'suggested': ['Dizzy or fainting', 'Vomiting'], 'ask': False}
+hi HI-4 blood vomit: medical_history [] -> nothing said {'filled': None, 'suggested': ['Heart disease'], 'ask': True}
+hi HI-5 heat: vitals.blood_pressure 102/68 -> asked ['102/68'] Heard in only one of two listens. Please check.
+hi HI-5 heat: vitals.pulse 124 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+hi HI-5 heat: vitals.spo2 96 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+hi HI-5 heat: vitals.blood_glucose 92 -> missed [] 
+hi HI-5 heat: chief_complaint ['Unconscious or fainted'] -> asked {'filled': None, 'suggested': ['Fall'], 'ask': True}
+hi HI-5 heat: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+hi HI-5 heat: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+hi HI-5 heat: allergies ['Sulfa'] -> asked {'filled': None, 'suggested': ['ड्रग्', 'Sulfa'], 'ask': True}
+hi HI-5 heat: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Confused'], 'ask': True}
+te TE-1 fits: vitals.spo2 94 -> asked ['94'] Heard in only one of two listens. Please check.
+te TE-1 fits: vitals.blood_glucose 105 -> asked ['105'] Heard in only one of two listens. Please check.
+te TE-1 fits: chief_complaint ['Seizure'] -> asked {'filled': None, 'suggested': ['Seizure'], 'ask': True}
+te TE-1 fits: medical_history ['Epilepsy'] -> asked {'filled': None, 'suggested': ['Epilepsy', 'Diabetes'], 'ask': True}
+te TE-1 fits: interventions [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+te TE-2 burns: patient.age 35 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+te TE-2 burns: chief_complaint ['Burns'] -> asked {'filled': None, 'suggested': ['Burns'], 'ask': True}
+te TE-2 burns: symptoms ['Pain'] -> asked {'filled': None, 'suggested': ['Swelling', 'Pain'], 'ask': True}
+te TE-2 burns: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+te TE-3 overdose: vitals.blood_pressure 95/60 -> WRONG ['97/60'] 
+te TE-3 overdose: chief_complaint ['Poisoning or overdose'] -> asked {'filled': None, 'suggested': ['Poisoning or overdose'], 'ask': True}
+te TE-3 overdose: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+te TE-3 overdose: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+te TE-3 overdose: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+te TE-3 overdose: vitals.consciousness ['No response at all'] -> asked {'filled': None, 'suggested': ['No response at all'], 'ask': True}
+te TE-4 heat: chief_complaint ['Unconscious or fainted'] -> asked {'filled': None, 'suggested': ['Fall'], 'ask': True}
+te TE-4 heat: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+te TE-4 heat: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+te TE-4 heat: allergies ['Sulfa'] -> asked {'filled': None, 'suggested': ['సల్ఫా', 'సల్ఫర్', 'Sulfa'], 'ask': True}
+te TE-5 blood vomit: vitals.pulse 118 -> asked ['118'] Heard in only one of two listens. Please check.
+te TE-5 blood vomit: chief_complaint ['Bleeding'] -> asked {'filled': None, 'suggested': ['Bleeding'], 'ask': True}
+te TE-5 blood vomit: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+te TE-5 blood vomit: allergies ['None known'] -> asked {'filled': None, 'suggested': ['None known', 'Aspirin'], 'ask': True}
+en GH_TEST_001 chest: chief_complaint ['Chest pain'] -> asked {'filled': None, 'suggested': ['Chest pain'], 'ask': True}
+en GH_TEST_001 chest: medical_history ['Diabetes'] -> asked {'filled': None, 'suggested': ['High BP'], 'ask': True}
+en GH_TEST_001 chest: interventions ['Aspirin', 'IV line'] -> asked {'filled': None, 'suggested': ['Aspirin', 'IV line', 'Glucose or dextrose'], 'ask': True}
+en asthma: allergies ['Penicillin'] -> asked {'filled': None, 'suggested': ['Penicillin'], 'ask': True}
+en ladder: chief_complaint ['Fall'] -> asked {'filled': None, 'suggested': ['Fall'], 'ask': True}
+en stroke: symptoms ['Weakness on one side', 'Slurred speech'] -> asked {'filled': None, 'suggested': ['Slurred speech', 'Weakness on one side'], 'ask': True}
+en stroke: medical_history ['High BP'] -> asked {'filled': None, 'suggested': ['Previous stroke'], 'ask': True}
+en stroke: interventions ['IV line'] -> asked {'filled': None, 'suggested': ['IV line', 'Glucose or dextrose'], 'ask': True}
+en chest not given: chief_complaint ['Chest pain'] -> asked {'filled': None, 'suggested': ['Chest pain'], 'ask': True}
+en chest not given: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+en chest not given: allergies [] -> nothing said {'filled': None, 'suggested': ['Aspirin'], 'ask': True}
+en chest not given: vitals.consciousness [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+en chest not given: interventions ['Oxygen'] -> asked {'filled': None, 'suggested': ['Oxygen', 'CPR'], 'ask': True}
+2026-12-21_130503_2cb2: eta_minutes 10 -> asked ['10'] Heard in only one of two listens. Please check.
+2026-12-21_130503_2cb2: vitals.blood_pressure 99/76 -> asked ['99/76'] Heard in only one of two listens. Please check.
+2026-12-21_130503_2cb2: vitals.pulse 105 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-21_130503_2cb2: chief_complaint ['Pregnancy'] -> asked {'filled': None, 'suggested': ['Pregnancy'], 'ask': True}
+2026-12-21_130503_2cb2: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_130503_2cb2: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_130757_15c2: symptom_onset 15 -> missed [] 
+2026-12-21_130757_15c2: vitals.pulse 150 -> asked ['150', '115'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+2026-12-21_130757_15c2: vitals.spo2 94 -> asked ['94'] Heard in only one of two listens. Please check.
+2026-12-21_130757_15c2: chief_complaint ['Breathing difficulty'] -> asked {'filled': None, 'suggested': ['Breathing difficulty'], 'ask': True}
+2026-12-21_130757_15c2: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_130757_15c2: vitals.consciousness ['Alert and talking'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+2026-12-21_130757_15c2: interventions ['Neck collar'] -> asked {'filled': None, 'suggested': ['IV line', 'Bandage', 'Splint'], 'ask': True}
+2026-12-21_131057_ea6e: symptoms ['Abdominal pain', 'Dizzy or fainting'] -> asked {'filled': None, 'suggested': ['Abdominal pain', 'Dizzy or fainting', 'Headache'], 'ask': True}
+2026-12-21_131057_ea6e: medical_history ['Asthma', 'Heart disease'] -> asked {'filled': None, 'suggested': ['Asthma', 'Heart disease'], 'ask': True}
+2026-12-21_131057_ea6e: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+2026-12-21_132457_b916: patient.age 89 -> asked ['89', '39'] Heard in different ways. Choose the right one.
+2026-12-21_132457_b916: symptoms ['Dizzy or fainting'] -> asked {'filled': None, 'suggested': ['Dizzy or fainting'], 'ask': True}
+2026-12-21_132457_b916: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_132457_b916: interventions [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_132821_4044: chief_complaint ['Poisoning or overdose'] -> asked {'filled': None, 'suggested': ['Poisoning or overdose'], 'ask': True}
+2026-12-21_132821_4044: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_132821_4044: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_132821_4044: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_133430_2885: eta_minutes 21 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_133430_2885: vitals.blood_glucose 208 -> asked ['208'] Heard in only one of two listens. Please check.
+2026-12-21_133430_2885: chief_complaint ['Unconscious or fainted'] -> asked {'filled': None, 'suggested': ['Unconscious or fainted'], 'ask': True}
+2026-12-21_133430_2885: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_133430_2885: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_133430_2885: vitals.consciousness [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_133430_2885: interventions ['IV fluids', 'Adrenaline', 'Nebuliser'] -> asked {'filled': None, 'suggested': ['IV fluids', 'Nebuliser', 'Adrenaline', 'Painkiller (tablet or injection)'], 'ask': True}
+2026-12-21_134539_6648: vitals.blood_pressure 166/102 -> asked ['166/102'] Heard in only one of two listens. Please check.
+2026-12-21_134539_6648: vitals.pulse 112 -> asked ['112'] Heard in only one of two listens. Please check.
+2026-12-21_134539_6648: vitals.spo2 91 -> asked (type it) ['51'] Heard in only one of two listens. Please check.
+2026-12-21_134539_6648: allergies ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+2026-12-21_134940_72ba: vitals.blood_pressure 108/72 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-21_134940_72ba: vitals.blood_glucose 118 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-21_134940_72ba: symptoms ['Dizzy or fainting', 'Broken bone'] -> filled, part missing {'filled': ['Broken bone'], 'suggested': ['Broken bone'], 'ask': False}
+2026-12-21_134940_72ba: medical_history ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+2026-12-21_134940_72ba: allergies ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+2026-12-21_134940_72ba: vitals.consciousness ['Drowsy, wakes to voice'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+2026-12-21_135347_f8ee: patient.age 69 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_135347_f8ee: vitals.blood_pressure 140/88 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-21_234449_9bc2: vitals.blood_pressure 120/55 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_234449_9bc2: vitals.pulse 145 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_234449_9bc2: chief_complaint [] -> nothing said {'filled': None, 'suggested': ['Vomiting'], 'ask': True}
+2026-12-21_234449_9bc2: medical_history [] -> nothing said {'filled': None, 'suggested': [], 'ask': False}
+2026-12-21_234449_9bc2: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_234449_9bc2: vitals.consciousness [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_234449_9bc2: interventions ['Nebuliser', 'Aspirin'] -> asked {'filled': None, 'suggested': ['Aspirin', 'Nebuliser'], 'ask': True}
+2026-12-21_235100_10ea: patient.age 43 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_235100_10ea: eta_minutes 15 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_235100_10ea: vitals.blood_pressure 97/65 -> asked (type it) ['95/60'] Heard in only one of two listens. Please check.
+2026-12-21_235100_10ea: vitals.pulse 142 -> asked ['142', '123'] Heard in different ways. Choose the right one.
+2026-12-21_235100_10ea: vitals.spo2 83 -> asked ['83'] Heard in only one of two listens. Please check.
+2026-12-21_235100_10ea: chief_complaint ['Poisoning or overdose'] -> asked {'filled': None, 'suggested': ['Poisoning or overdose'], 'ask': True}
+2026-12-21_235100_10ea: interventions ['IV line', 'IV fluids'] -> asked {'filled': None, 'suggested': ['IV line'], 'ask': True}
+2026-12-21_235721_8fbb: patient.age 85 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-21_235721_8fbb: vitals.blood_pressure 183/83 -> asked ['183/83'] Heard in only one of two listens. Please check.
+2026-12-21_235721_8fbb: vitals.spo2 89 -> asked ['89'] Heard in only one of two listens. Please check.
+2026-12-21_235721_8fbb: vitals.blood_glucose 151 -> asked ['151'] Heard in only one of two listens. Please check.
+2026-12-21_235721_8fbb: chief_complaint ['Unconscious or fainted'] -> asked {'filled': None, 'suggested': ['Fall'], 'ask': True}
+2026-12-21_235721_8fbb: allergies [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_235721_8fbb: vitals.consciousness ['Alert and talking'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+2026-12-21_235721_8fbb: interventions ['Glucose or dextrose', 'IV fluids', 'Painkiller (tablet or injection)'] -> asked {'filled': None, 'suggested': ['IV line', 'Glucose or dextrose'], 'ask': True}
+2026-12-22_005858_74f6: vitals.blood_pressure 164/98 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-22_005858_74f6: vitals.blood_glucose 219 -> asked ['219', '290'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+2026-12-22_005858_74f6: medical_history ['Asthma', 'Heart disease'] -> asked {'filled': None, 'suggested': ['Asthma', 'Heart disease'], 'ask': True}
+2026-12-22_005858_74f6: allergies ['None known'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+2026-12-22_005858_74f6: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+2026-12-22_005858_74f6: interventions ['Painkiller (tablet or injection)'] -> asked {'filled': None, 'suggested': ['Painkiller (tablet or injection)'], 'ask': True}
+2026-12-22_011704_679f: vitals.blood_pressure 164/98 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-22_011704_679f: medical_history ['High BP'] -> asked {'filled': None, 'suggested': ['High BP'], 'ask': True}
+2026-12-22_011704_679f: allergies ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+2026-12-22_011704_679f: interventions ['Oxygen', 'Aspirin'] -> asked {'filled': None, 'suggested': ['Oxygen', 'Aspirin', 'Painkiller (tablet or injection)'], 'ask': True}
+2026-12-22_013225_c2da: vitals.blood_pressure 164/98 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-22_013225_c2da: vitals.blood_glucose 219 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-22_013225_c2da: symptoms ['Dizzy or fainting', 'Abdominal pain'] -> asked {'filled': None, 'suggested': ['Abdominal pain', 'Dizzy or fainting', 'Headache'], 'ask': True}
+2026-12-22_013225_c2da: medical_history ['Asthma', 'Heart disease'] -> asked {'filled': None, 'suggested': ['Asthma', 'Heart disease', 'Diabetes'], 'ask': True}
+2026-12-22_013225_c2da: allergies ['None known'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+2026-12-22_013225_c2da: vitals.consciousness ['Confused'] -> asked {'filled': None, 'suggested': ['Alert and talking'], 'ask': True}
+2026-12-22_013225_c2da: interventions ['Painkiller (tablet or injection)'] -> asked {'filled': None, 'suggested': ['Painkiller (tablet or injection)', 'Glucose or dextrose'], 'ask': True}
+2026-12-22_125941_a210: vitals.blood_pressure 116/91 -> asked ['116/91'] Heard in only one of two listens. Please check.
+2026-12-22_125941_a210: symptoms [] -> nothing said {'filled': None, 'suggested': [], 'ask': True}
+2026-12-22_131531_54ba: symptom_onset 15 -> asked ['15', '50'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+2026-12-22_131531_54ba: vitals.blood_pressure 146/83 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+2026-12-22_131531_54ba: vitals.pulse 108 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+2026-12-22_131531_54ba: vitals.spo2 96 -> asked ['96'] Heard in only one of two listens. Please check.
+2026-12-22_131531_54ba: vitals.blood_glucose 179 -> asked ['179'] Heard in only one of two listens. Please check.
+2026-12-22_133055_842c: vitals.spo2 98 -> asked ['98', '58'] Heard as "अठान", which may mean 58. Please confirm.
+2026-12-22_133055_842c: chief_complaint ['Burns'] -> asked {'filled': None, 'suggested': ['Burns'], 'ask': True}
+2026-12-22_133055_842c: symptoms ['Pain'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+2026-12-22_133055_842c: medical_history ['None known'] -> asked {'filled': None, 'suggested': [], 'ask': True}
+ENG-1: vitals.blood_pressure 166/102 -> asked (type it) [] This was mentioned, but the number was not understood. Please enter it.
+ENG-1: vitals.pulse 112 -> asked ['112'] Heard in only one of two listens. Please check.
+ENG-1: chief_complaint ['Chest pain'] -> asked {'filled': None, 'suggested': ['Chest pain'], 'ask': True}
+ENG-1: interventions ['Aspirin', 'Oxygen'] -> asked {'filled': None, 'suggested': ['Aspirin', 'Oxygen', 'CPR'], 'ask': True}
+ENG-2: symptom_onset 15 -> asked ['15'] Heard as "Fteen", which may mean 15. Please confirm.
+ENG-2: vitals.blood_pressure 108/72 -> asked ['108/72'] Heard in only one of two listens. Please check.
+ENG-2: vitals.pulse 124 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+ENG-2: vitals.spo2 90 -> asked ['90'] Heard in only one of two listens. Please check.
+ENG-2: vitals.blood_glucose 118 -> asked ['118', '180'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+ENG-2: symptoms ['Broken bone'] -> asked {'filled': None, 'suggested': ['Broken bone', 'Weakness on one side', 'Slurred speech'], 'ask': True}
+ENG-2: medical_history ['None known'] -> asked {'filled': None, 'suggested': ['None known'], 'ask': True}
+ENG-2: interventions ['Neck collar', 'Splint', 'Bandage'] -> filled, part missing {'filled': ['Splint', 'Neck collar'], 'suggested': ['Splint', 'Neck collar'], 'ask': False}
+ENG-3: patient.age 69 -> asked ['69', '61'] Heard in different ways. Choose the right one.
+ENG-3: symptom_onset 30 -> asked ['30', '13'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+ENG-3: vitals.blood_pressure 140/88 -> asked ['140/88'] Heard in only one of two listens. Please check.
+ENG-3: vitals.pulse 136 -> asked (type it) [] Not heard. Type it, or tap "Not said".
+ENG-3: eta_minutes 15 -> asked ['15', '50'] English "-teen" and "-ty" numbers sound alike (13 and 30). Which one was said?
+ENG-3: chief_complaint ['Breathing difficulty'] -> asked {'filled': None, 'suggested': ['Breathing difficulty'], 'ask': True}
+ENG-3: medical_history ['Asthma'] -> asked {'filled': None, 'suggested': ['Asthma'], 'ask': True}
+ENG-3: allergies ['Penicillin'] -> asked {'filled': None, 'suggested': [], 'ask': True}

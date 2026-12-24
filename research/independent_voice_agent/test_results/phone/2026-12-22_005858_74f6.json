@@ -1,0 +1,383 @@
+{
+  "page": "live",
+  "phone": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "cores": 8,
+  "memory_gb": 8,
+  "language": "ta",
+  "threads": 1,
+  "twoSecondsMs": 1390,
+  "offline": false,
+  "startedAt": 33094.90500000119,
+  "stoppedAt": 78312.63000000268,
+  "audio_sec": 44.9,
+  "firstAfterStopMs": 3420,
+  "firstWorkMs": 27743,
+  "first": "வணக்கம் ஹாஸ்பிடல் இருபத்தி ஒன்பது வயசு பெண் பேஷண்டை கூட்டிட்டு வரும் பத்து நிமிஷம் முன்னாடி மாடியில் இருந்து விழுந்துட்டான் தலை சுத்துது ஸ்போ டூ நீநேடி போர் பெர்சென்ட் சுகர் டூ நின்டீன் முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது பல்ஸ் வந்து சிக்ஸ்டி நைன் ஹார்ட் ப்ராப்ளம் ஹிஸ்ட்ரி இருக்கு கன்ஃப்யூஷனாக பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு வளி மருந்து கொடு கொடுத்தாச்சு வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்துல வந்துருவோம்",
+  "fields": {
+    "patient.age": {
+      "options": [
+        29
+      ],
+      "note": "",
+      "ask": false
+    },
+    "symptom_onset": {
+      "options": [
+        10
+      ],
+      "note": "",
+      "ask": false
+    },
+    "eta_minutes": {
+      "options": [
+        12
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.blood_pressure": {
+      "options": [],
+      "note": "Your answer \"ஒன் சிக்ஸ்டி போர் பி நீநேடி ஏஐட்\": Not understood. Please type it.",
+      "ask": true
+    },
+    "vitals.pulse": {
+      "options": [
+        69
+      ],
+      "note": "",
+      "ask": false
+    },
+    "vitals.respiratory_rate": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.spo2": {
+      "options": [],
+      "note": "No answer was heard. Tap or type it.",
+      "ask": true
+    },
+    "vitals.blood_glucose": {
+      "options": [],
+      "note": "This was mentioned, but the number was not understood. Please enter it.",
+      "ask": true
+    },
+    "vitals.temperature": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "vitals.gcs": {
+      "options": [],
+      "note": "",
+      "ask": false
+    },
+    "patient.sex": {
+      "options": [
+        "female"
+      ],
+      "note": "",
+      "ask": false
+    },
+    "chief_complaint": {
+      "options": [
+        "fall"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Fall"
+      ]
+    },
+    "symptoms": {
+      "options": [
+        "abdominal pain"
+      ],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Abdominal pain",
+        "Dizzy or fainting"
+      ]
+    },
+    "medical_history": {
+      "options": [],
+      "note": "",
+      "ask": false,
+      "suggested": [
+        "Asthma",
+        "Heart disease",
+        "Previous stroke"
+      ]
+    },
+    "allergies": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": []
+    },
+    "vitals.consciousness": {
+      "options": [],
+      "note": "Not heard. Type it, or tap \"Not said\".",
+      "ask": true,
+      "suggested": [
+        "Confused"
+      ]
+    },
+    "interventions": {
+      "options": [],
+      "note": "Your answer \"பலி மருந்து குடுத்து குடுத்திருக்கோம்\": not understood. Please tap or type it.",
+      "ask": true,
+      "suggested": [
+        "Painkiller (tablet or injection)"
+      ]
+    }
+  },
+  "notes": [],
+  "answers": [
+    {
+      "name": "allergies",
+      "question": "ஏதாவது அலர்ஜி இருக்கா?",
+      "heard": "எந்த அலெர்ஜி யும் இல்லை",
+      "result": {
+        "heard": "எந்த அலெர்ஜி யும் இல்லை"
+      },
+      "filled": [
+        "None known"
+      ],
+      "ms": 32342
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "ஒன் சிக்ஸ்டி போர் பி நீநேடி ஏஐட்",
+      "result": {
+        "heard": "ஒன் சிக்ஸ்டி போர் பி நீநேடி ஏஐட்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 14491
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "பெர்சென்ட்",
+      "result": {
+        "heard": "பெர்சென்ட்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 6901
+    },
+    {
+      "name": "vitals.blood_glucose",
+      "question": "சுகர் எவ்வளவு?",
+      "heard": "பத்தொன்பது",
+      "result": {
+        "heard": "பத்தொன்பது",
+        "options": [
+          19
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        19
+      ],
+      "ms": 7165
+    },
+    {
+      "name": "vitals.consciousness",
+      "question": "நோயாளி பேசுறாரா, கூப்பிட்டா மட்டும் முழிக்கிறாரா, இல்ல பதிலே இல்லையா?",
+      "heard": "கான்புஷன் ஆ பேசுறாங்க",
+      "result": {
+        "heard": "கான்புஷன் ஆ பேசுறாங்க"
+      },
+      "filled": [
+        "Alert and talking"
+      ],
+      "ms": 13745
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "கெஸ்ட்ன் அ திருப்பியும் ரிபேட் பண்ண முடியுமா",
+      "result": {
+        "heard": "கெஸ்ட்ன் அ திருப்பியும் ரிபேட் பண்ண முடியுமா",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 18334
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "ஒன் சிக்ஸ்டி போர் பி நீநேடி ஏஐட்",
+      "result": {
+        "heard": "ஒன் சிக்ஸ்டி போர் பி நீநேடி ஏஐட்",
+        "options": [],
+        "note": "Not understood. Please type it.",
+        "ask": true
+      },
+      "ms": 11607
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 5913
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "",
+      "result": {
+        "heard": ""
+      },
+      "ms": 19634
+    },
+    {
+      "name": "vitals.blood_pressure",
+      "question": "பிபி எவ்வளவு?",
+      "heard": "நூத்தி அறுபத்தி நாலு பி தொண்ணூத்தி எட்டு",
+      "result": {
+        "heard": "நூத்தி அறுபத்தி நாலு பி தொண்ணூத்தி எட்டு",
+        "options": [
+          "164/98"
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        "164/98"
+      ],
+      "ms": 18118
+    },
+    {
+      "name": "vitals.spo2",
+      "question": "எஸ்பிஓ டூ எவ்வளவு?",
+      "heard": "தொண்ணூத்தி நாலு பெர்சென்ட்",
+      "result": {
+        "heard": "தொண்ணூத்தி நாலு பெர்சென்ட்",
+        "options": [
+          94
+        ],
+        "note": "",
+        "ask": false
+      },
+      "filled": [
+        94
+      ],
+      "ms": 13360
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "வலி மருந்து கொடுத்தாச்சு",
+      "result": {
+        "heard": "வலி மருந்து கொடுத்தாச்சு",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 14286
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "பலி மருந்து குடுத்து குடுத்திருக்கோம்",
+      "result": {
+        "heard": "பலி மருந்து குடுத்து குடுத்திருக்கோம்",
+        "given": [],
+        "not_given": []
+      },
+      "ms": 8773
+    },
+    {
+      "name": "interventions",
+      "question": "என்ன ட்ரீட்மெண்ட் கொடுத்தீங்க?",
+      "heard": "பெயின் கிளர்",
+      "result": {
+        "heard": "பெயின் கிளர்",
+        "given": [
+          "painkiller"
+        ],
+        "not_given": []
+      },
+      "filled": [
+        "Painkiller (tablet or injection)"
+      ],
+      "ms": 6672
+    }
+  ],
+  "voice": "Tamil India (ta_IN), offline",
+  "second": "வணக்கம் ஹாஸ்பிடல் இருபத்தி ஒன்பது வயசு பெண் படின்ட் அ கூட்டிட்டு வரும் பத்து நிமிஷம் முன்னாடி மாடியில இருந்து விழுந்துட்டாரு தலை சுத்துது ஸ்போ டூ நீநேடி போர் பெர்சென்ட் சுகர் டூ நைன்டின் முன்னாடி ஸ்ட்ரோக் எதுவும் கிடையாது பல்ஸ் வந்து சிக்ஸ்டி நைன் ஹார்ட் ப்ராப்ளம் ஹிஸ்ட்ரி இருக்கு கன்ஃப்யூஷனாக பேசுகிறாங்க அவங்களுக்கு ஆஸ்மா இருக்கு வளி மருந்து கொடு கொடுத்தாச்சு வயிறு வலி இருக்கு இன்னும் பன்னெண்டு நிமிஷத்தில் வந்துருவோம்",
+  "secondMs": 29254,
+  "decided": {
+    "patient.age": [
+      29
+    ],
+    "patient.sex": [
+      "female"
+    ],
+    "symptom_onset": [
+      10
+    ],
+    "eta_minutes": [
+      12
+    ],
+    "chief_complaint": [
+      "Fall"
+    ],
+    "symptoms": [
+      "Abdominal pain",
+      "Dizzy or fainting"
+    ],
+    "medical_history": [
+      "Asthma",
+      "Heart disease"
+    ],
+    "vitals.pulse": [
+      69
+    ],
+    "allergies": [
+      "None known"
+    ],
+    "vitals.blood_glucose": [
+      19
+    ],
+    "vitals.consciousness": [
+      "Alert and talking"
+    ],
+    "vitals.blood_pressure": [
+      "164/98"
+    ],
+    "vitals.spo2": [
+      94
+    ],
+    "interventions": [
+      "Painkiller (tablet or injection)"
+    ]
+  },
+  "filled_by_voice": [
+    "patient.age",
+    "patient.sex",
+    "symptom_onset",
+    "eta_minutes",
+    "chief_complaint",
+    "symptoms",
+    "vitals.pulse"
+  ],
+  "filled_by_answer": {
+    "allergies": "எந்த அலெர்ஜி யும் இல்லை",
+    "vitals.blood_glucose": "பத்தொன்பது",
+    "vitals.consciousness": "கான்புஷன் ஆ பேசுறாங்க",
+    "vitals.blood_pressure": "நூத்தி அறுபத்தி நாலு பி தொண்ணூத்தி எட்டு",
+    "vitals.spo2": "தொண்ணூத்தி நாலு பெர்சென்ட்",
+    "interventions": "பெயின் கிளர்"
+  }
+}

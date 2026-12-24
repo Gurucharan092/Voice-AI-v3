@@ -4,3 +4,5 @@ faster-whisper==1.2.1
 # The backend decodes audio itself (app/asr.py _decode_audio_16k), so any PyAV works. PyAV 15.1+
 # is needed on Python 3.13 / 3.14 (Windows wheels); faster-whisper's own loader breaks on 15+.
 av>=14.2
+# Local text-to-speech (app/services/tts_service.py). Piper itself is GPL-3.0; each voice has its own licence.
+piper-tts>=1.3

@@ -1,0 +1,319 @@
+{
+  "recording": "GH_TEST_012",
+  "language": "ta",
+  "audio_sec": 73.24,
+  "spoken_numbers": "67 50 186 104 78 88 18 96 134 12",
+  "indicconformer_12s": {
+    "ms": 2283,
+    "pieces": [
+      [
+        0.21599999999999997,
+        12.488
+      ],
+      [
+        12.568000000000001,
+        21.864
+      ],
+      [
+        22.264,
+        34.152
+      ],
+      [
+        34.424,
+        44.52
+      ],
+      [
+        46.296,
+        55.080000000000005
+      ],
+      [
+        56.983999999999995,
+        65.32000000000001
+      ],
+      [
+        69.496,
+        72.712
+      ]
+    ],
+    "text": "ஹெல்லோ ஆம்புலன்ஸ்ல இருந்து பேசுறோம் அறுபத்தி ஏழு வயசு ஒரு மைல படின்ட் அம்பது நிமிஷத்துக்கு முன்னாடி திடீர்னு வலது கை வலது கால் வேக ஆயிடுச்சு பேச்சு குளறுது வாய் ஒரு பக்கமா கோணிருக்கு முழிச்சிட்டு தான் இருக்காரு ஆனா கொஞ்சம் கான்புஸெட் ஆ இருக்காரு அவருக்கு ஹிக் ப்பா இருக்கு சல்பா அலர்ஜி இருக்கு ப்ப வந்து நூத்தி எண்பத்தி ஆறு பி நூத்தி நாலு பல்ஸ் எழுபத்தி எட்டு ஸோரி எண் எண்பத்தி எட்டு ரெஸ்பிரேட்ரி ரேட் வந்து பதினெட்டு எஸ்பிஓ டு நூ தொண்ணூற்றி ஆறு பர்சன்ட் சுகர் நூத்தி முப்பத்தி நாலு இவ் லைன் போட்டாச்சு அஸ்பெரின் குடுக்கல இன்னும் பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+    "numbers": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "indicconformer_8s": {
+    "ms": 2124,
+    "pieces": [
+      [
+        0.21599999999999997,
+        6.184
+      ],
+      [
+        10.328000000000001,
+        17.296
+      ],
+      [
+        17.296,
+        21.864
+      ],
+      [
+        22.264,
+        28.52
+      ],
+      [
+        28.952,
+        37.288000000000004
+      ],
+      [
+        37.367999999999995,
+        44.52
+      ],
+      [
+        46.296,
+        54.088
+      ],
+      [
+        54.232,
+        62.216
+      ],
+      [
+        63.48,
+        65.32000000000001
+      ],
+      [
+        69.496,
+        72.712
+      ]
+    ],
+    "text": "ஹலோ ஆம்புலன்ஸ்லேருந்து பேசுகிறோம் அறுபத்தி ஏழு வயசு ஒரு மேல் பேஷண்ட் ஐம்பது நிமிஷத்துக்கு முன்னாடி திடீர்னு வலது கை வலது கால் வீக் ஆகிடுச்சி பேச்சு குளருது வாய் ஒரு பக்கமாக கோழி இருக்கு முழிச்சிட்டு தான் இருக்காரு ஆனால் கொஞ்சம் கன்ஃப்யூஸ்டாக இருக்கார் அவருக்கு ஹை பீபியாக இருக்கு சல்ஃபா அலர்ஜி இருக்கு பிபி வந்து நூற்றி எண்பத்தி ஆறு பை நூற்றி நாலு பல்ஸ் எழுபத்தி எட்டு சாரி எண் எண்பத்தி எட்டு ரெஸ்பிரேட்டரி ரேட் வந்து பதினெட்டு எஸ்பிஓ டு நூ தொண்ணூற்றி ஆறு பர்சன்ட் சுகர் நூத்தி முப்பத்தி நாலு இவ லைன் போட்டாச்சு அஸ்பெரின் கொடுக்கல இன்னும் பதி பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+    "numbers": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "indicconformer_20s": {
+    "ms": 2446,
+    "pieces": [
+      [
+        0.21599999999999997,
+        18.759999999999998
+      ],
+      [
+        19.576,
+        39.368
+      ],
+      [
+        39.768,
+        58.856
+      ],
+      [
+        58.903999999999996,
+        72.712
+      ]
+    ],
+    "text": "ஹலோ ஆம்புலன்ஸ்லேருந்து பேசுகிறோம் அறுபத்தி ஏழு வயசு ஒரு மேல் பேஷண்ட் ஐம்பது நிமிஷத்துக்கு முன்னாடி திடீர்னு வலது கை வலது கால் வீக் ஆகிடுச்சு பேச்சு குளருது வாய் ஒரு பக்கமாக கோணியிருக்கு மு முளிச்சுட்டு தான் இருக்கார் ஆனால் கொஞ்சம் கன்ஃப்யூஸ்டாக இருக்கார் அவருக்கு ஹை பிபியாக இருக்கு சல்ஃபா அலர்ஜி இருக்கு பிபி வந்து நூற்றி எண்பத்தி ஆறு பை நூற்றி நாலு பல்ஸ் எழுபத்தி எட்டு சாரி எண் எண்பத்தி எட்டு ரெஸ்பிரேட்டரி ரேட் வந்து பதினெட்டு எஸ்பிஓ டு நூ தொண்ணூற்றி ஆறு பர்சன்ட் சுகர் நூற்றி முப்பத்தி நாலு ஐவி லைன் போட்டாச்சு ஆஸ்பிரின் கொடுக்கல இன்னும் பதி பன்னெண்டு நிமிஷத்தில் ஹாஸ்பிட்டலுக்கு வந்துருவோம்",
+    "numbers": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "rules_only_12s": {
+    "data": {
+      "patient": {
+        "age": 67,
+        "sex": null
+      },
+      "chief_complaint": null,
+      "symptom_onset": {
+        "as_stated": "50 minutes ago",
+        "minutes_ago": 50,
+        "approximate": true
+      },
+      "symptoms": [],
+      "medical_history": [],
+      "allergies": [],
+      "vitals": {
+        "blood_pressure": null,
+        "pulse": 78,
+        "respiratory_rate": 18,
+        "spo2": null,
+        "blood_glucose": 134,
+        "temperature": null,
+        "consciousness": null,
+        "gcs": null
+      },
+      "interventions": [],
+      "eta_minutes": 12,
+      "uncertainties": [
+        "patient.age: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.pulse: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.respiratory_rate: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.spo2: This was mentioned, but the number was not understood. Please enter it.",
+        "vitals.blood_glucose: Found in the transcript but the model missed it. Please confirm.",
+        "eta_minutes: Found in the transcript but the model missed it. Please confirm.",
+        "symptom_onset: Found in the transcript but the model missed it. Please confirm.",
+        "vitals.consciousness: Heard \"முழிச்சிட்டு\". Please confirm. Options: awake.",
+        "allergies: An allergy was mentioned but not captured. Please confirm.",
+        "The number 186 was spoken but is not used in any field. Please check.",
+        "The number 104 was spoken but is not used in any field. Please check.",
+        "The number 88 was spoken but is not used in any field. Please check.",
+        "The number 96 was spoken but is not used in any field. Please check."
+      ],
+      "missing_fields": [
+        "patient.sex",
+        "chief_complaint",
+        "vitals.blood_pressure",
+        "interventions"
+      ]
+    },
+    "fields": {
+      "patient.age": {
+        "value": 67,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "patient.sex": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.blood_pressure": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.pulse": {
+        "value": 78,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.respiratory_rate": {
+        "value": 18,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.spo2": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "This was mentioned, but the number was not understood. Please enter it."
+      },
+      "vitals.blood_glucose": {
+        "value": 134,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "vitals.temperature": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.gcs": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "eta_minutes": {
+        "value": 12,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "symptom_onset": {
+        "value": "50 minutes ago",
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "Found in the transcript but the model missed it. Please confirm."
+      },
+      "chief_complaint": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "vitals.consciousness": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [
+          "awake"
+        ],
+        "alternatives_heard": true,
+        "reason": "Heard \"முழிச்சிட்டு\". Please confirm."
+      },
+      "symptoms": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "medical_history": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      },
+      "allergies": {
+        "value": null,
+        "status": "uncertain",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": "An allergy was mentioned but not captured. Please confirm."
+      },
+      "interventions": {
+        "value": null,
+        "status": "missing",
+        "corrected_from": [],
+        "alternatives": [],
+        "alternatives_heard": true,
+        "reason": null
+      }
+    }
+  }
+}

@@ -1,0 +1,795 @@
+{
+  "file_name": "GH_TEST_005.m4a",
+  "text": "வணக்கம் அனுமழியில் அந்த விஷயம் ஏறந்து பேசுகிறோம் ஒரு பேசின்ட ஹாண்டாவர் கொடுக்குணோம் நாப்பத்தி மூன்னும் வயத்து பிமேல் பேசின்டுக்கு… கூட்டிட்டு வரும் அவர்கள் டியபெடிக் இன்சிலன் போட்டிட்டும் சாப்பிடாமே இருக்காங்க சாப்பிடாமே இருந்தாங்க ஒரு 32 நிமிஷமா முன்மாடி மிகவும் செட்டிங்கா இருந்துக்கொண்டு நாய் கமா வந்து இப்பொழுளுங்கள் அவரின் அற்று எங்குentre மிகத்திலிருந்து ஆட்டு அற்று எங்கள் ஏற்று கிடையிடு செல்லுங்கள் பதித்தினாலும் வை அந்தத்தி ஆறு பல்ச் நுத்தி இரண்டு ரெஸ்பிரேட்டி ரேட்ட் பத்தம் ரோது ச்பி ஓட்டு 94 பர்செண்ட் ரூமாயர் ரூமாயர்லா பள்ளிகளுக்கும் 46த்தான் இருந்துட்டு ஐவி லைன் போட்டு டெக்ஸ்ட்ரோஸ் குடுத்துட்டோம் இன்னும் பதினாறு நிம்ஷத்தில் ஆஸ்பிட்டலுக்கு வந்து நான் உன்னுடைய குழந்தில் செய்துவிட்டுவிட்டுவிட்டுவ",
+  "language": "ta",
+  "language_probability": 1.0,
+  "language_requested": "ta",
+  "segments": [
+    {
+      "start": 0.28,
+      "end": 3.4,
+      "text": "வணக்கம் அனுமழியில் அந்த விஷயம் ஏறந்து பேசுகிறோம்",
+      "avg_logprob": -0.68,
+      "no_speech_prob": 0.038,
+      "compression_ratio": 2.08,
+      "words": [
+        {
+          "text": "வணக்கம்",
+          "start": 0.28,
+          "end": 0.74,
+          "probability": 0.712
+        },
+        {
+          "text": "அனுமழியில்",
+          "start": 0.74,
+          "end": 1.34,
+          "probability": 0.404
+        },
+        {
+          "text": "அந்த",
+          "start": 1.34,
+          "end": 1.92,
+          "probability": 0.586
+        },
+        {
+          "text": "விஷயம்",
+          "start": 1.92,
+          "end": 2.2,
+          "probability": 0.367
+        },
+        {
+          "text": "ஏறந்து",
+          "start": 2.2,
+          "end": 2.44,
+          "probability": 0.593
+        },
+        {
+          "text": "பேசுகிறோம்",
+          "start": 2.44,
+          "end": 3.4,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 3.4,
+      "end": 5.72,
+      "text": "ஒரு பேசின்ட ஹாண்டாவர் கொடுக்குணோம்",
+      "avg_logprob": -0.68,
+      "no_speech_prob": 0.038,
+      "compression_ratio": 2.08,
+      "words": [
+        {
+          "text": "ஒரு",
+          "start": 3.4,
+          "end": 3.68,
+          "probability": 0.882
+        },
+        {
+          "text": "பேசின்ட",
+          "start": 3.68,
+          "end": 4.16,
+          "probability": 0.596
+        },
+        {
+          "text": "ஹாண்டாவர்",
+          "start": 4.16,
+          "end": 4.66,
+          "probability": 0.542
+        },
+        {
+          "text": "கொடுக்குணோம்",
+          "start": 4.66,
+          "end": 5.72,
+          "probability": 0.774
+        }
+      ]
+    },
+    {
+      "start": 5.72,
+      "end": 11.08,
+      "text": "நாப்பத்தி மூன்னும் வயத்து பிமேல் பேசின்டுக்கு…",
+      "avg_logprob": -0.479,
+      "no_speech_prob": 0.181,
+      "compression_ratio": 1.46,
+      "words": [
+        {
+          "text": "நாப்பத்தி",
+          "start": 5.72,
+          "end": 6.22,
+          "probability": 0.771
+        },
+        {
+          "text": "மூன்னும்",
+          "start": 6.22,
+          "end": 7.26,
+          "probability": 0.764
+        },
+        {
+          "text": "வயத்து",
+          "start": 7.26,
+          "end": 8.04,
+          "probability": 0.644
+        },
+        {
+          "text": "பிமேல்",
+          "start": 8.04,
+          "end": 8.7,
+          "probability": 0.547
+        },
+        {
+          "text": "பேசின்டுக்கு…",
+          "start": 8.7,
+          "end": 11.08,
+          "probability": 0.686
+        }
+      ]
+    },
+    {
+      "start": 11.93,
+      "end": 14.67,
+      "text": "கூட்டிட்டு வரும் அவர்கள் டியபெடிக்",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.13,
+      "compression_ratio": 2.33,
+      "words": [
+        {
+          "text": "கூட்டிட்டு",
+          "start": 11.93,
+          "end": 12.57,
+          "probability": 0.818
+        },
+        {
+          "text": "வரும்",
+          "start": 12.57,
+          "end": 13.35,
+          "probability": 0.866
+        },
+        {
+          "text": "அவர்கள்",
+          "start": 13.35,
+          "end": 13.93,
+          "probability": 0.774
+        },
+        {
+          "text": "டியபெடிக்",
+          "start": 13.93,
+          "end": 14.67,
+          "probability": 0.68
+        }
+      ]
+    },
+    {
+      "start": 14.67,
+      "end": 18.87,
+      "text": "இன்சிலன் போட்டிட்டும் சாப்பிடாமே இருக்காங்க",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.13,
+      "compression_ratio": 2.33,
+      "words": [
+        {
+          "text": "இன்சிலன்",
+          "start": 14.67,
+          "end": 15.33,
+          "probability": 0.559
+        },
+        {
+          "text": "போட்டிட்டும்",
+          "start": 15.33,
+          "end": 16.49,
+          "probability": 0.895
+        },
+        {
+          "text": "சாப்பிடாமே",
+          "start": 16.49,
+          "end": 17.81,
+          "probability": 0.873
+        },
+        {
+          "text": "இருக்காங்க",
+          "start": 17.81,
+          "end": 18.87,
+          "probability": 0.968
+        }
+      ]
+    },
+    {
+      "start": 19.77,
+      "end": 21.07,
+      "text": "சாப்பிடாமே இருந்தாங்க",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.13,
+      "compression_ratio": 2.33,
+      "words": [
+        {
+          "text": "சாப்பிடாமே",
+          "start": 19.77,
+          "end": 20.51,
+          "probability": 0.968
+        },
+        {
+          "text": "இருந்தாங்க",
+          "start": 20.51,
+          "end": 21.07,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "start": 22.94,
+      "end": 27.74,
+      "text": "ஒரு 32 நிமிஷமா முன்மாடி",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.014,
+      "compression_ratio": 1.5,
+      "words": [
+        {
+          "text": "ஒரு",
+          "start": 22.94,
+          "end": 24.04,
+          "probability": 0.772
+        },
+        {
+          "text": "32",
+          "start": 24.04,
+          "end": 24.52,
+          "probability": 0.879
+        },
+        {
+          "text": "நிமிஷமா",
+          "start": 24.52,
+          "end": 26.54,
+          "probability": 0.848
+        },
+        {
+          "text": "முன்மாடி",
+          "start": 26.54,
+          "end": 27.74,
+          "probability": 0.743
+        }
+      ]
+    },
+    {
+      "start": 28.46,
+      "end": 31.8,
+      "text": "மிகவும் செட்டிங்கா இருந்துக்கொண்டு",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.014,
+      "compression_ratio": 1.5,
+      "words": [
+        {
+          "text": "மிகவும்",
+          "start": 28.46,
+          "end": 28.9,
+          "probability": 0.779
+        },
+        {
+          "text": "செட்டிங்கா",
+          "start": 28.9,
+          "end": 29.68,
+          "probability": 0.898
+        },
+        {
+          "text": "இருந்துக்கொண்டு",
+          "start": 29.68,
+          "end": 31.8,
+          "probability": 0.824
+        }
+      ]
+    },
+    {
+      "start": 33.59,
+      "end": 35.07,
+      "text": "நாய் கமா வந்து",
+      "avg_logprob": -0.366,
+      "no_speech_prob": 0.414,
+      "compression_ratio": 0.84,
+      "words": [
+        {
+          "text": "நாய்",
+          "start": 33.59,
+          "end": 34.07,
+          "probability": 0.724
+        },
+        {
+          "text": "கமா",
+          "start": 34.07,
+          "end": 34.43,
+          "probability": 0.731
+        },
+        {
+          "text": "வந்து",
+          "start": 34.43,
+          "end": 35.07,
+          "probability": 0.926
+        }
+      ]
+    },
+    {
+      "start": 35.86,
+      "end": 40.14,
+      "text": "இப்பொழுளுங்கள் அவரின் அற்று எங்குentre மிகத்திலிருந்து",
+      "avg_logprob": -1.47,
+      "no_speech_prob": 0.22,
+      "compression_ratio": 2.32,
+      "words": [
+        {
+          "text": "இப்பொழுளுங்கள்",
+          "start": 35.86,
+          "end": 37.3,
+          "probability": 0.589
+        },
+        {
+          "text": "அவரின்",
+          "start": 37.3,
+          "end": 38.6,
+          "probability": 0.345
+        },
+        {
+          "text": "அற்று",
+          "start": 38.6,
+          "end": 39.06,
+          "probability": 0.296
+        },
+        {
+          "text": "எங்குentre",
+          "start": 39.06,
+          "end": 39.06,
+          "probability": 0.39
+        },
+        {
+          "text": "மிகத்திலிருந்து",
+          "start": 39.06,
+          "end": 40.14,
+          "probability": 0.471
+        }
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 48.24,
+      "text": "ஆட்டு அற்று எங்கள் ஏற்று கிடையிடு செல்லுங்கள்",
+      "avg_logprob": -1.47,
+      "no_speech_prob": 0.22,
+      "compression_ratio": 2.32,
+      "words": [
+        {
+          "text": "ஆட்டு",
+          "start": 42.0,
+          "end": 42.12,
+          "probability": 0.369
+        },
+        {
+          "text": "அற்று",
+          "start": 42.12,
+          "end": 42.92,
+          "probability": 0.593
+        },
+        {
+          "text": "எங்கள்",
+          "start": 42.92,
+          "end": 46.46,
+          "probability": 0.422
+        },
+        {
+          "text": "ஏற்று",
+          "start": 46.46,
+          "end": 46.46,
+          "probability": 0.647
+        },
+        {
+          "text": "கிடையிடு",
+          "start": 46.46,
+          "end": 46.46,
+          "probability": 0.199
+        },
+        {
+          "text": "செல்லுங்கள்",
+          "start": 46.46,
+          "end": 48.24,
+          "probability": 0.584
+        }
+      ]
+    },
+    {
+      "start": 47.86,
+      "end": 53.6,
+      "text": "பதித்தினாலும் வை அந்தத்தி ஆறு",
+      "avg_logprob": -0.566,
+      "no_speech_prob": 0.81,
+      "compression_ratio": 1.23,
+      "words": [
+        {
+          "text": "பதித்தினாலும்",
+          "start": 47.86,
+          "end": 48.54,
+          "probability": 0.627
+        },
+        {
+          "text": "வை",
+          "start": 48.54,
+          "end": 48.82,
+          "probability": 0.493
+        },
+        {
+          "text": "அந்தத்தி",
+          "start": 48.82,
+          "end": 53.08,
+          "probability": 0.816
+        },
+        {
+          "text": "ஆறு",
+          "start": 53.08,
+          "end": 53.6,
+          "probability": 0.474
+        }
+      ]
+    },
+    {
+      "start": 54.23,
+      "end": 59.01,
+      "text": "பல்ச் நுத்தி இரண்டு ரெஸ்பிரேட்டி ரேட்ட் பத்தம் ரோது",
+      "avg_logprob": -0.552,
+      "no_speech_prob": 0.43,
+      "compression_ratio": 2.01,
+      "words": [
+        {
+          "text": "பல்ச்",
+          "start": 54.23,
+          "end": 55.27,
+          "probability": 0.534
+        },
+        {
+          "text": "நுத்தி",
+          "start": 55.27,
+          "end": 55.79,
+          "probability": 0.754
+        },
+        {
+          "text": "இரண்டு",
+          "start": 55.79,
+          "end": 56.41,
+          "probability": 0.722
+        },
+        {
+          "text": "ரெஸ்பிரேட்டி",
+          "start": 56.41,
+          "end": 57.13,
+          "probability": 0.643
+        },
+        {
+          "text": "ரேட்ட்",
+          "start": 57.13,
+          "end": 57.65,
+          "probability": 0.819
+        },
+        {
+          "text": "பத்தம்",
+          "start": 57.65,
+          "end": 58.27,
+          "probability": 0.841
+        },
+        {
+          "text": "ரோது",
+          "start": 58.27,
+          "end": 59.01,
+          "probability": 0.534
+        }
+      ]
+    },
+    {
+      "start": 59.01,
+      "end": 62.65,
+      "text": "ச்பி ஓட்டு 94 பர்செண்ட்",
+      "avg_logprob": -0.552,
+      "no_speech_prob": 0.43,
+      "compression_ratio": 2.01,
+      "words": [
+        {
+          "text": "ச்பி",
+          "start": 59.01,
+          "end": 59.55,
+          "probability": 0.499
+        },
+        {
+          "text": "ஓட்டு",
+          "start": 59.55,
+          "end": 60.95,
+          "probability": 0.726
+        },
+        {
+          "text": "94",
+          "start": 60.95,
+          "end": 61.51,
+          "probability": 0.27
+        },
+        {
+          "text": "பர்செண்ட்",
+          "start": 61.51,
+          "end": 62.65,
+          "probability": 0.509
+        }
+      ]
+    },
+    {
+      "start": 62.65,
+      "end": 66.05,
+      "text": "ரூமாயர் ரூமாயர்லா",
+      "avg_logprob": -0.552,
+      "no_speech_prob": 0.43,
+      "compression_ratio": 2.01,
+      "words": [
+        {
+          "text": "ரூமாயர்",
+          "start": 62.65,
+          "end": 64.47,
+          "probability": 0.609
+        },
+        {
+          "text": "ரூமாயர்லா",
+          "start": 64.47,
+          "end": 66.05,
+          "probability": 0.917
+        }
+      ]
+    },
+    {
+      "start": 67.74,
+      "end": 73.62,
+      "text": "பள்ளிகளுக்கும் 46த்தான் இருந்துட்டு ஐவி லைன் போட்டு",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0.01,
+      "compression_ratio": 1.84,
+      "words": [
+        {
+          "text": "பள்ளிகளுக்கும்",
+          "start": 67.74,
+          "end": 68.66,
+          "probability": 0.662
+        },
+        {
+          "text": "46த்தான்",
+          "start": 68.66,
+          "end": 70.5,
+          "probability": 0.715
+        },
+        {
+          "text": "இருந்துட்டு",
+          "start": 70.5,
+          "end": 71.88,
+          "probability": 0.758
+        },
+        {
+          "text": "ஐவி",
+          "start": 71.88,
+          "end": 72.46,
+          "probability": 0.56
+        },
+        {
+          "text": "லைன்",
+          "start": 72.46,
+          "end": 72.72,
+          "probability": 0.696
+        },
+        {
+          "text": "போட்டு",
+          "start": 72.72,
+          "end": 73.62,
+          "probability": 0.982
+        }
+      ]
+    },
+    {
+      "start": 73.62,
+      "end": 75.92,
+      "text": "டெக்ஸ்ட்ரோஸ் குடுத்துட்டோம்",
+      "avg_logprob": -0.425,
+      "no_speech_prob": 0.01,
+      "compression_ratio": 1.84,
+      "words": [
+        {
+          "text": "டெக்ஸ்ட்ரோஸ்",
+          "start": 73.62,
+          "end": 75.0,
+          "probability": 0.739
+        },
+        {
+          "text": "குடுத்துட்டோம்",
+          "start": 75.0,
+          "end": 75.92,
+          "probability": 0.86
+        }
+      ]
+    },
+    {
+      "start": 76.44,
+      "end": 80.1,
+      "text": "இன்னும் பதினாறு நிம்ஷத்தில் ஆஸ்பிட்டலுக்கு வந்து",
+      "avg_logprob": -0.237,
+      "no_speech_prob": 0.006,
+      "compression_ratio": 1.53,
+      "words": [
+        {
+          "text": "இன்னும்",
+          "start": 76.44,
+          "end": 77.22,
+          "probability": 0.907
+        },
+        {
+          "text": "பதினாறு",
+          "start": 77.22,
+          "end": 77.92,
+          "probability": 0.705
+        },
+        {
+          "text": "நிம்ஷத்தில்",
+          "start": 77.92,
+          "end": 78.92,
+          "probability": 0.864
+        },
+        {
+          "text": "ஆஸ்பிட்டலுக்கு",
+          "start": 78.92,
+          "end": 79.78,
+          "probability": 0.797
+        },
+        {
+          "text": "வந்து",
+          "start": 79.78,
+          "end": 80.1,
+          "probability": 0.973
+        }
+      ]
+    },
+    {
+      "start": 80.1,
+      "end": 80.56,
+      "text": "நான் உன்னுடைய குழந்தில் செய்துவிட்டுவிட்டுவிட்டுவ",
+      "avg_logprob": -0.589,
+      "no_speech_prob": 0.425,
+      "compression_ratio": 1.76,
+      "words": [
+        {
+          "text": "நான்",
+          "start": 80.1,
+          "end": 80.1,
+          "probability": 0.556
+        },
+        {
+          "text": "உன்னுடைய",
+          "start": 80.1,
+          "end": 80.1,
+          "probability": 0.662
+        },
+        {
+          "text": "குழந்தில்",
+          "start": 80.1,
+          "end": 80.1,
+          "probability": 0.459
+        },
+        {
+          "text": "செய்துவிட்டுவிட்டுவிட்டுவ",
+          "start": 80.1,
+          "end": 80.56,
+          "probability": 0.696
+        }
+      ]
+    }
+  ],
+  "uncertain_words": [
+    {
+      "text": "அனுமழியில்",
+      "start": 0.74,
+      "end": 1.34,
+      "probability": 0.404
+    },
+    {
+      "text": "விஷயம்",
+      "start": 1.92,
+      "end": 2.2,
+      "probability": 0.367
+    },
+    {
+      "text": "அவரின்",
+      "start": 37.3,
+      "end": 38.6,
+      "probability": 0.345
+    },
+    {
+      "text": "அற்று",
+      "start": 38.6,
+      "end": 39.06,
+      "probability": 0.296
+    },
+    {
+      "text": "எங்குentre",
+      "start": 39.06,
+      "end": 39.06,
+      "probability": 0.39
+    },
+    {
+      "text": "மிகத்திலிருந்து",
+      "start": 39.06,
+      "end": 40.14,
+      "probability": 0.471
+    },
+    {
+      "text": "ஆட்டு",
+      "start": 42.0,
+      "end": 42.12,
+      "probability": 0.369
+    },
+    {
+      "text": "எங்கள்",
+      "start": 42.92,
+      "end": 46.46,
+      "probability": 0.422
+    },
+    {
+      "text": "கிடையிடு",
+      "start": 46.46,
+      "end": 46.46,
+      "probability": 0.199
+    },
+    {
+      "text": "வை",
+      "start": 48.54,
+      "end": 48.82,
+      "probability": 0.493
+    },
+    {
+      "text": "ஆறு",
+      "start": 53.08,
+      "end": 53.6,
+      "probability": 0.474
+    },
+    {
+      "text": "ச்பி",
+      "start": 59.01,
+      "end": 59.55,
+      "probability": 0.499
+    },
+    {
+      "text": "94",
+      "start": 60.95,
+      "end": 61.51,
+      "probability": 0.27
+    },
+    {
+      "text": "குழந்தில்",
+      "start": 80.1,
+      "end": 80.1,
+      "probability": 0.459
+    }
+  ],
+  "warnings": [
+    "Whisper was unsure of most words between 30 s and 54 s. Please check that part."
+  ],
+  "audio_duration_sec": 82.69,
+  "preprocess_ms": 180,
+  "asr_ms": 90936,
+  "real_time_factor": 1.1,
+  "model": "small",
+  "compute_type": "int8",
+  "device": "cpu",
+  "beam_size": 5,
+  "numbers": {
+    "correct": 3,
+    "total": 9,
+    "accuracy": 0.3333,
+    "missing": [
+      "19",
+      "43",
+      "66",
+      "98",
+      "102",
+      "104"
+    ],
+    "extra": [
+      "2",
+      "6",
+      "40",
+      "94"
+    ]
+  }
+}

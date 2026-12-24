@@ -1,0 +1,102 @@
+{
+ "GH_TEST_008": {
+  "transcript": "A man 61 years old, he fell from a ladder 15 minutes ago, his right arm is broken with a cut on his head, he has no allergies, he takes blood pressure tablets, BP is 152 over 94, pulse is 96, breathing rate is 18, SPO 297, he is in a confused state. We have put a splint on his arm and a bandage on his head we will be arriving in 7 minutes.",
+  "llama": {
+   "age": 61,
+   "sex": null,
+   "chief_complaint": "fall from ladder",
+   "symptom_onset": "about 15 minutes ago",
+   "symptoms": [
+    "confused state"
+   ],
+   "medical_history": [
+    "takes blood pressure tablets",
+    "not diabetic"
+   ],
+   "allergies": [
+    "none"
+   ],
+   "blood_pressure": "152/94",
+   "pulse": 96,
+   "respiratory_rate": 18,
+   "spo2": 97,
+   "blood_glucose": null,
+   "temperature": null,
+   "consciousness": "confused",
+   "interventions": [
+    "splint on arm",
+    "bandage on head"
+   ],
+   "eta_minutes": 7,
+   "unclear_statements": [
+    "not diabetic"
+   ]
+  }
+ },
+ "GH_TEST_007": {
+  "transcript": "a woman 34 years old and asthma attack 25 minutes ago. She is very breathless, has had asthma since childhood and she is allergic to penicillin. BP is 128 over 76. Breeding rate is 30, SPO2 is 89. She is awake and talking. Her pulse is 110. Oh sorry, it is 118. we have given a nebulizer and oxygen we will be arriving to the hospital in another 12 minutes.",
+  "llama": {
+   "age": 34,
+   "sex": "female",
+   "chief_complaint": "asthma attack",
+   "symptom_onset": "about 25 minutes ago",
+   "symptoms": [
+    "very breathless"
+   ],
+   "medical_history": [
+    "asthma since childhood"
+   ],
+   "allergies": [
+    "penicillin"
+   ],
+   "blood_pressure": "128/76",
+   "pulse": 110,
+   "respiratory_rate": 30,
+   "spo2": 89,
+   "blood_glucose": null,
+   "temperature": null,
+   "consciousness": "awake and talking",
+   "interventions": [
+    "nebulizer",
+    "oxygen"
+   ],
+   "eta_minutes": 12,
+   "unclear_statements": [
+    "sorry, it is 118"
+   ]
+  }
+ },
+ "GH_TEST_007_first_take": {
+  "transcript": "Hi, emergency We are bringing a woman of 34 years old. She is having an asthma. She had an asthma attack Which started 25 minutes ago. She is very breathless and She has had a asthma since childhood. She is allergic to penicillin BP is 188 128 over 76 Breeding rate is 30 SPO to 89 she is awake and talking pulse is 110 oh sorry it is 118 we have given a nebulizer and oxygen and we will be arriving to the hospital in 12 minutes.",
+  "llama": {
+   "age": 34,
+   "sex": null,
+   "chief_complaint": "asthma attack",
+   "symptom_onset": "about 25 minutes ago",
+   "symptoms": [
+    "very breathless"
+   ],
+   "medical_history": [
+    "asthma since childhood"
+   ],
+   "allergies": [
+    "penicillin"
+   ],
+   "blood_pressure": "188/128",
+   "pulse": 118,
+   "respiratory_rate": 30,
+   "spo2": 89,
+   "blood_glucose": null,
+   "temperature": null,
+   "consciousness": "awake and talking",
+   "interventions": [
+    "nebulizer",
+    "oxygen"
+   ],
+   "eta_minutes": 12,
+   "unclear_statements": [
+    "breeding rate"
+   ]
+  }
+ }
+}
